@@ -49,10 +49,26 @@ Production CMS login still requires `CMS_EDITOR_PASSWORD`,
 `CMS_REVIEWER_PASSWORD`, `CMS_PUBLISHER_PASSWORD`, and `CMS_ADMIN_PASSWORD`
 (at least 14 characters each). Demo credentials are not enabled in production.
 
+On Vercel, production authentication uses signed, eight-hour HttpOnly cookies
+instead of instance-local SQLite session rows. Each instance resolves the user
+and role from its configured accounts. Set `CMS_SESSION_SECRET` to a random
+value of at least 32 characters (generate with `openssl rand -hex 32`).
+For existing previews without that variable, the signing key is derived from
+the four server-only role passwords. Never use the published example passwords
+on a publicly accessible deployment. Changing any role password or the secret
+invalidates existing signed sessions after redeployment.
+
+Logout clears the browser cookie. Unlike database-backed local sessions,
+individual signed cookies cannot be revoked server-side before expiration;
+credential/secret rotation invalidates all of them. Durable sessions, shared
+rate limiting, content, and audit history require an external database for
+production use.
+
 Check database path selection and writable-directory initialization with:
 
 ```bash
 node --experimental-strip-types --test scripts/test-database-path.mjs
+node --experimental-strip-types --test scripts/test-session-token.mjs
 ```
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
