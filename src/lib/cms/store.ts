@@ -1,10 +1,11 @@
 import { DatabaseSync } from "node:sqlite";
 import { createHash, randomBytes, randomUUID, scryptSync, timingSafeEqual } from "node:crypto";
 import { mkdirSync } from "node:fs";
-import { dirname, join } from "node:path";
+import { dirname } from "node:path";
 import { sourcePages, sourceTitle } from "@/app/source-content";
 import { defaultCampaigns } from "./default-campaigns";
 import { blocksToText, textToBlocks } from "./content-format";
+import { resolveDatabasePath } from "./database-path";
 import { CmsError, canEdit, canPublish, canReview, type CmsAudit, type CmsDocument, type CmsKind, type CmsMedia, type CmsPayload, type CmsRevision, type CmsStatus, type CmsSummary, type CmsUser, type HeroCampaign } from "./types";
 
 const accounts = [
@@ -32,7 +33,7 @@ export function passwordMatches(password: string, stored: string) {
   return timingSafeEqual(Buffer.from(digest, "hex"), scryptSync(password, salt, 64));
 }
 export function database() {
-  const path = process.env.CMS_DATABASE_PATH || join(process.cwd(), ".data", "sampoerna-cms.sqlite");
+  const path = resolveDatabasePath();
   if (globals.__sampoernaCms?.path === path) return globals.__sampoernaCms.db;
   mkdirSync(dirname(path), { recursive: true });
   const db = new DatabaseSync(path);
