@@ -1,0 +1,279 @@
+{
+  "path": "/hubungan-investor/fakta-material",
+  "sourceUrl": "https://www.banksampoerna.com/hubungan-investor/fakta-material",
+  "fetchedAt": "2026-12-04T02:55:56.524033+00:00",
+  "httpStatus": 200,
+  "title": "Fakta Material",
+  "blocks": [
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Tanggal",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Perihal",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "19 Mei 2026",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Pengangkatan Kembali Susunan Direksi dan Perubahan Susunan Komisaris",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "10 Juni 2025",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Penyesuaian Anggaran Dasar PT Bank Sahabat Sampoerna",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "13 Agustus 2024",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "PT Bank Sahabat Sampoerna memperoleh izin untuk melakukan kegiatan usaha dalam valuta asing",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "30 April 2024",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Penyesuaian Maksud dan Tujuan PT Bank Sahabat Sampoerna untuk melakukan kegiatan usaha dalam valuta asing",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "31 Agustus 2023",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Pengangkatan Komisaris Independen atas nama Ibu Anggar Budhi Nuraini dan Direktur atas nama Bapak Hendra Rahardja",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "30 Mei 2023",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Pengalihan saham milik Bapak Yan Peter Wangkar kepada Bapak Melvin Wangkar",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "29 Agustus 2022",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Perubahan Komposisi Kepemilikan Saham PT Bank Sahabat Sampoerna",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "11 Mei 2022",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Pengangkatan Direktur atas nama Bapak A. Dendi Hardiansyah",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "21 April 2022",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Perubahan Pemegang Saham PT Bank Sahabat Sampoerna",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "05 Januari 2021",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Pengangkatan Komisaris Independen PT Bank Sahabat Sampoerna atas nama Sdr. Freddy Suliman",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "14 Juli 2020",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Pengangkatan Direktur atas nama Bapak Henky Suryaputra",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "hubungan-investor",
+      "href": "https://www.banksampoerna.com/hubungan-investor"
+    },
+    {
+      "label": "Pengangkatan Kembali Susunan Direksi dan Perubahan Susunan Komisaris",
+      "href": "https://statics.banksampoerna.com/uploads/file/fakta-material/perubahan-susunan-direksi-komisaris-bank-sahabat-sampoerna-20260521173451.pdf"
+    },
+    {
+      "label": "Penyesuaian Anggaran Dasar PT Bank Sahabat Sampoerna",
+      "href": "https://statics.banksampoerna.com/uploads/file/fakta-material/penyesuaian-anggaran-dasar-pt-bank-sahabat-sampoerna-20250610155310.pdf"
+    },
+    {
+      "label": "PT Bank Sahabat Sampoerna memperoleh izin untuk melakukan kegiatan usaha dalam valuta asing",
+      "href": "https://statics.banksampoerna.com/uploads/file/fakta-material/pt-bank-sahabat-sampoerna-memperoleh-izin-untuk-melakukan-kegiatan-usaha-dalam-valuta-asing-20240813172232.pdf"
+    },
+    {
+      "label": "Penyesuaian Maksud dan Tujuan PT Bank Sahabat Sampoerna untuk melakukan kegiatan usaha dalam valuta asing",
+      "href": "https://statics.banksampoerna.com/uploads/file/fakta-material/penyesuaian-maksud-dan-tujuan-pt-bank-sahabat-sampoerna-untuk-melakukan-kegiatan-usaha-dalam-valuta-asing-20240430174225.pdf"
+    },
+    {
+      "label": "Pengangkatan Komisaris Independen atas nama Ibu Anggar Budhi Nuraini dan Direktur atas nama Bapak Hendra Rahardja",
+      "href": "https://statics.banksampoerna.com/uploads/file/fakta-material/20230831115500-pengangkatan-direktur-atas-nama-bapak-hendra-rahardja-dan-komisaris-independen-pt-bank-sahabat-sampoerna-atas-nama-sdr-anggar-budhi-nuraini.pdf"
+    },
+    {
+      "label": "Pengalihan saham milik Bapak Yan Peter Wangkar kepada Bapak Melvin Wangkar",
+      "href": "https://statics.banksampoerna.com/uploads/file/fakta-material/20230531095310-pengalihan-saham-milik-bapak-yan-peter-wangkar-kepada-bapak-melvin-wangkar.pdf"
+    },
+    {
+      "label": "Perubahan Komposisi Kepemilikan Saham PT Bank Sahabat Sampoerna",
+      "href": "https://statics.banksampoerna.com/uploads/file/fakta-material/20220902173646-perubahan-komposisi-kepemilikan-saham-pt-bank-sahabat-sampoerna.pdf"
+    },
+    {
+      "label": "Pengangkatan Direktur atas nama Bapak A. Dendi Hardiansyah",
+      "href": "https://statics.banksampoerna.com/uploads/file/fakta-material/20230531095729-pengangkatan-direktur-atas-nama-bapak-a-dendi-hardiansyah.pdf"
+    },
+    {
+      "label": "Perubahan Pemegang Saham PT Bank Sahabat Sampoerna",
+      "href": "https://statics.banksampoerna.com/uploads/file/fakta-material/20220712165556-perubahan-pemegang-saham-pt-bank-sahabat-sampoerna.pdf"
+    },
+    {
+      "label": "Pengangkatan Komisaris Independen PT Bank Sahabat Sampoerna atas nama Sdr. Freddy Suliman",
+      "href": "https://statics.banksampoerna.com/uploads/file/fakta-material/20220712165504-appointment-of-freddy-suliman-as-an-independent-commissioner-of-pt-bank-sahabat-sampoerna.pdf"
+    },
+    {
+      "label": "Pengangkatan Direktur atas nama Bapak Henky Suryaputra",
+      "href": "https://statics.banksampoerna.com/uploads/file/fakta-material/20230531100533-pengangkatan-direktur-atas-nama-bapak-henky-suryaputra.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Pengangkatan Kembali Susunan Direksi dan Perubahan Susunan Komisaris",
+      "url": "https://statics.banksampoerna.com/uploads/file/fakta-material/perubahan-susunan-direksi-komisaris-bank-sahabat-sampoerna-20260521173451.pdf"
+    },
+    {
+      "label": "Penyesuaian Anggaran Dasar PT Bank Sahabat Sampoerna",
+      "url": "https://statics.banksampoerna.com/uploads/file/fakta-material/penyesuaian-anggaran-dasar-pt-bank-sahabat-sampoerna-20250610155310.pdf"
+    },
+    {
+      "label": "PT Bank Sahabat Sampoerna memperoleh izin untuk melakukan kegiatan usaha dalam valuta asing",
+      "url": "https://statics.banksampoerna.com/uploads/file/fakta-material/pt-bank-sahabat-sampoerna-memperoleh-izin-untuk-melakukan-kegiatan-usaha-dalam-valuta-asing-20240813172232.pdf"
+    },
+    {
+      "label": "Penyesuaian Maksud dan Tujuan PT Bank Sahabat Sampoerna untuk melakukan kegiatan usaha dalam valuta asing",
+      "url": "https://statics.banksampoerna.com/uploads/file/fakta-material/penyesuaian-maksud-dan-tujuan-pt-bank-sahabat-sampoerna-untuk-melakukan-kegiatan-usaha-dalam-valuta-asing-20240430174225.pdf"
+    },
+    {
+      "label": "Pengangkatan Komisaris Independen atas nama Ibu Anggar Budhi Nuraini dan Direktur atas nama Bapak Hendra Rahardja",
+      "url": "https://statics.banksampoerna.com/uploads/file/fakta-material/20230831115500-pengangkatan-direktur-atas-nama-bapak-hendra-rahardja-dan-komisaris-independen-pt-bank-sahabat-sampoerna-atas-nama-sdr-anggar-budhi-nuraini.pdf"
+    },
+    {
+      "label": "Pengalihan saham milik Bapak Yan Peter Wangkar kepada Bapak Melvin Wangkar",
+      "url": "https://statics.banksampoerna.com/uploads/file/fakta-material/20230531095310-pengalihan-saham-milik-bapak-yan-peter-wangkar-kepada-bapak-melvin-wangkar.pdf"
+    },
+    {
+      "label": "Perubahan Komposisi Kepemilikan Saham PT Bank Sahabat Sampoerna",
+      "url": "https://statics.banksampoerna.com/uploads/file/fakta-material/20220902173646-perubahan-komposisi-kepemilikan-saham-pt-bank-sahabat-sampoerna.pdf"
+    },
+    {
+      "label": "Pengangkatan Direktur atas nama Bapak A. Dendi Hardiansyah",
+      "url": "https://statics.banksampoerna.com/uploads/file/fakta-material/20230531095729-pengangkatan-direktur-atas-nama-bapak-a-dendi-hardiansyah.pdf"
+    },
+    {
+      "label": "Perubahan Pemegang Saham PT Bank Sahabat Sampoerna",
+      "url": "https://statics.banksampoerna.com/uploads/file/fakta-material/20220712165556-perubahan-pemegang-saham-pt-bank-sahabat-sampoerna.pdf"
+    },
+    {
+      "label": "Pengangkatan Komisaris Independen PT Bank Sahabat Sampoerna atas nama Sdr. Freddy Suliman",
+      "url": "https://statics.banksampoerna.com/uploads/file/fakta-material/20220712165504-appointment-of-freddy-suliman-as-an-independent-commissioner-of-pt-bank-sahabat-sampoerna.pdf"
+    },
+    {
+      "label": "Pengangkatan Direktur atas nama Bapak Henky Suryaputra",
+      "url": "https://statics.banksampoerna.com/uploads/file/fakta-material/20230531100533-pengangkatan-direktur-atas-nama-bapak-henky-suryaputra.pdf"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "path": "/laporan-publikasi/rasio-likuiditas",
+  "sourceUrl": "https://www.banksampoerna.com/laporan-publikasi/rasio-likuiditas",
+  "fetchedAt": "2026-12-04T02:57:35.881338+00:00",
+  "httpStatus": 200,
+  "title": "Laporan Rasio Likuiditas",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Rasio Kecukupan Likuiditas"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Laporan Rasio Kecukupan Likuiditas - September 2026",
+        "Laporan Rasio Kecukupan Likuiditas - Juni 2026",
+        "Laporan Rasio Kecukupan Likuiditas - Maret 2026"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Laporan Rasio Kecukupan Likuiditas - Desember 2025",
+        "Laporan Rasio Kecukupan Likuiditas - September 2025",
+        "Laporan Rasio Kecukupan Likuiditas - Juni 2025",
+        "Laporan Rasio Kecukupan Likuiditas - Maret 2025"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Laporan Rasio Kecukupan Likuiditas - Desember 2024"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Rasio Pendanaan Stabil Bersih"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Laporan Rasio Pendanaan Stabil Bersih - September 2026",
+        "Laporan Rasio Pendanaan Stabil Bersih - Juni 2026",
+        "Laporan Rasio Pendanaan Stabil Bersih - Maret 2026"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Laporan Rasio Pendanaan Stabil Bersih - Desember 2025",
+        "Laporan Rasio Pendanaan Stabil Bersih - September 2025",
+        "Laporan Rasio Pendanaan Stabil Bersih - Juni 2025",
+        "Laporan Rasio Pendanaan Stabil Bersih - Maret 2025"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Laporan Rasio Pendanaan Stabil Bersih - Desember 2024"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "hubungan-investor",
+      "href": "https://www.banksampoerna.com/hubungan-investor"
+    },
+    {
+      "label": "Laporan Rasio Kecukupan Likuiditas - September 2026",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-kecukupan-likuiditas-september-2026-20261019165112.pdf"
+    },
+    {
+      "label": "Laporan Rasio Kecukupan Likuiditas - Juni 2026",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-kecukupan-likuiditas-juni-2026-20260715165255.pdf"
+    },
+    {
+      "label": "Laporan Rasio Kecukupan Likuiditas - Maret 2026",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-kecukupan-likuiditas-maret-2026-20260422095630.pdf"
+    },
+    {
+      "label": "Laporan Rasio Kecukupan Likuiditas - Desember 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-kecukupan-likuiditas-desember-2025-20260120171330.pdf"
+    },
+    {
+      "label": "Laporan Rasio Kecukupan Likuiditas - September 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-kecukupan-likuiditas-september-2025-20251016140840.pdf"
+    },
+    {
+      "label": "Laporan Rasio Kecukupan Likuiditas - Juni 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-kecukupan-likuiditas-juni-2025-20250723094247.pdf"
+    },
+    {
+      "label": "Laporan Rasio Kecukupan Likuiditas - Maret 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-kecukupan-likuiditas-maret-2025-20250421162832.pdf"
+    },
+    {
+      "label": "Laporan Rasio Kecukupan Likuiditas - Desember 2024",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/rasio-kecukupan-likuiditas-desember-2024-20250221204530.pdf"
+    },
+    {
+      "label": "Laporan Rasio Pendanaan Stabil Bersih - September 2026",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-pendanaan-stabil-bersih-september-2026-20261019165249.pdf"
+    },
+    {
+      "label": "Laporan Rasio Pendanaan Stabil Bersih - Juni 2026",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-pendanaan-stabil-bersih-juni-2026-20260715165420.pdf"
+    },
+    {
+      "label": "Laporan Rasio Pendanaan Stabil Bersih - Maret 2026",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-pendanaan-stabil-bersih-maret-2026-20260422100301.pdf"
+    },
+    {
+      "label": "Laporan Rasio Pendanaan Stabil Bersih - Desember 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-pendanaan-stabil-bersih-desember-2025-20260120171459.pdf"
+    },
+    {
+      "label": "Laporan Rasio Pendanaan Stabil Bersih - September 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-pendanaan-stabil-bersih-september-2025-20251016141123.pdf"
+    },
+    {
+      "label": "Laporan Rasio Pendanaan Stabil Bersih - Juni 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-pendanaan-stabil-bersih-juni-2025-20250723094409.pdf"
+    },
+    {
+      "label": "Laporan Rasio Pendanaan Stabil Bersih - Maret 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-pendanaan-stabil-bersih-maret-2025-20250423090734.pdf"
+    },
+    {
+      "label": "Laporan Rasio Pendanaan Stabil Bersih - Desember 2024",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-pendanaan-stabil-bersih-desember-2024-20250422170454.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Laporan Rasio Kecukupan Likuiditas - September 2026",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-kecukupan-likuiditas-september-2026-20261019165112.pdf"
+    },
+    {
+      "label": "Laporan Rasio Kecukupan Likuiditas - Juni 2026",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-kecukupan-likuiditas-juni-2026-20260715165255.pdf"
+    },
+    {
+      "label": "Laporan Rasio Kecukupan Likuiditas - Maret 2026",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-kecukupan-likuiditas-maret-2026-20260422095630.pdf"
+    },
+    {
+      "label": "Laporan Rasio Kecukupan Likuiditas - Desember 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-kecukupan-likuiditas-desember-2025-20260120171330.pdf"
+    },
+    {
+      "label": "Laporan Rasio Kecukupan Likuiditas - September 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-kecukupan-likuiditas-september-2025-20251016140840.pdf"
+    },
+    {
+      "label": "Laporan Rasio Kecukupan Likuiditas - Juni 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-kecukupan-likuiditas-juni-2025-20250723094247.pdf"
+    },
+    {
+      "label": "Laporan Rasio Kecukupan Likuiditas - Maret 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-kecukupan-likuiditas-maret-2025-20250421162832.pdf"
+    },
+    {
+      "label": "Laporan Rasio Kecukupan Likuiditas - Desember 2024",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/rasio-kecukupan-likuiditas-desember-2024-20250221204530.pdf"
+    },
+    {
+      "label": "Laporan Rasio Pendanaan Stabil Bersih - September 2026",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-pendanaan-stabil-bersih-september-2026-20261019165249.pdf"
+    },
+    {
+      "label": "Laporan Rasio Pendanaan Stabil Bersih - Juni 2026",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-pendanaan-stabil-bersih-juni-2026-20260715165420.pdf"
+    },
+    {
+      "label": "Laporan Rasio Pendanaan Stabil Bersih - Maret 2026",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-pendanaan-stabil-bersih-maret-2026-20260422100301.pdf"
+    },
+    {
+      "label": "Laporan Rasio Pendanaan Stabil Bersih - Desember 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-pendanaan-stabil-bersih-desember-2025-20260120171459.pdf"
+    },
+    {
+      "label": "Laporan Rasio Pendanaan Stabil Bersih - September 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-pendanaan-stabil-bersih-september-2025-20251016141123.pdf"
+    },
+    {
+      "label": "Laporan Rasio Pendanaan Stabil Bersih - Juni 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-pendanaan-stabil-bersih-juni-2025-20250723094409.pdf"
+    },
+    {
+      "label": "Laporan Rasio Pendanaan Stabil Bersih - Maret 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-pendanaan-stabil-bersih-maret-2025-20250423090734.pdf"
+    },
+    {
+      "label": "Laporan Rasio Pendanaan Stabil Bersih - Desember 2024",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/laporan-rasio-pendanaan-stabil-bersih-desember-2024-20250422170454.pdf"
+    }
+  ]
+}

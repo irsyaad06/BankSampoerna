@@ -1,0 +1,781 @@
+{
+  "path": "/article/her-savings",
+  "sourceUrl": "https://www.banksampoerna.com/article/her-savings",
+  "fetchedAt": "2026-12-04T03:02:45.058168+00:00",
+  "httpStatus": 200,
+  "title": "#HER Savings",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Program tabungan eksklusif untuk wanita dari Sampoerna Mobile Saving (SMS) dengan beragam hadiah langsung yang menarik, sebagai berikut :"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "No",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Brand",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Jenis Hadiah",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Varian",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Nominal Penempatan SMS (Rp)",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Gambar Hadiah",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "1",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Longchamp",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 3
+          },
+          {
+            "text": "Le Pliage XTRA Handbag XS",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Pink Black Navy Turtledove Ecru Sage",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "640.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "2",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Le Pliage XTRA Handbag L",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Black Novy Petal Pink Ecru Wheat",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "960.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "3",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Pillow Tabby Shoulder Bag 18",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Sun Orange Black Ivory Blue",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "640.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "4",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Dyson",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 4
+          },
+          {
+            "text": "Dyson Corrale Straightener",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "-",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "575.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "5",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Dyson Airwrap multi-Styler Complete",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "-",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "720.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "6",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Dyson v12s Detect Slim Submarine",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "-",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1.000.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "7",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Dyson gen5detect Complete",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "-",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1.150.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "8",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Tory Burch",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 3
+          },
+          {
+            "text": "T Monogram Jacquard Small Shoulder Bag",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Tory Navy Black Pealr Blue",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "775.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "9",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Fleming Small Convertible Shoulder Bag",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Black New Cream",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "900.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "10",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Eleanor Small Embossed Convertible Shoulder Bag",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Black / Rolled Gold",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1.010.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "11",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Louis Vuitton",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 4
+          },
+          {
+            "text": "Wallet on Chain Ivy",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Bicolor Monogram Empreinte Monogram Empreinte Noir Monogram Empreinte Crème Monogram",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1.900.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "12",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Diane",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Bicolor Monogram Empreinte Monogram Empreinte Noir Monogram Empreinte Crème Monogram Fuchsia Monogram Black",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2.700.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "13",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Carryall PM",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "-",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "3.000.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "14",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "OnTheGo East West",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Bicolor Monogram Empreinte Monogram Empreinte Noir Monogram Empreinte Crème Monogram Reverse Canvas",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "3.150.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "15",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Waris Sampoerna",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "Logam Mulia 50gr",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "-",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2.850.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "16",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Logam Mulia 100gr",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "-",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "5.330.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "17",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "DIOR",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "Small Dior Book Tote",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "White and Pastel Midnight Blue Toile de Jouy Mexico Embroidery White D-Lace Butterfly Embroidery with 3D Macrame Effect Gold Tone and White Butterfly Zodiac Embroidery",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "3.400.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "18",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Saddle Bag with Strap",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Blue Dior Oblique Jacquard Dusty Ivory Smooth Calfskin Black Smooth Calfskin Chocolate Brown Smooth Calfskin",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "4.550.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Syarat dan Ketentuan:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Program ini hanya berlaku untuk nasabah wanita.",
+        "Nasabah wajib memiliki KTP dan NPWP.",
+        "Program hanya dapat diajukan melalui Kantor Cabang Bank Sahabat Sampoerna di Jabodetabek.",
+        "Periode penempatan dana 22 Desember 2023 - 22 Maret 2024.",
+        "Dana yang ditempatkan akan ditahan selama 6 bulan dan tidak dapat ditarik.",
+        "Setiap nasabah dapat mengikuti lebih dari 1 skema hadiah. Sebagai contoh, apabila nasabah memilih hadiah Dyson Corrale Straightener dan Tory Burch T Monogram Jacquard Small Shoulder Bag, maka nasabah perlu menempatkan fresh fund sebanyak Rp1.364.000.000.",
+        "Apabila nasabah ingin melakukan penarikan dana sebelum 6 bulan, maka nasabah akan dikenakan penalti sebesar 120% dari nilai hadiah (mengikuti harga yang berlaku pada saat Bank Sahabat Sampoerna melakukan pengadaan hadiah). Penalti tersebut akan mengurangi dana yang ditarik oleh nasabah.",
+        "Pajak hadiah ditanggung oleh Bank Sahabat Sampoerna.",
+        "Nasabah berkesempatan mengikuti Undian Reguler 3 bulanan dan Undian Grand Prize 9 bulanan dengan ketentuan bahwa poin yang dihitung sebagai poin undian adalah poin saldo rata-rata yang didapatkan pada bulan pertama saat penempatan dana.",
+        "Ketentuan lainnya di luar Program HER Savings ini mengikuti ketentuan Sampoerna Mobile Saving yang dapat dilihat di sampoernamobile.banksampoerna.com/produk/ .",
+        "Nasabah tidak diperbolehkan menukar hadiah dan/atau skema yang telah dipilih setelah dana fresh fund telah disetor.",
+        "Nasabah dapat menukar varian hadiah apabila varian hadiah yang dipilih tidak tersedia.",
+        "Untuk Informasi lebih lanjut, hubungi Call Center Bank Sahabat Sampoerna 1500 035.",
+        "Bank Sahabat Sampoerna berhak menghentikan/memperpanjang program serta melakukan perubahan terhadap syarat dan ketentuan program ini, dengan pemberitahuan terlebih dahulu kepada nasabah melalui media yang ditentukan oleh Bank Sahabat Sampoerna."
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "sampoernamobile.banksampoerna.com/produk/",
+      "href": "https://sampoernamobile.banksampoerna.com/produk/"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/Banner-%23Her-Savings%20%281%29.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/1%281%29.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/2%281%29.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/3%282%29.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/4%283%29.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/5%282%29.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/6%281%29.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/7%281%29.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/8.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/9.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/10.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/11%282%29.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/12%281%29.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/13%281%29.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/14%282%29.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/15%281%29.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/16%281%29.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/17.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/18.png",
+      "alt": ""
+    }
+  ],
+  "documents": []
+}

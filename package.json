@@ -2,11 +2,15 @@
   "name": "banksampoerna-next",
   "version": "0.1.0",
   "private": true,
+  "engines": { "node": ">=22.13.0" },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "crawl:bank": "python3 scripts/crawl-bank.py --resume",
+    "content:sync": "python3 scripts/export-bank-content.py",
+    "test:crawl": "python3 -m unittest discover -s scripts -p 'test_*.py' -v"
   },
   "dependencies": {
     "next": "16.4.6",

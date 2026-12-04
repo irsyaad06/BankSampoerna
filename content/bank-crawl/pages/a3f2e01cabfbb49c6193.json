@@ -1,0 +1,246 @@
+{
+  "path": "/article/probiz-expro",
+  "sourceUrl": "https://www.banksampoerna.com/article/probiz-expro",
+  "fetchedAt": "2026-12-04T02:55:11.471591+00:00",
+  "httpStatus": 200,
+  "title": "ProBiz Expro",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Apakah Anda seorang karyawan atau profesional yang baru memulai bisnis dan butuh tambahan modal kerja, namun sulit memperoleh pembiayaan dari Bank atau pernah bermasalah dengan kredit atau proses pengajuan kredit Anda lama?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Segera ajukan kredit sekarang, kami siap membantu Anda dengan proses yang CEPAT dan syarat dokumen yang mudah"
+    },
+    {
+      "type": "paragraph",
+      "text": "Kami menawarkan fasilitas Probiz Khusus untuk Karyawan dan Profesional (Expro) dengan Pinjaman Angsuran (PA) dan Pinjaman Rekening Koran (PRK) yang fleksibel, guna mendukung pengembangan bisnis Anda."
+    },
+    {
+      "type": "paragraph",
+      "text": "Keunggulan Probiz Expro:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Plafon pinjaman sampai dengan Rp5 miliar, dengan bunga dan provisi yang kompetitif.",
+        "Pembayaran bunga sesuai dengan pemakaian fasilitas kredit (Khusus PRK).",
+        "Penilaian Jaminan properti (rumah tinggal, ruko, apartemen, tempat usaha, pabrik, gudang) minimum 30% sampai dengan 60%.",
+        "Proses pengajuan pinjaman cepat dan mudah."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Persyaratan Umum"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Debitur merupakan perorangan yang berprofesi sebagai karyawan atau profesional minimum masa kerja 1 (satu) tahun dengan status karyawan tetap, untuk debitur profesional melampirkan dokumen legalitas terkait profesi dan minimum pengalaman profesi selama 1 (satu) tahun, atau",
+        "Melampirkan Surat Keterangan Kerja.",
+        "Usia Debitur minimum pada saat pengajuan pinjaman adalah 21 (dua puluh satu) tahun atau 18 (delapan belas) tahun (bila sudah menikah).",
+        "Data penghasilan (Pilih salah satu): Slip gaji minimum 3 (tiga) bulan terakhir (Jika ada penghasilan lain dapat dilampirkan) atau Rekening tabungan/koran minimum 3 (tiga) bulan terakhir (Dalam hal ini rekening yang diberikan adalah rekening penggajian/rekening yang mencerminkan penghasilan/gaji setiap bulan) atau Surat keterangan kerja yang berisi jumlah gaji per bulan, lama bekerja, dan jabatan atau data penghasilan sesuai informasi penghasilan yang disampaikan pada form aplikasi kredit.",
+        "Bukti kepemilikan jaminan berupa:",
+        "Kepemilikan jaminan dapat atas nama pemohon sendiri atau atas nama pihak ketiga (perorangan atau perusahaan)",
+        "Dokumen identitas:"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "SHM, SHGB, SHMSRS (Strata Title) yang diterbitkan oleh Badan Pertanahan Nasional.",
+        "SPPT PBB dan STTS (bukti lunas) PBB tahun terakhir.",
+        "IMB atau Cover Note dari Developer/Dinas Tata Kota/Notaris."
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Jenis Dokumen (Fotokopi)",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Perorangan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "KTP Calon Debitur",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "?",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "KTP Suami/ Istri Calon Debitur",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "?",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "KTP Penjamin dan Pasangan Penjamin (bila sudah menikah)",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "?",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Kartu Keluarga atau Akta Nikah atau Akta Cerai atau Akta/ Surat Keterangan Kematian Pasangan Calon Debitur (bila sudah menikah/cerai)",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "?",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Jenis Dokumen (Fotokopi)",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Perorangan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Akta Pendirian Perusahaan dan perubahan perusahaan (jika terdapat tambahan penghasilan yang berasal dari badan usaha)",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "?",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "NPWP Pribadi (untuk plafon mulai dari Rp50 juta)",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "?",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "NPWP Perusahaan (untuk plafon mulai dari Rp50 juta dan jika terdapat tambahan penghasilan yang berasal dari badan usaha)",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "?",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Surat Izin Usaha Perdagangan (SIUP)/ Tanda Daftar Perusahaan (TDP)/ Surat Keterangan Usaha (SKU)/ Kartu Tanda Pedagang/ Surat Keterangan Izin Berdagang/ Bukti Tanda Pengenal Pedagang lainnya (jika terdapat tambahan penghasilan berasal yang dari badan usaha).",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "?",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Slip Gaji dan Rekening Tabungan/ koran minimal 3 bulan terakhir dan Surat Keterangan Kerja (berisi jumlah gaji per bulan, lama bekerja, dan jabatan).",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "?",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan - Probiz Expro"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Probiz Expro",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Probiz-Expro.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Probiz Expro",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Probiz-Expro.pdf"
+    }
+  ]
+}

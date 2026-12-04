@@ -1,0 +1,426 @@
+{
+  "path": "/news/detail/newsletter-tabungan-hati-periode-januari-maret-2025",
+  "sourceUrl": "https://www.banksampoerna.com/news/detail/newsletter-tabungan-hati-periode-januari-maret-2025",
+  "fetchedAt": "2026-12-04T03:00:18.134831+00:00",
+  "httpStatus": 200,
+  "title": "Bank Sahabat Sampoerna",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Newsletter Tabungan Hati Periode Januari - Maret 2025"
+    },
+    {
+      "type": "paragraph",
+      "text": "25 February 2025 | Berita"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nasabah Tabungan Hati yang Budiman,"
+    },
+    {
+      "type": "paragraph",
+      "text": "Selamat Tahun Baru 2025! Terima kasih atas ketulusan Bapak/Ibu telah berdonasi melalui Tabungan Hati Bank Sahabat Sampoerna sepanjang tahun 2024. Kepedulian dan semangat berbagi Bapak/Ibu telah membawa harapan dan perubahan yang nyata bagi mereka yang membutuhkan. Semoga kita semua diberkahi dengan kesehatan, kebahagiaan, dan kesuksesan. Mari kita terus melangkah bersama guna menciptakan lebih banyak kebaikan di tahun 2025 ini. 😊 😊"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sepanjang tahun 2024, donasi Bapak/Ibu telah kami salurkan kepada Yayasan Pembinaan Anak Cacat (YPAC) Jakarta dan Yayasan Sayap Ibu (YSI) Cabang Jakarta sebesar Rp270.979.574,- dengan masing-masing yayasan menerima donasi sebesar Rp135.489.787,-"
+    },
+    {
+      "type": "paragraph",
+      "text": "Kami sangat mengapresiasi kesetiaan Bapak/Ibu telah menyimpan dana di Tabungan Hati dan keikhlasan untuk mendonasikan sebagian bunga tabungannya untuk berbagi kepada sesama. Kebaikan yang telah disalurkan memberi manfaat bagi banyak orang dan menginspirasi lebih banyak kebaikan di masa mendatang."
+    },
+    {
+      "type": "paragraph",
+      "text": "Tabungan Hati #BerbagiUntukSesama"
+    },
+    {
+      "type": "paragraph",
+      "text": "Senyum Harapan dari Yayasan Pembinaan Anak Cacat Jakarta (YPAC Jakarta)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nama : Rinjani Aurelia Jenis Kelamin : Perempuan Keterangan Sakit : Cerebral Palsy Athetoid"
+    },
+    {
+      "type": "paragraph",
+      "text": "Rinjani didiagnosa mengidap Cerebral Palsy Athetoid dengan disabilitas intelektual. Saat pertama kali mengunjungi YPAC Jakarta, ia belum mampu duduk, berbalik badan dan cenderung menunduk saat beraktivitas."
+    },
+    {
+      "type": "paragraph",
+      "text": "Beberapa waktu lalu, Rinjani mengalami menstruasi pertamanya, yang memicu perubahan hormon dan membuat kesehatannya menurun. Ia mengalami dua kali kejang hingga harus dirawat di rumah sakit. Meskipun memiliki riwayat epilepsi, kejang seperti ini sudah lama tidak kambuh kembali."
+    },
+    {
+      "type": "paragraph",
+      "text": "Setelah menjalani perawatan, perkembangan terapi Rinjani menurun. Ia kembali sering menundukkan kepala, dan terdapat getaran di sekitaran bibir saat tersenyum atau menggerakkan mulutnya."
+    },
+    {
+      "type": "paragraph",
+      "text": "Saat ini, fisioterapi Rinjani difokuskan mengembalikan kondisinya seperti sebelum mengalami kejang. Ke depannya, setelah kondisi Rinjani membaik, fisioterapi akan difokuskan untuk melatih duduk dengan stabil dan memperkuat kontrol kepala."
+    },
+    {
+      "type": "paragraph",
+      "text": "Senyum Harapan dari Yayasan Sayap Ibu Cabang Jakarta (YSI Jakarta)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nama : Muhammad Randi Pratama Jenis Kelamin : Laki-laki Keterangan Sakit : Speech Delay"
+    },
+    {
+      "type": "paragraph",
+      "text": "Randi salah satu siswa di Sekolah PAUD Sejenis (SPS) Sayap Ibu, yang didiagnosa mengalami Speech Delay berupa ganguan perkembangan berbicara sehingga kesulitan berkomunikasi dan berinteraksi dengan orang lain."
+    },
+    {
+      "type": "paragraph",
+      "text": "Randi menjalani terapi wicara dan sensori integrasi/okupasi dua kali seminggu untuk memberikan intervensi dini dan stimulasi sensorisnya dengan terapi wicara agar memiliki kepercayaan diri dalam berbicara. Setelah terapi secara rutin, perkembangan Randi meningkat. Ia bisa diam/duduk tenang, mengikuti arahan, berkomunikasi, mengucapkan kata-kata sederhana, memahami bahasa secara lisan dan tertulis, mengikuti perintah dan konsep kognitif sederhana."
+    },
+    {
+      "type": "paragraph",
+      "text": "Simulasi Perhitungan Bunga dan Donasi Tabungan Hati"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Nominal Saldo",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "% Bunga per tahun*",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "% Donasi per tahun*",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Nominal Bunga per bulan**",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Nominal Donasi per bulan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp10.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp3.288",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp20.548",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp50.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp16.438",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp102.740",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp100.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,25%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp82.192",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp205.479",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp500.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,25%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp410.959",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.027.397",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "*Simulasi dibuat berdasarkan tingkat suku bunga yang berlaku mulai 26 Agustus 2024 **Bunga efektif per tahun, dapat berubah sewaktu-waktu ***Setelah dikurangi pajak penghasilan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Suku Bunga Tabungan Hati*"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Nominal Saldo",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Total Bunga",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "% Bunga per tahun",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "% Donasi tahun",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp500ribu - <100juta",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "3,00%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "≥Rp100juta",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "3,75%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,25%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "*Suku bunga efektif per 26 Agustus 2024 ** Suku bunga dapat berubah sewaktu-waktu"
+    },
+    {
+      "type": "heading",
+      "text": "Berita Lainnya"
+    },
+    {
+      "type": "heading",
+      "text": "Bank Sahabat Sampoerna Ajak Generasi Muda Mengenal Dunia Perbankan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sebagai bagian dari komitmen meningkatkan literasi keuangan sejak dini, Bank Sahabat Sampoerna (BSS) menyelenggarakan program \"Bertualang ke Bank Sahabat Sampoerna\" pada Kamis (25/6) di Jakarta. Kegiatan ini diikuti oleh 46 pelajar mulai dari kelas 4 Sekolah Dasar hingga kelas 3 Sekolah Menengah Pertama dan dibuka oleh Direktur Information Technology BSS, Pak Hendra Rahardja."
+    },
+    {
+      "type": "heading",
+      "text": "Bank Sahabat Sampoerna Berbagi di Hari Raya Iduladha 1447H"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dalam rangka meningkatkan kepedulian sosial kepada masyarakat sekitar dalam momentum Hari Raya Iduladha, Bank Sahabat Sampoerna menyerahkan satu ekor sapi kurban kepada Sampoerna Land untuk didistribusikan kepada warga yang membutuhkan di sekitar gedung Sampoerna Strategic Square."
+    },
+    {
+      "type": "heading",
+      "text": "Semangat Berbagi untuk Yayasan Al-Kahfi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pada bulan suci Ramadan, Rabu, 4 Maret 2026, Bank Sahabat Sampoerna bersama KSP Sahabat Mitra Sejati menyelenggarakan kegiatan buka puasa bersama di Yayasan Al Kahfi, Jakarta Pusat, sebagai wujud kepedulian dan upaya berbagi kebahagiaan dengan anak-anak yayasan."
+    },
+    {
+      "type": "heading",
+      "text": "Berbagi Kasih Natal 2025"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sambut Hari Raya Natal 2025, pada tanggal 16 Desember 2025 Bank Sampoerna menggelar kegiatan Berbagi Kasih Natal di Panti Asuhan Desa Putera sebagai wujud kepedulian serta upaya berbagi kebahagiaan bersama anak-anak panti asuhan."
+    },
+    {
+      "type": "heading",
+      "text": "Bank Sahabat Sampoerna Berbagi di Hari Raya Iduladha 1446H"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dalam rangka meningkatkan kepedulian sosial terhadap masyarakat sekitar pada Hari Raya IdulAdha, Bank Sahabat Sampoerna memberikan satu ekor sapi kepada Sampoerna Land untuk dibagikan kepada warga yang membutuhkan di sekitar gedung Sampoerna Strategic Square."
+    }
+  ],
+  "links": [
+    {
+      "label": "news",
+      "href": "https://www.banksampoerna.com/news"
+    },
+    {
+      "label": "Bank Sahabat Sampoerna Ajak Generasi Muda Mengenal Dunia Perbankan Sebagai bagian dari komitmen meningkatkan literasi keuangan sejak dini, Bank Sahabat Sampoerna (BSS) menyelenggarakan program \"Bertualang ke Bank Sahabat Sampoerna\" pada Kamis (25/6) di Jakarta. Kegiatan ini diikuti oleh 46 pelajar mulai dari kelas 4 Sekolah Dasar hingga kelas 3 Sekolah Menengah Pertama dan dibuka oleh Direktur Information Technology BSS, Pak Hendra Rahardja.",
+      "href": "https://www.banksampoerna.com/news/detail/bank-sahabat-sampoerna-ajak-generasi-muda-mengenal-dunia-perbankan"
+    },
+    {
+      "label": "Bank Sahabat Sampoerna Berbagi di Hari Raya Iduladha 1447H Dalam rangka meningkatkan kepedulian sosial kepada masyarakat sekitar dalam momentum Hari Raya Iduladha, Bank Sahabat Sampoerna menyerahkan satu ekor sapi kurban kepada Sampoerna Land untuk didistribusikan kepada warga yang membutuhkan di sekitar gedung Sampoerna Strategic Square.",
+      "href": "https://www.banksampoerna.com/news/detail/bank-sahabat-sampoerna-berbagi-di-hari-raya-iduladha-1447h"
+    },
+    {
+      "label": "Semangat Berbagi untuk Yayasan Al-Kahfi Pada bulan suci Ramadan, Rabu, 4 Maret 2026, Bank Sahabat Sampoerna bersama KSP Sahabat Mitra Sejati menyelenggarakan kegiatan buka puasa bersama di Yayasan Al Kahfi, Jakarta Pusat, sebagai wujud kepedulian dan upaya berbagi kebahagiaan dengan anak-anak yayasan.",
+      "href": "https://www.banksampoerna.com/news/detail/semangat-berbagi-untuk-yayasan-al-kahfi"
+    },
+    {
+      "label": "Berbagi Kasih Natal 2025 Sambut Hari Raya Natal 2025, pada tanggal 16 Desember 2025 Bank Sampoerna menggelar kegiatan Berbagi Kasih Natal di Panti Asuhan Desa Putera sebagai wujud kepedulian serta upaya berbagi kebahagiaan bersama anak-anak panti asuhan.",
+      "href": "https://www.banksampoerna.com/news/detail/berbagi-kasih-natal-2025"
+    },
+    {
+      "label": "Bank Sahabat Sampoerna Berbagi di Hari Raya Iduladha 1446H Dalam rangka meningkatkan kepedulian sosial terhadap masyarakat sekitar pada Hari Raya IdulAdha, Bank Sahabat Sampoerna memberikan satu ekor sapi kepada Sampoerna Land untuk dibagikan kepada warga yang membutuhkan di sekitar gedung Sampoerna Strategic Square.",
+      "href": "https://www.banksampoerna.com/news/detail/bank-sahabat-sampoerna-berbagi-di-hari-raya-iduladha-1446h"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/news/newsletter-tabungan-hati-periode-januari-maret-2025-2025022506241097301.jpg",
+      "alt": "Newsletter Tabungan Hati Periode Januari - Maret 2025"
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/Hati_januari_maret_2025-2.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/Hati_januari_maret_2025-1.jpg",
+      "alt": ""
+    }
+  ],
+  "documents": []
+}

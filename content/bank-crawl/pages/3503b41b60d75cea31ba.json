@@ -1,0 +1,82 @@
+{
+  "path": "/article/pinjaman-rekening-koran",
+  "sourceUrl": "https://www.banksampoerna.com/article/pinjaman-rekening-koran",
+  "fetchedAt": "2026-12-04T02:55:05.460646+00:00",
+  "httpStatus": 200,
+  "title": "Pinjaman Rekening Koran",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Apakah Anda sedang mencari solusi pinjaman fleksibel untuk kebutuhan modal kerja? Pinjaman Rekening Koran (PRK) adalah jawabannya! Nikmati keleluasaan dalam mengelola arus kas bisnis Anda dengan dana pinjaman yang dapat Anda akses kapan saja sesuai kebutuhan, tanpa perlu konfirmasi ke bank."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fitur Utama"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Tarik dana kapan saja hingga batas plafon yang diberikan melalui Cek, Bilyet Giro, atau Internet Banking.",
+        "Pembayaran pokok pinjaman dan bunga dilakukan berdasarkan penggunaan aktual, sehingga Anda hanya membayar bunga atas saldo yang dipakai.",
+        "PRK memiliki tenor pinjaman hingga 12 bulan yang dapat diperpanjang sesuai kebutuhan bisnis Anda."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Manfaat Pinjaman Rekening Koran:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Anda dapat menyesuaikan penarikan dana sesuai kebutuhan bisnis yang fluktuatif, sehingga arus kas lebih terkontrol.",
+        "Bunga hanya dihitung dari dana pinjaman yang digunakan, memberikan keringanan dalam pengelolaan pinjaman.",
+        "Nikmati kemudahan dalam menarik dana langsung dari rekening Anda melalui platform digital kami."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Persyaratan Umum:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Debitur merupakan Warga Negara Indonesia dengan usia minimum 21 tahun dan maksimum 65 tahun saat akhir kredit atau 18 tahun (bila sudah menikah).",
+        "Debitur berupa individu (wiraswasta, profesional/karyawan) maupun perusahaan (PT/CV/Firma dan termasuk bentuk usaha Koperasi).",
+        "Plafon pinjaman berdasarkan segmen bisnis: - Mikro: Minimum Rp25 Juta dan Maksimum Rp3 Miliar - SME: Minimum Rp500 Juta dan Maksimum Rp25 Miliar",
+        "Memiliki jaminan*."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Jangan biarkan bisnis Anda terhambat! Segera ajukan Pinjaman Rekening Koran (PRK) dan nikmati fleksibilitas dalam mengelola keuangan usaha Anda."
+    },
+    {
+      "type": "paragraph",
+      "text": "*Untuk jaminan yang dapat diterima dapat dilihat di Ringkasan Informasi Produk dan Layanan - Pinjaman Rekening Koran (PRK)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan – Pinjaman Rekening Koran"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan – Pinjaman Rekening Koran",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Pinjaman-Rekening-Koran.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan – Pinjaman Rekening Koran",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Pinjaman-Rekening-Koran.pdf"
+    }
+  ]
+}

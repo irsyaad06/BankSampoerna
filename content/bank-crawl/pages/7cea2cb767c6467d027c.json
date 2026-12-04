@@ -1,0 +1,90 @@
+{
+  "path": "/article/pinjaman-tetap-pt",
+  "sourceUrl": "https://www.banksampoerna.com/article/pinjaman-tetap-pt",
+  "fetchedAt": "2026-12-04T02:55:08.415465+00:00",
+  "httpStatus": 200,
+  "title": "Pinjaman Tetap (PT)",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Solusi pembiayaan jangka pendek yang dirancang khusus untuk kebutuhan modal usaha Anda. Dengan penarikan dana menggunakan promissory notes atau surat promes, Anda bisa memperoleh dana dengan jangka waktu yang fleksibel dan sesuai dengan perjanjian kredit."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fitur Utama:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Tujuan pembiayaan fokus untuk kebutuhan modal kerja usaha dengan bunga efektif floating (mengambang) yang dapat direview sesuai dengan kebijakan bank.",
+        "Jenis Pinjaman:",
+        "Tenor hingga 12 bulan dengan opsi perpanjangan, sehingga memberikan fleksibilitas dalam pengelolaan modal kerja.",
+        "Plafon pinjaman mulai dari Rp25 juta sampai dengan Rp30 miliar, sesuai dengan kebutuhan usaha Anda."
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "PT Bergulir : Pinjaman yang setelah dilunasi dapat ditarik kembali, memungkinkan penarikan berulang.",
+        "PT Tidak Bergulir : Penarikan hanya dilakukan satu kali sampai sisa plafon kredit."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Manfaat Pinjaman Tetap:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Memberikan keleluasaan dalam mengatur pengeluaran modal usaha yang bersifat fluktuatif.",
+        "Bunga dihitung berdasarkan penggunaan aktual, sehingga Anda hanya membayar bunga atas dana yang digunakan."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Persyaratan Umum:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Debitur merupakan Warga Negara Indonesia dengan usia minimum 21 tahun dan maksimum 65 tahun saat akhir kredit atau 18 tahun (bila sudah menikah).",
+        "Debitur berupa individu (wiraswasta, profesional/karyawan) maupun perusahaan (PT/CV/Firma dan termasuk bentuk usaha Koperasi).",
+        "Plafon pinjaman minimum Rp25 juta hingga Rp30 miliar.",
+        "Memiliki jaminan*."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Jangan biarkan kebutuhan modal kerja menghambat perkembangan bisnis Anda. Ajukan Pinjaman Tetap (PT) dan dapatkan dukungan finansial yang Anda butuhkan."
+    },
+    {
+      "type": "paragraph",
+      "text": "*Untuk jaminan yang dapat diterima dapat dilihat di lampiran 2 pada Ringkasan Informasi Produk dan Layanan - Pinjaman Tetap (PT)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan – Pinjaman Tetap"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan – Pinjaman Tetap",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Pinjaman-Tetap.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan – Pinjaman Tetap",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Pinjaman-Tetap.pdf"
+    }
+  ]
+}

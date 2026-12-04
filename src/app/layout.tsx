@@ -1,6 +1,15 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { BankFooter, BankHeader } from "./bank-chrome";
+import "./campaign.css";
+import "./interfaces.css";
+import "./search.css";
+import "./source.css";
+import "./landing.css";
+import "./chat-motion.css";
+import "./header.css";
+import "./exchange.css";
+import "./image-loading.css";
+import "./category.css";
 
 export const metadata: Metadata = {
   title: { default: "Bank Sahabat Sampoerna", template: "%s | Bank Sahabat Sampoerna" },
@@ -10,5 +19,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
-  return <html lang="id"><body><BankHeader />{children}<BankFooter /></body></html>;
+  return <html lang="id" data-scroll-behavior="smooth"><body>{children}</body></html>;
 }

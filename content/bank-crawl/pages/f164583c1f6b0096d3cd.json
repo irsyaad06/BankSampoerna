@@ -1,0 +1,42 @@
+{
+  "path": "/article/testimoni-nasabah-korporasi",
+  "sourceUrl": "https://www.banksampoerna.com/article/testimoni-nasabah-korporasi",
+  "fetchedAt": "2026-12-04T02:55:44.581804+00:00",
+  "httpStatus": 200,
+  "title": "Testimoni Nasabah Korporasi",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "PT Inklusi Keuangan Nusantara (IKN) sangat terbantu dengan adanya kerjasama bersama Bank Sahabat Sampoerna dalam menjalankan kegiatan pengiriman uang ke berbagai bank yang ada di Indonesia. Bank Sampoerna memberikan layanan terbaik di kelasnya. Kami berharap kerjasama ini dapat terus berjalan secara berkesinambungan dan menguntungkan satu sama lain."
+    },
+    {
+      "type": "paragraph",
+      "text": "bank Sahabat Sampoerna hadir untuk menjawab kebutuhan kami. Mereka merespon dengan cepat dan selalu siap membantu kami dengan cara yang membuat kami terkesan. Berusaha keras untuk mendengarkan dan berupaya membangun apa yang kami butuhkan, seperti memperluas batas pencairan untuk mendukung pertumbuhan kami. Kami bangga menjadi mitra Bank Sampoerna."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sebagai perusahaan Fintech untuk kategori layanan pembayaran, DOKU wajib berkolaborasi dengan institusi perbankan dalam menjalankan operasional bisnis dan melayani kebutuhan para merchant. Selama ini, BSS telah menjadi mitra kolaborasi yang sangat baik bagi kami. Kami menilai BSS sebagai bank yang selalu siap berinovasi dalam melayani kebutuhan industri."
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/IKN.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/xendit.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/doku.jpg",
+      "alt": ""
+    }
+  ],
+  "documents": []
+}

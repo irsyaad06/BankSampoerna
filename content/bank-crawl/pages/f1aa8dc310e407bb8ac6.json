@@ -1,0 +1,41 @@
+{
+  "path": "/article/pembiayaan-bpr-dan-koperasi",
+  "sourceUrl": "https://www.banksampoerna.com/article/pembiayaan-bpr-dan-koperasi",
+  "fetchedAt": "2026-12-04T03:02:57.022950+00:00",
+  "httpStatus": 200,
+  "title": "Pembiayaan BPR dan Koperasi",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pinjaman yang diberikan kepada Bank Perkreditan Rakyat (BPR) milik Pemerintah Daerah maupun swasta atau Koperasi Simpan Pinjam. Pinjaman dapat diberikan baik dalam pola executing (BPR/ Koperasi tercatat sebagai peminjam) maupun dengan pola channeling (nasabah BPR/ anggota Koperasi tercatat sebagai peminjam)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pinjaman juga dapat diberikan dalam bentuk pinjaman angsuran (dengan jangka waktu pengembalian s.d. 36 bulan) maupun pinjaman rekening koran (PRK, dengan jangka waktu pengembalian s.d. 12 bulan)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ketentuan:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Berstatus badan hukum Perseroan Terbatas, Perusahaan Daerah atau Koperasi.",
+        "Membukukan laba bersih pada periode berjalan.",
+        "Telah berdiri minimal 3 (tiga) tahun.",
+        "Memiliki rasio kredit bermasalah ( Non-Performing Loan/ NPL) neto tidak lebih dari 5%.",
+        "Memiliki tingkat kecukupan modal ( Adequcy Ratio/ CAR) sekurangnya 10%.",
+        "Dalam kondisi finansial yang sehat."
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    }
+  ],
+  "images": [],
+  "documents": []
+}

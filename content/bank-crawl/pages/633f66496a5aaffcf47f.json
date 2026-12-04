@@ -1,0 +1,210 @@
+{
+  "path": "/article/peristiwa-penting",
+  "sourceUrl": "https://www.banksampoerna.com/article/peristiwa-penting",
+  "fetchedAt": "2026-12-04T02:54:59.418092+00:00",
+  "httpStatus": 200,
+  "title": "Peristiwa Penting",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Nov 2025"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pengangkatan Bapak Patrick Wong sebagai Business Director"
+    },
+    {
+      "type": "heading",
+      "text": "Sep 2025"
+    },
+    {
+      "type": "paragraph",
+      "text": "Peluncuran Produk Sampoerna Mobile Time Deposit"
+    },
+    {
+      "type": "heading",
+      "text": "Aug 2025"
+    },
+    {
+      "type": "paragraph",
+      "text": "Peluncuran QRIS Customer Presented Mode (CPM)"
+    },
+    {
+      "type": "heading",
+      "text": "Jun 2025"
+    },
+    {
+      "type": "paragraph",
+      "text": "Peluncuran layanan Cardless Cash Withdrawal/Tarik Tunai Tanpa Kartu di ATM Bank Lain melalui Sampoerna Mobile Banking"
+    },
+    {
+      "type": "heading",
+      "text": "Mei 2025"
+    },
+    {
+      "type": "paragraph",
+      "text": "Peluncuran loket Bank Sampoerna"
+    },
+    {
+      "type": "heading",
+      "text": "Mar 2025"
+    },
+    {
+      "type": "paragraph",
+      "text": "Peluncuran layanan Cash Recycling Machine (CRM)/ATM Setor Tunai"
+    },
+    {
+      "type": "heading",
+      "text": "Sep 2024"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pembukaan Kantor Hub Bintaro"
+    },
+    {
+      "type": "heading",
+      "text": "Jun 2024"
+    },
+    {
+      "type": "paragraph",
+      "text": "Relokasi Kantor Cabang Puri Indah"
+    },
+    {
+      "type": "heading",
+      "text": "Mar 2024"
+    },
+    {
+      "type": "paragraph",
+      "text": "Relokasi Kantor Cabang Tanah Abang"
+    },
+    {
+      "type": "heading",
+      "text": "Sep 2023"
+    },
+    {
+      "type": "paragraph",
+      "text": "Penandatangan Perjanjian Kerja Sama Strategis dengan The US International Development Finance Corporation (DFC) Amerika Serikat pada tanggal 27 September 2023"
+    },
+    {
+      "type": "heading",
+      "text": "Jan 2022"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bank Sahabat Sampoerna luncurkan Sampoerna Mobile Banking secara virtual"
+    },
+    {
+      "type": "heading",
+      "text": "Aug 2022"
+    },
+    {
+      "type": "paragraph",
+      "text": "Masuknya Xendit dalam Komposisi Kepemilikan Saham Bank Sahabat Sampoerna"
+    },
+    {
+      "type": "heading",
+      "text": "Nov 2021"
+    },
+    {
+      "type": "paragraph",
+      "text": "Perubahan Kepemilikan Saham Bank Sahabat Sampoerna"
+    },
+    {
+      "type": "heading",
+      "text": "Apr 2020"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pembukaan Bank Sampoerna Kantor Cabang Denpasar"
+    },
+    {
+      "type": "heading",
+      "text": "May 2020"
+    },
+    {
+      "type": "paragraph",
+      "text": "Relokasi Kantor Cabang Malang"
+    },
+    {
+      "type": "heading",
+      "text": "Dec 2020"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pembukaan Kantor Cabang Semarang"
+    }
+  ],
+  "links": [
+    {
+      "label": "about",
+      "href": "https://www.banksampoerna.com/about"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/nov-25.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/sep-25.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/aug-25.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/jun-25.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/mei-25.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/mar-25.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/sep-24.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/bss-sandbox-bsswebsite-1-statics/uploads/img/upload/images/jun-4.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/bss-sandbox-bsswebsite-1-statics/uploads/img/upload/images/mar-24.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/sep.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/virtubank.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/xendit2.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/november-2021.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/denpasar.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/relokasi-malang.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/semarang.jpg",
+      "alt": ""
+    }
+  ],
+  "documents": []
+}

@@ -1,0 +1,120 @@
+{
+  "path": "/office",
+  "sourceUrl": "https://www.banksampoerna.com/office",
+  "fetchedAt": "2026-12-04T02:53:29.245901+00:00",
+  "httpStatus": 200,
+  "title": "Bank Sahabat Sampoerna",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Kantor Cabang dan Kantor Cabang Pembantu:"
+    },
+    {
+      "type": "paragraph",
+      "text": "Membutuhkan layanan valas."
+    },
+    {
+      "type": "paragraph",
+      "text": "ATM 24 Jam"
+    },
+    {
+      "type": "paragraph",
+      "text": "Silahkan pilih area yang ingin dicari"
+    },
+    {
+      "type": "heading",
+      "text": "Kantor Fungsional:"
+    },
+    {
+      "type": "paragraph",
+      "text": "Silahkan pilih area yang ingin dicari"
+    },
+    {
+      "type": "heading",
+      "text": "PT Bank Sahabat Sampoerna"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Sampoerna Strategic Square, North Tower, Mezzanine Floor Jl. Jend. Sudirman Kav. 45, Jakarta 12930",
+        "(021) 5795 1234",
+        "(021) 5795 0626",
+        "info@banksampoerna.com complainthandling.bss@banksampoerna.com"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Jam Operasional: Senin – Jumat"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Layanan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Kantor Cabang",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Kas",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "08.00 – 15.00",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Transfer BI-Fast",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "08.00 – 15.00",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Transfer RTGS dan SKN",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "08.00 – 14.30",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "",
+      "href": "https://www.banksampoerna.com/"
+    }
+  ],
+  "images": [],
+  "documents": []
+}

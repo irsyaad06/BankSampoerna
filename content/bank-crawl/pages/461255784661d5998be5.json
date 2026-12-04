@@ -1,0 +1,102 @@
+{
+  "path": "/hubungan-investor/laporan-keuangan-diaudit",
+  "sourceUrl": "https://www.banksampoerna.com/hubungan-investor/laporan-keuangan-diaudit",
+  "fetchedAt": "2026-12-04T02:55:59.486017+00:00",
+  "httpStatus": 200,
+  "title": "Laporan Keuangan Diaudit",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Laporan Keuangan Diaudit 2025"
+    },
+    {
+      "type": "paragraph",
+      "text": "Laporan Keuangan Diaudit 2024"
+    },
+    {
+      "type": "paragraph",
+      "text": "Laporan Keuangan Diaudit 2023"
+    },
+    {
+      "type": "paragraph",
+      "text": "Laporan Keuangan Diaudit 2022"
+    },
+    {
+      "type": "paragraph",
+      "text": "Laporan Keuangan Diaudit 2021"
+    },
+    {
+      "type": "paragraph",
+      "text": "Laporan Keuangan Diaudit 2020"
+    },
+    {
+      "type": "paragraph",
+      "text": "Laporan Keuangan Diaudit 2019"
+    }
+  ],
+  "links": [
+    {
+      "label": "hubungan-investor",
+      "href": "https://www.banksampoerna.com/hubungan-investor"
+    },
+    {
+      "label": "Laporan Keuangan Diaudit 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-keuangan/laporan-keuangan-diaudit-2025-20260330171105.pdf"
+    },
+    {
+      "label": "Laporan Keuangan Diaudit 2024",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-keuangan/laporan-keuangan-diaudit-2024-20250408172609.pdf"
+    },
+    {
+      "label": "Laporan Keuangan Diaudit 2023",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-keuangan/laporan-keuangan-diaudit-2023.pdf"
+    },
+    {
+      "label": "Laporan Keuangan Diaudit 2022",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-keuangan/20230330155122-laporan-keuangan-diaudit-2022.pdf"
+    },
+    {
+      "label": "Laporan Keuangan Diaudit 2021",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-keuangan/20220713102914-laporan-keuangan-diaudit-2021.pdf"
+    },
+    {
+      "label": "Laporan Keuangan Diaudit 2020",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-keuangan/20220713102732-laporan-keuangan-diaudit-2020.pdf"
+    },
+    {
+      "label": "Laporan Keuangan Diaudit 2019",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-keuangan/20220713102646-laporan-keuangan-diaudit-2019.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Laporan Keuangan Diaudit 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-keuangan/laporan-keuangan-diaudit-2025-20260330171105.pdf"
+    },
+    {
+      "label": "Laporan Keuangan Diaudit 2024",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-keuangan/laporan-keuangan-diaudit-2024-20250408172609.pdf"
+    },
+    {
+      "label": "Laporan Keuangan Diaudit 2023",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-keuangan/laporan-keuangan-diaudit-2023.pdf"
+    },
+    {
+      "label": "Laporan Keuangan Diaudit 2022",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-keuangan/20230330155122-laporan-keuangan-diaudit-2022.pdf"
+    },
+    {
+      "label": "Laporan Keuangan Diaudit 2021",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-keuangan/20220713102914-laporan-keuangan-diaudit-2021.pdf"
+    },
+    {
+      "label": "Laporan Keuangan Diaudit 2020",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-keuangan/20220713102732-laporan-keuangan-diaudit-2020.pdf"
+    },
+    {
+      "label": "Laporan Keuangan Diaudit 2019",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-keuangan/20220713102646-laporan-keuangan-diaudit-2019.pdf"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "path": "/sampoerna-digital",
+  "sourceUrl": "https://www.banksampoerna.com/sampoerna-digital",
+  "fetchedAt": "2026-12-04T02:53:26.299155+00:00",
+  "httpStatus": 200,
+  "title": "Sampoerna Digital",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Virtual Account & Fund Transfer Host to Host"
+    },
+    {
+      "type": "paragraph",
+      "text": "Layanan transaksi keuangan berbasis elektronik untuk memenuhi kebutuhan bisnis dan operasional Anda dalam menjalankan transaksi keuangan secara realtime dengan menggunakan Application Programming Interface (API)."
+    },
+    {
+      "type": "heading",
+      "text": "Rekening Dana Lender"
+    },
+    {
+      "type": "paragraph",
+      "text": "Produk simpanan dan rekening khusus yang diperuntukan bagi Lender (Pendana) yang melakukan pendanaan pada platform layanan Peer-to-Peer Lending (Peminjaman uang secara langsung dari dan ke masyarakat)."
+    },
+    {
+      "type": "heading",
+      "text": "Open Banking"
+    },
+    {
+      "type": "paragraph",
+      "text": "Integrasikan layanan perbankan di aplikasi Anda, beri kemudahan bagi pelanggan Anda untuk bertransaksi dan mengelola keuangan."
+    },
+    {
+      "type": "heading",
+      "text": "QRIS Sampoerna Mobile Merchant"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ajukan QRIS Sampoerna Mobile Merchant agar bisnis Anda dapat menerima pembayaran QRIS dan melakukan aktivitas perbankan lainnya secara mudah, cepat dan terjangkau."
+    },
+    {
+      "type": "heading",
+      "text": "API Merchant QRIS"
+    },
+    {
+      "type": "paragraph",
+      "text": "API Merchant QRIS merupakan solusi digital yang memudahkan penyedia layanan pembayaran (merchant aggregator) dalam mengelola penerimaan pembayaran oleh Merchant secara langsung menggunakan QRIS."
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "Virtual Account & Fund Transfer Host to Host Layanan transaksi keuangan berbasis elektronik untuk memenuhi kebutuhan bisnis dan operasional Anda dalam menjalankan transaksi keuangan secara realtime dengan menggunakan Application Programming Interface (API).",
+      "href": "https://www.banksampoerna.com/institusi-keuangan-dan-korporasi/virtual-account-fund-transfer-host-to-host"
+    },
+    {
+      "label": "Rekening Dana Lender Produk simpanan dan rekening khusus yang diperuntukan bagi Lender (Pendana) yang melakukan pendanaan pada platform layanan Peer-to-Peer Lending (Peminjaman uang secara langsung dari dan ke masyarakat).",
+      "href": "https://www.banksampoerna.com/institusi-keuangan-dan-korporasi/rekening-dana-lender"
+    },
+    {
+      "label": "Open Banking Integrasikan layanan perbankan di aplikasi Anda, beri kemudahan bagi pelanggan Anda untuk bertransaksi dan mengelola keuangan.",
+      "href": "https://www.banksampoerna.com/article/open-banking"
+    },
+    {
+      "label": "QRIS Sampoerna Mobile Merchant Ajukan QRIS Sampoerna Mobile Merchant agar bisnis Anda dapat menerima pembayaran QRIS dan melakukan aktivitas perbankan lainnya secara mudah, cepat dan terjangkau.",
+      "href": "https://www.banksampoerna.com/article/qris-smm"
+    },
+    {
+      "label": "API Merchant QRIS API Merchant QRIS merupakan solusi digital yang memudahkan penyedia layanan pembayaran (merchant aggregator) dalam mengelola penerimaan pembayaran oleh Merchant secara langsung menggunakan QRIS.",
+      "href": "https://www.banksampoerna.com/article/API-Merchant-QRIS"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/virtual-account-fund-transfer-host-to-host-2026072505292770834.jpeg",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/rekening-dana-lender-2026072505295749802.jpeg",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/assets/images/open-banking.jpg",
+      "alt": "Open Banking"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/assets/images/qris-smm.jpg",
+      "alt": "QRIS Sampoerna Mobile Merchant"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/assets/images/api-merchant-qris.jpg",
+      "alt": "API Merchant QRIS"
+    }
+  ],
+  "documents": []
+}

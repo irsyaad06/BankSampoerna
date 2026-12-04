@@ -1,0 +1,90 @@
+{
+  "path": "/article/sampoerna-business-solution",
+  "sourceUrl": "https://www.banksampoerna.com/article/sampoerna-business-solution",
+  "fetchedAt": "2026-12-04T02:55:23.545987+00:00",
+  "httpStatus": 200,
+  "title": "Sampoerna Business Solution",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Sampoerna Business Solution (SBS) dari Bank Sahabat Sampoerna menghubungkan perusahaan ( Principal ), pemasok ( Supplier ), dan Bank dalam satu platform digital untuk mengelola tagihan, mulai dari pencatatan hingga pembayaran yang lebih praktis, transparan, dan terstruktur. SBS dirancang agar pemasok dan perusahaan sama-sama merasakan proses tagihan yang lebih rapi, cepat, dan terpercaya."
+    },
+    {
+      "type": "heading",
+      "text": "Manfaat Sampoerna Business Solution (SBS)"
+    },
+    {
+      "type": "heading",
+      "text": "Untuk Supplier"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Akses Informasi Transparan: Pantau catatan invoice yang sesuai dengan kesepakatan bersama Principal , kapan saja.",
+        "Dapatkan Likuiditas Cepat: Nikmati solusi untuk mendapatkan pembayaran invoice dipercepat untuk memaksimalkan arus kas bisnis Anda."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Untuk Principal"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Administrasi invoice jadi ringan: Bank membantu mengurus pencatatan invoice secara digital, menyesuaikan kebutuhan perusahaan Anda.",
+        "Pelunasan tepat waktu tanpa kerja manual: Invoice yang jatuh tempo dibayarkan otomatis lewat dashboard SBS, sehingga tim keuangan bisa fokus pada pekerjaan lain."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Alur Kerja Sampoerna Business Solution (SBS)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Optimalkan transaksi antara Principal dan Supplier dengan dashboard digital. Dengan SBS, Anda dapat mengotomatisasi proses pembayaran dan pengelolaan invoice dengan mudah:"
+    },
+    {
+      "type": "heading",
+      "text": "Mengapa Memilih Sampoerna Business Solution (SBS)?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Solusi perbankan digital yang dirancang agar arus tagihan bisnis Anda berjalan lebih lancar:"
+    },
+    {
+      "type": "paragraph",
+      "text": "Serba otomatis, pekerjaan jadi lebih singkat."
+    },
+    {
+      "type": "paragraph",
+      "text": "Seluruh proses terdokumentasi dan mudah dilacak."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dukungan pendanaan fleksibel lewat fasilitas kredit Bank."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan - Sampoerna Business Solution"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/images/SBS%20Header_v2.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/images/Foto%20Alur%20Kerja%20SBS.webp",
+      "alt": ""
+    }
+  ],
+  "documents": []
+}

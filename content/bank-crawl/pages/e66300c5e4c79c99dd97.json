@@ -1,0 +1,21 @@
+{
+  "path": "/article/suku-bunga-dasar-kredit",
+  "sourceUrl": "https://www.banksampoerna.com/article/suku-bunga-dasar-kredit",
+  "fetchedAt": "2026-12-04T03:03:33.207604+00:00",
+  "httpStatus": 200,
+  "title": "Suku Bunga Dasar Kredit",
+  "blocks": [],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/SBDK-2026.png",
+      "alt": ""
+    }
+  ],
+  "documents": []
+}

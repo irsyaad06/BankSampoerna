@@ -1,0 +1,96 @@
+{
+  "path": "/article/pembiayaan-wholesale",
+  "sourceUrl": "https://www.banksampoerna.com/article/pembiayaan-wholesale",
+  "fetchedAt": "2026-12-04T02:54:53.372835+00:00",
+  "httpStatus": 200,
+  "title": "Pembiayaan Wholesale",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Bank Sahabat Sampoerna menghadirkan beragam solusi pembiayaan untuk membantu pengembangan usaha dengan memberikan solusi pembiayaan produktif untuk penambahan modal kerja maupun investasi dengan minimum pembiayaan Rp30 Miliar dengan jangka waktu hingga 10 tahun."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pinjaman Angsuran (PA):"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "- Produk pinjaman dengan tujuan untuk membiayai kebutuhan investasi dari Bank dengan jangka waktu/tenor pinjaman dapat melebihi 1 tahun"
+    },
+    {
+      "type": "paragraph",
+      "text": "- Fasilitas kredit dengan skema angsuran bulanan, tenor hingga 120 bulan."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pinjaman Tetap (PT):"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Produk pinjaman yang bertujuan untuk membiayai kebutuhan modal kerja dari Bank yang bersifat revolving dengan tenor hingga 12 bulan"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pinjaman Rekening Koran (PRK):"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Merupakan fasilitas pinjaman yang bertujuan untuk membiayai kebutuhan modal kerja dari Bank dengan jangka waktu pengembalian maksimal satu tahun dan dapat diperpanjang sesuai kebutuhan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Keunggulan Pembiayaan Wholesale"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Mengatur arus kas dan mendukung pertumbuhan usaha",
+        "Memberi kemudahan dalam transaksi usaha"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Persyaratan*"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Berbadan hukum Indonesia - Perseroan Terbatas atau CV.",
+        "Memiliki pengalaman usaha minimal 5 (lima) tahun.",
+        "Tidak termasuk kedalam Daftar Hitam Nasional (DHN)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "*Informasi persyaratan selengkapnya dapat diakses melalui Ringkasan Informasi Produk dan Layanan Ringkasan Informasi Produk dan Layanan – Wholesale"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan – Wholesale",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Wholesale.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan – Wholesale",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Wholesale.pdf"
+    }
+  ]
+}

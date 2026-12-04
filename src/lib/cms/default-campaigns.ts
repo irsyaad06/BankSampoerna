@@ -1,0 +1,7 @@
+import type { HeroCampaign } from "./types";
+
+export const defaultCampaigns: HeroCampaign[] = [
+  { label: "BANK SAHABAT SAMPOERNA", title: ["Langkah Anda.", "Tumbuh", "bersama."], description: "Solusi simpanan, pembiayaan, dan layanan digital untuk kebutuhan pribadi serta perkembangan usaha Anda.", cta: "Temukan solusi Anda", href: "#pilihan", tag: "PERSONAL BANKING", caption: "Untuk setiap rencana.", captionBold: "Untuk masa depan Anda.", image: "/smb-hero.webp", alt: "Perempuan mengakses layanan perbankan melalui ponsel" },
+  { label: "SOLUSI BAGI PERTUMBUHAN USAHA", title: ["Usaha Anda.", "Selangkah", "lebih maju."], description: "Dukung kebutuhan modal kerja dan pengembangan usaha dengan pilihan pembiayaan untuk UMKM serta institusi.", cta: "Jelajahi pembiayaan", href: "/product#pembiayaan", tag: "BUSINESS BANKING", caption: "Mendampingi usaha.", captionBold: "Membuka peluang bersama.", image: "/campaign-business.jpg", alt: "Pemilik usaha melayani pelanggan di tokonya" },
+  { label: "SAMPOERNA DIGITAL", title: ["Lebih mudah.", "Lebih dekat.", "Terhubung."], description: "Solusi pembayaran dan integrasi perbankan melalui QRIS, virtual account, serta Open Banking untuk ekosistem bisnis Anda.", cta: "Kenali layanan digital", href: "/sampoerna-digital", tag: "DIGITAL BANKING", caption: "Terhubung dengan kebutuhan.", captionBold: "Selaras dengan langkah Anda.", image: "/campaign-digital-workspace.jpg", alt: "Kolaborasi menggunakan laptop untuk mengakses layanan digital" },
+];

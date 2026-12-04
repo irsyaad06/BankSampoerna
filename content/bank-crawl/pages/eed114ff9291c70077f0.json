@@ -1,0 +1,715 @@
+{
+  "path": "/article/bank-notes",
+  "sourceUrl": "https://www.banksampoerna.com/article/bank-notes",
+  "fetchedAt": "2026-12-04T02:53:59.694291+00:00",
+  "httpStatus": 200,
+  "title": "Bank Notes",
+  "blocks": [
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pengertian Bank Notes Layanan perbankan yang menyediakan transaksi jual beli uang kertas dalam berbagai mata uang asing. Guna untuk mendukung kebutuhan transaksi nasabah, dengan proses yang aman, transparan, dan sesuai regulasi yang berlaku.",
+        "Mata Uang yang Tersedia",
+        "Limit Transaksi Informasi Limit Transaksi Tarik Tunai dan Setor Tunai Valas, sebagai berikut: A. Tarik Tunai Valas B. Setor Tunai Valas",
+        "Informasi Denominasi dan Kondisi Mata Uang"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "USD",
+        "SGD",
+        "AUD",
+        "EUR",
+        "CNY"
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Jenis Mata Uang",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Limit per Bulan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Biaya Provisi",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "USD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "≤ USD 20.000 /per bulan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Bebas biaya",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "> USD 20.000 /per bulan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,20%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "SGD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "≤ SGD 20.000 /per bulan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Bebas biaya",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "> SGD 20.000 /per bulan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,20%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "AUD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "≤ AUD 20.000 /per bulan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Bebas biaya",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "> AUD 20.000 /per bulan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,20%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "EUR",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "≤ EUR 15.000 /per bulan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Bebas biaya",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "> EUR 15.000 /per bulan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,20%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "CNY",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "≤ CNY 100.000 /per bulan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Bebas biaya",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "> CNY 100.000 /per bulan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,20%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Jenis Mata Uang",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Limit per Hari",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Biaya Provisi",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "USD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "≤ USD 50.000 /per hari",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Bebas biaya",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "> USD 50.000 /per hari",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,20%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "SGD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "≤ SGD 50.000 /per hari",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Bebas biaya",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "> SGD 50.000 /per hari",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,20%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "AUD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "≤ AUD 50.000 /per hari",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Bebas biaya",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "> AUD 50.000 /per bulan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,20%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "EUR",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "≤ EUR 30.000 /per hari",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Bebas biaya",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "> EUR 30.000 /per hari",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,20%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "CNY",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "≤ CNY 200.000 /per hari",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Bebas biaya",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "> CNY 200.000 /per hari",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,20%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Mata Uang",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "Denominasi",
+            "header": true,
+            "colSpan": 3,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "1.000",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "100",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "50",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "USD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "GOOD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "GOOD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "SGD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "GOOD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "GOOD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "GOOD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "AUD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "GOOD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "GOOD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "EUR",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "GOOD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "GOOD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "CNY",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "GOOD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Mata Uang",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Kondisi",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Keterangan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "USD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "GOOD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Semua seri kecuali seri M, P, dan Q. Uang kertas yang diterima asli masih mulus, tidak ada lipatan, tidak ada coretan, tidak ada noda, dan kondisi cap tidak menguning.",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "SGD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "GOOD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Uang kertas seri potret pada tahun 1999 – sampai sekarang, denominasi 100 tidak diterima. Kondisi fisik tidak terdapat coretan, tidak ternoda, tidak ada lipatan, tidak berubah warna, tidak terdapat kerusakan fisik (tidak terdapat bekas staples).",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "AUD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "GOOD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Seluruh seri uang kertasnya menggunakan polimer (plastik). Kondisi fisik tidak terdapat coretan, tidak ternoda, tidak ada lipatan, tidak berubah warna, tidak terdapat kerusakan fisik (tidak terdapat bekas staples).",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "EUR",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "GOOD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Uang kertas seri potret yang menampilkan potret Europa dan Seri pertama uang kertas euro menampilkan singkatan nama Bank Sentral Eropa ( European Central Bank/ECB ) dalam lima variasi bahasa, yaitu BCE, ECB, EZB, EKT, dan EKP . Kondisi fisik tidak terdapat coretan,",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan - Bank Notes (Umum)"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Bank Notes (Umum)",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Bank-Notes.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Bank Notes (Umum)",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Bank-Notes.pdf"
+    }
+  ]
+}

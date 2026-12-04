@@ -1,0 +1,123 @@
+{
+  "path": "/laporan-tata-kelola-perusahaan",
+  "sourceUrl": "https://www.banksampoerna.com/laporan-tata-kelola-perusahaan",
+  "fetchedAt": "2026-12-04T02:57:38.665206+00:00",
+  "httpStatus": 200,
+  "title": "Laporan Pelaksanaan Tata Kelola Perusahaan",
+  "blocks": [
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Laporan Pelaksanaan Tata Kelola Perusahaan 2025"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Laporan Pelaksanaan Tata Kelola Perusahaan 2024"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Laporan Pelaksanaan Tata Kelola Perusahaan 2023"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Laporan Pelaksanaan Tata Kelola Perusahaan 2022"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Laporan Pelaksanaan Tata Kelola Perusahaan 2021"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Laporan Pelaksanaan Tata Kelola Perusahaan 2020"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Laporan Pelaksanaan Tata Kelola Perusahaan 2019"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "tetang-kami",
+      "href": "https://www.banksampoerna.com/tetang-kami"
+    },
+    {
+      "label": "Laporan Pelaksanaan Tata Kelola Perusahaan 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan/laporan-pelaksanaan-tata-kelola-perusahaan-2025-20260611101923.pdf"
+    },
+    {
+      "label": "Laporan Pelaksanaan Tata Kelola Perusahaan 2024",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan/laporan-pelaksanaan-tata-kelola-perusahaan-2024-20250430172849.pdf"
+    },
+    {
+      "label": "Laporan Pelaksanaan Tata Kelola Perusahaan 2023",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan/laporan-pelaksanaan-tata-kelola-perusahaan-2023-20250429095714.pdf"
+    },
+    {
+      "label": "Laporan Pelaksanaan Tata Kelola Perusahaan 2022",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan/laporan-pelaksanaan-tata-kelola-perusahaan-2022-20250429151300.pdf"
+    },
+    {
+      "label": "Laporan Pelaksanaan Tata Kelola Perusahaan 2021",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan/laporan-pelaksanaan-tata-kelola-perusahaan-2021-20250429151556.pdf"
+    },
+    {
+      "label": "Laporan Pelaksanaan Tata Kelola Perusahaan 2020",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan/laporan-pelaksanaan-tata-kelola-perusahaan-2020-20250429151446.pdf"
+    },
+    {
+      "label": "Laporan Pelaksanaan Tata Kelola Perusahaan 2019",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan/laporan-pelaksanaan-tata-kelola-perusahaan-2019-20250429140754.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Laporan Pelaksanaan Tata Kelola Perusahaan 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan/laporan-pelaksanaan-tata-kelola-perusahaan-2025-20260611101923.pdf"
+    },
+    {
+      "label": "Laporan Pelaksanaan Tata Kelola Perusahaan 2024",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan/laporan-pelaksanaan-tata-kelola-perusahaan-2024-20250430172849.pdf"
+    },
+    {
+      "label": "Laporan Pelaksanaan Tata Kelola Perusahaan 2023",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan/laporan-pelaksanaan-tata-kelola-perusahaan-2023-20250429095714.pdf"
+    },
+    {
+      "label": "Laporan Pelaksanaan Tata Kelola Perusahaan 2022",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan/laporan-pelaksanaan-tata-kelola-perusahaan-2022-20250429151300.pdf"
+    },
+    {
+      "label": "Laporan Pelaksanaan Tata Kelola Perusahaan 2021",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan/laporan-pelaksanaan-tata-kelola-perusahaan-2021-20250429151556.pdf"
+    },
+    {
+      "label": "Laporan Pelaksanaan Tata Kelola Perusahaan 2020",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan/laporan-pelaksanaan-tata-kelola-perusahaan-2020-20250429151446.pdf"
+    },
+    {
+      "label": "Laporan Pelaksanaan Tata Kelola Perusahaan 2019",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan/laporan-pelaksanaan-tata-kelola-perusahaan-2019-20250429140754.pdf"
+    }
+  ]
+}

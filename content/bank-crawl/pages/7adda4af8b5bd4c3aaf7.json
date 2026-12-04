@@ -1,0 +1,400 @@
+{
+  "path": "/product",
+  "sourceUrl": "https://www.banksampoerna.com/product",
+  "fetchedAt": "2026-12-04T02:53:23.392185+00:00",
+  "httpStatus": 200,
+  "title": "Bank Sahabat Sampoerna",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Pembiayaan"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "ProBiz",
+        "Kredit Mikro",
+        "Kredit UKM",
+        "Pembiayaan Wholesale",
+        "Pembiayaan Institusi Keuangan",
+        "Pembiayaan Khusus"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "ProBiz",
+        "Probiz Expro"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pinjaman Angsuran",
+        "Pinjaman Rekening Koran",
+        "Pinjaman Tetap"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Supplier Financing",
+        "Contractor Financing",
+        "Kredit Alat Berat",
+        "Bank Garansi"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Konsumer"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Tabungan",
+        "Giro dan Deposito",
+        "Transaksi Perbankan",
+        "Layanan Lainnya"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Sampoerna Mobile Saving",
+        "High Yield Saving",
+        "Sampoerna",
+        "Sampoerna Valas",
+        "Hati"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "HYS Personal",
+        "HYS Corporate"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Giro",
+        "Deposito"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Giro",
+        "Giro Sampoerna Valas"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Deposito Sampoerna",
+        "Deposito Sampoerna Valas",
+        "Sampoerna Mobile Time Deposit"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Mobile & Internet Banking",
+        "Kartu Debit",
+        "Tarik/Setor Tunai Tanpa Kartu",
+        "Remittance"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Loket Bank Sampoerna (Alfamart)",
+        "Tarik Tunai di ATM Bank Lain"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Bank Notes",
+        "Safe Deposit Box"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Sampoerna Digital"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Virtual Account & Fund Transfer Host to Host",
+        "Rekening Dana Lender",
+        "Open Banking",
+        "QRIS",
+        "Open API"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Sampoerna Mobile Merchant",
+        "API merchant QRIS"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Program Spesial"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "PDaja.com",
+        "All For #HER"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "",
+      "href": "https://www.banksampoerna.com/"
+    },
+    {
+      "label": "ProBiz",
+      "href": "https://www.banksampoerna.com/probiz"
+    },
+    {
+      "label": "Probiz Expro",
+      "href": "https://www.banksampoerna.com/article/probiz-expro"
+    },
+    {
+      "label": "Kredit Mikro",
+      "href": "https://www.banksampoerna.com/article/kredit-mikro-sampoerna"
+    },
+    {
+      "label": "Pinjaman Angsuran",
+      "href": "https://www.banksampoerna.com/article/pinjaman-angsuran-pa"
+    },
+    {
+      "label": "Pinjaman Rekening Koran",
+      "href": "https://www.banksampoerna.com/article/pinjaman-rekening-koran"
+    },
+    {
+      "label": "Pinjaman Tetap",
+      "href": "https://www.banksampoerna.com/article/pinjaman-tetap-pt"
+    },
+    {
+      "label": "Pembiayaan Wholesale",
+      "href": "https://www.banksampoerna.com/article/pembiayaan-wholesale"
+    },
+    {
+      "label": "Pembiayaan Institusi Keuangan",
+      "href": "https://www.banksampoerna.com/article/pembiayaan-institusi-keuangan"
+    },
+    {
+      "label": "Supplier Financing",
+      "href": "https://www.banksampoerna.com/article/supplier-financing"
+    },
+    {
+      "label": "Contractor Financing",
+      "href": "https://www.banksampoerna.com/article/contractor-financing"
+    },
+    {
+      "label": "Kredit Alat Berat",
+      "href": "https://www.banksampoerna.com/article/kredit-alat-berat"
+    },
+    {
+      "label": "Bank Garansi",
+      "href": "https://www.banksampoerna.com/article/bank-garansi"
+    },
+    {
+      "label": "Sampoerna Mobile Saving",
+      "href": "https://sampoernamobile.banksampoerna.com/our-product/"
+    },
+    {
+      "label": "HYS Personal",
+      "href": "https://www.banksampoerna.com/article/high-yield-saving-personal"
+    },
+    {
+      "label": "HYS Corporate",
+      "href": "https://www.banksampoerna.com/article/high-yield-saving-corporate"
+    },
+    {
+      "label": "Sampoerna",
+      "href": "https://www.banksampoerna.com/article/tabungan-sampoerna"
+    },
+    {
+      "label": "Sampoerna Valas",
+      "href": "https://www.banksampoerna.com/article/tabungan-sampoerna-valas"
+    },
+    {
+      "label": "Hati",
+      "href": "https://www.banksampoerna.com/article/tabungan-hati"
+    },
+    {
+      "label": "Giro",
+      "href": "https://www.banksampoerna.com/article/giro"
+    },
+    {
+      "label": "Giro Sampoerna Valas",
+      "href": "https://www.banksampoerna.com/article/giro-sampoerna-valas"
+    },
+    {
+      "label": "Deposito Sampoerna",
+      "href": "https://www.banksampoerna.com/article/deposito"
+    },
+    {
+      "label": "Deposito Sampoerna Valas",
+      "href": "https://www.banksampoerna.com/article/deposito-sampoerna-valas"
+    },
+    {
+      "label": "Sampoerna Mobile Time Deposit",
+      "href": "https://www.banksampoerna.com/article/sampoerna-mobile-time-deposit"
+    },
+    {
+      "label": "Mobile & Internet Banking",
+      "href": "https://www.banksampoerna.com/article/mobile-internet-banking"
+    },
+    {
+      "label": "Kartu Debit",
+      "href": "https://www.banksampoerna.com/article/kartu-debit"
+    },
+    {
+      "label": "Loket Bank Sampoerna (Alfamart)",
+      "href": "https://sampoernamobile.banksampoerna.com/loket-bank-sampoerna/"
+    },
+    {
+      "label": "Tarik Tunai di ATM Bank Lain",
+      "href": "https://sampoernamobile.banksampoerna.com/tarik-tunai-tanpa-kartu-di-atm-bank-lain/"
+    },
+    {
+      "label": "Remittance",
+      "href": "https://www.banksampoerna.com/article/remittance"
+    },
+    {
+      "label": "Bank Notes",
+      "href": "https://www.banksampoerna.com/article/bank-notes"
+    },
+    {
+      "label": "Safe Deposit Box",
+      "href": "https://www.banksampoerna.com/article/safe-deposit-box"
+    },
+    {
+      "label": "Virtual Account & Fund Transfer Host to Host",
+      "href": "https://www.banksampoerna.com/institusi-keuangan-dan-korporasi/virtual-account-fund-transfer-host-to-host"
+    },
+    {
+      "label": "Rekening Dana Lender",
+      "href": "https://www.banksampoerna.com/institusi-keuangan-dan-korporasi/rekening-dana-lender"
+    },
+    {
+      "label": "Open Banking",
+      "href": "https://www.banksampoerna.com/article/open-banking"
+    },
+    {
+      "label": "Sampoerna Mobile Merchant",
+      "href": "https://www.banksampoerna.com/article/qris-smm"
+    },
+    {
+      "label": "API merchant QRIS",
+      "href": "https://www.banksampoerna.com/article/API-Merchant-QRIS"
+    },
+    {
+      "label": "Open API",
+      "href": "https://openapi.banksampoerna.co.id/"
+    },
+    {
+      "label": "PDaja.com",
+      "href": "https://pdaja.com"
+    },
+    {
+      "label": "All For #HER",
+      "href": "https://www.banksampoerna.com/article/her-cash-solution"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220810095220-probiz.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220810114917-kredit-mikro.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220810114845-kredit-ukm.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/pembiayaan-wholesale-2026093016470382563.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220902230809-pembiayaan-institusi-keuangan.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220810093306-program-spesial.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220810123548-tabungan.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220902231720-giro-dan-deposito.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/transaksi-perbankan-2025050617210203128.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/layanan-lainnya-2025050617301442168.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220809113840-virtual-account-host-to-host.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220809121039-rekening-dana-leader.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220809121951-e-kyc.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20230803102934-qris-smm.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/open-api-2025050617394128634.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/pdajacom-2026031012491949856.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20240109153208-allforher.png",
+      "alt": ""
+    }
+  ],
+  "documents": []
+}

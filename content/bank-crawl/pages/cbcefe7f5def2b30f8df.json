@@ -1,0 +1,479 @@
+{
+  "path": "/article/giro",
+  "sourceUrl": "https://www.banksampoerna.com/article/giro",
+  "fetchedAt": "2026-12-04T02:54:14.319133+00:00",
+  "httpStatus": 200,
+  "title": "Giro",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Simpanan yang memberikan imbal hasil setara deposito yang penarikannya dapat dilakukan setiap saat dengan menggunakan fasilitas cek/ bilyet giro, sarana perintah pembayaran lain ataupun pemindahbukuan."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Gratis buku cek/bilyet giro dan cashback biaya transfer (LLG/SKN,RTGS & BI-Fast).",
+        "Suku bunga setara deposito.",
+        "Dapat diakses melalui layanan Internet Banking Corporate (pada saat pengajuan free hard token perdana dengan syarat saldo min. Rp5 juta).",
+        "Setoran awal hanya Rp1 juta bagi perorangan dan Rp2 juta untuk perusahaan (khusus perorangan mendapat kartu ATM).",
+        "Layanan pribadi melalui Relationship Manager ."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Fitur"
+    },
+    {
+      "type": "heading",
+      "text": "Suku Bunga*"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Tingkat Saldo (Tier)",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Bunga*",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp1 juta - < Rp100 juta",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,25%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp100 juta - < Rp500 juta",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,25%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp500 juta - < Rp5 miliar",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2,00%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp5 miliar - < Rp50 miliar",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "≥ Rp50 miliar",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "3,00%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "*Efektif per 2 November 2026, dapat berubah sewaktu-waktu."
+    },
+    {
+      "type": "paragraph",
+      "text": "Jumlah transfer dan buku cek yang dibebaskan dari biaya:"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Saldo rata-rata bulanan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Gratis SKN*",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Gratis RTGS*",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Gratis BI-FAST *",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Gratis buku cek/BG",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "**Nasabah giro yang belum memiliki fasilitas internet banking",
+            "header": false,
+            "colSpan": 5,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp1 juta - < Rp100 juta",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "–",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "–",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "10x (Minimum saldo akhir hari transaksi Rp10 Juta)",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 5
+          },
+          {
+            "text": "1",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp100 juta - < Rp500 juta",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Tanpa batas",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "10 x",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp500 juta - < Rp5 miliar",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Tanpa batas",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "40 x",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "3",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp5 miliar - < Rp50 miliar",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Tanpa batas",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "50 x",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "4",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp50 miliar",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Tanpa batas",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "60 x",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "5",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Nasabah giro yang sudah memiliki fasilitas internet banking",
+            "header": false,
+            "colSpan": 5,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp1 juta - < Rp100 juta",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "–",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "15x (Minimum saldo akhir hari transaksi Rp10 Juta)",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 5
+          },
+          {
+            "text": "1",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp100 juta - < Rp500 juta",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Tanpa batas",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "20 x",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp500 juta - < Rp5 miliar",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Tanpa batas",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "60 x",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "3",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp5 miliar - < Rp50 miliar",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Tanpa batas",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "80 x",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "4",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp50 miliar",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Tanpa batas",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "100 x",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "5",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "*Menggunakan metode cashback dan akan dibayarkan di bulan berikutnya ** Cashback bagi nasabah yang belum memiliki Internet Banking merupakan cashback bagi transaksi yang dilakukan melalui cabang."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan - Giro (Umum)"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Giro (Umum)",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Giro-Umum.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Giro (Umum)",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Giro-Umum.pdf"
+    }
+  ]
+}

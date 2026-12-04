@@ -1,0 +1,387 @@
+{
+  "path": "/article/tabungan-sampoerna",
+  "sourceUrl": "https://www.banksampoerna.com/article/tabungan-sampoerna",
+  "fetchedAt": "2026-12-04T02:55:35.479717+00:00",
+  "httpStatus": 200,
+  "title": "Tabungan Sampoerna",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Tabungan yang praktis dengan fasilitas gratis penarikan tunai di ATM bank manapun."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Gratis penarikan tunai di ATM bank lain (ATM GPN/ PRIMA/ BERSAMA, mencakup ATM BRI, BCA, Bank Mandiri, BNI, CIMB Niaga, BTN, Bank Panin, Bank Permata, Maybank, Bank Danamon, dsb.)",
+        "Suku bunga kompetitif.",
+        "Dilengkapi dengan Mobile Banking dan Internet Banking.",
+        "Syarat pembukaan yang mudah:"
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Saldo awal minimum",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": ":",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Saldo minimum",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": ":",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp50.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya administrasi bulanan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": ":",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp10.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Fitur"
+    },
+    {
+      "type": "heading",
+      "text": "Suku Bunga*"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Tiering",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Suku Bunga Berjalan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "< Rp500 juta",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,25%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "≥ Rp500 juta",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,00%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "*Efektif per 2 November 2026, dapat berubah sewaktu-waktu."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ketentuan Biaya"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Minimum Pembukaan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Saldo ditahan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp50.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya materai pembukaan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp10.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya admin bulanan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp10.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya penggantian kartu ATM",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp30.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya tarik tunai di ATM PRIMA/BERSAMA",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Gratis 30x/bulan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya transfer di ATM PRIMA/BERSAMA",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp6.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya cek saldo di ATM PRIMA/BERSAMA",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp4.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya LLG/ SKN",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp2.900",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya RTGS",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Counter : Rp30.000 IB : Rp25.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya BI-Fast",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp2.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya Dormant",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp10.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya Tutup Rekening",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp25.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya Token Internet Banking",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Gratis (Saldo Minimum Rp2.000.000)",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya Penggantian Token Internet Banking",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp500.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan - Tabungan Sampoerna (Umum)"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Tabungan Sampoerna (Umum)",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Tabungan-Sampoerna-Umum.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Tabungan Sampoerna (Umum)",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Tabungan-Sampoerna-Umum.pdf"
+    }
+  ]
+}

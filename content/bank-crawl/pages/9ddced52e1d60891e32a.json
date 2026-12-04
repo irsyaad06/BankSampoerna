@@ -1,0 +1,156 @@
+{
+  "path": "/institusi-keuangan-dan-korporasi/e-kyc",
+  "sourceUrl": "https://www.banksampoerna.com/institusi-keuangan-dan-korporasi/e-kyc",
+  "fetchedAt": "2026-12-04T03:02:42.041226+00:00",
+  "httpStatus": 200,
+  "title": "E-KYC",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Apa itu E-KYC"
+    },
+    {
+      "type": "paragraph",
+      "text": "Layanan yang dikembangkan dan ditujukan bagi calon Nasabah yang bermaksud untuk melakukan pembukaan rekening tabungan secara daring melalui platform aplikasi smartphone Nasabah."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Hubungi Kami",
+        "bpd.digital@banksampoerna.com"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Apa Saja Fitur-Fiturnya"
+    },
+    {
+      "type": "paragraph",
+      "text": "Berbagai fitur E-KYC yang dapat Anda manfaatkan dalam membantu kegiatan transaksi bisnis Anda"
+    },
+    {
+      "type": "paragraph",
+      "text": "Verifikasi calon data Nasabah melalui face recognition"
+    },
+    {
+      "type": "paragraph",
+      "text": "Optical Character Recognition (OCR) untuk KTP"
+    },
+    {
+      "type": "paragraph",
+      "text": "Terhubung dengan database DUKCAPIL"
+    },
+    {
+      "type": "paragraph",
+      "text": "Metode video call tanpa bertemu langsung dengan Customer Service atau datang kantor cabang"
+    },
+    {
+      "type": "paragraph",
+      "text": "Layanan digital on-boarding E-KYC dapat diintregasi dengan aplikasi internal dan aplikasi lainnya"
+    },
+    {
+      "type": "paragraph",
+      "text": "Modul E-KYC yang dikembangkan dipastikan telah memenuhi 2 (dua) factors authentication"
+    },
+    {
+      "type": "heading",
+      "text": "Apa Saja Keuntungannya"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ada sejumlah keuntungan yang akan Anda dapatkan bila menggunakan layanan E-KYC."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pembukaan Rekening Secara Online Membantu calon Nasabah untuk melakukan pengajuan pembukaan rekening secara online dengan cepat dan mudah.",
+        "Fleksibel E-KYC juga mendukung Video Call sehingga pelanggan tidak perlu ke kantor cabang, calon Nasabah juga dapat melakukan pemilihan jadwal Video call sendiri, proses verifikasi yang dilakukan secara digital dan realtime .",
+        "Aman dan Handal Pembukaan rekening dengan verifikasi akurat dan data terjamin."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan – Consumer API Open Banking"
+    },
+    {
+      "type": "heading",
+      "text": "Layanan Lainnya"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virtual Account & Fund Transfer Host to Host"
+    },
+    {
+      "type": "paragraph",
+      "text": "Rekening Dana Lender"
+    }
+  ],
+  "links": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan – Consumer API Open Banking",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Consumer-OpenAPI.pdf"
+    },
+    {
+      "label": "Virtual Account & Fund Transfer Host to Host",
+      "href": "https://www.banksampoerna.com/institusi-keuangan-dan-korporasi/virtual-account-fund-transfer-host-to-host"
+    },
+    {
+      "label": "Rekening Dana Lender",
+      "href": "https://www.banksampoerna.com/institusi-keuangan-dan-korporasi/rekening-dana-lender"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/e-kyc-20220630215431.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/fitur/20220825102952-verifikasi-calon-data-nasabah-melalui-face-recognition.png",
+      "alt": "Verifikasi calon data Nasabah melalui face recognition"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/fitur/20220825104340-optical-character-recognition-ocr-untuk-ktp.png",
+      "alt": "Optical Character Recognition (OCR) untuk KTP"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/fitur/20220825104803-terhubung-dengan-database-dukcapil.png",
+      "alt": "Terhubung dengan database DUKCAPIL"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/fitur/20220825110103-metode-video-call-tanpa-bertemu-langsung-dengan-customer-service-atau-datang-kantor-cabang.png",
+      "alt": "Metode video call tanpa bertemu langsung dengan Customer Service atau datang kantor cabang"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/fitur/20220825111436-layanan-digital-on-boarding-e-kyc-dapat-diintregasi-dengan-aplikasi-internal-dan-aplikasi-lainnya.png",
+      "alt": "Layanan digital on-boarding E-KYC dapat diintregasi dengan aplikasi internal dan aplikasi lainnya"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/fitur/20220825112151-modul-e-kyc-yang-dikembangkan-dipastikan-telah-memenuhi-2-dua-factors-authentication.png",
+      "alt": "Modul E-KYC yang dikembangkan dipastikan telah memenuhi 2 (dua) factors authentication"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/benefit-e-kyc-20220630215431.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/syarat-e-kyc-20220630215431.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/virtual-account-fund-transfer-host-to-host-2025071615023247936.jpg",
+      "alt": "Virtual Account & Fund Transfer Host to Host"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/cover-rekening-dana-lender-20220630214841.png",
+      "alt": "Rekening Dana Lender"
+    }
+  ],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan – Consumer API Open Banking",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Consumer-OpenAPI.pdf"
+    }
+  ]
+}

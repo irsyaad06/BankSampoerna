@@ -1,0 +1,59 @@
+{
+  "path": "/article/fitur-produk-syarat-dan-dokumen",
+  "sourceUrl": "https://www.banksampoerna.com/article/fitur-produk-syarat-dan-dokumen",
+  "fetchedAt": "2026-12-04T03:03:09.072587+00:00",
+  "httpStatus": 200,
+  "title": "Fitur Produk, Syarat dan Dokumen",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Fitur:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pinjaman Rekening Koran ( Kredit Revolving) atau Pinjaman Angsuran ( Kredit Non-Revolving).",
+        "Jangka waktu minimum 1 Tahun dan dapat di review kembali.",
+        "Kemudahan Transaksi dengan Internet Banking Bank Sahabat Sampoerna."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Syarat :"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Tidak memiliki tunggakan di lembaga manapun.",
+        "Seluruh fasilitas pinjaman yang dimiliki berdasarkan hasil penelusuran Sistem Informasi Debitur OJK/ BI Checking berstatus lancar.",
+        "Telah menjalankan usaha minimal 2 (dua) tahun."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Dokumen :"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Company Profile.",
+        "Legalitas Hukum : Akta Pendirian beserta Perubahannya dan Akta Terakhir, Surat Keputusan Menteri Hukum dan Hak Asasi Manusia.",
+        "Legalitas Usaha : KTP, SKDP, SIUP, NIB, & NPWP.",
+        "Rekening Bank 3 bulan terakhir.",
+        "Laporan Keuangan 2 tahun terakhir.",
+        "Dokumen Jaminan."
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    }
+  ],
+  "images": [],
+  "documents": []
+}

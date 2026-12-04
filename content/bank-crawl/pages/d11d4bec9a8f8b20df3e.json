@@ -1,0 +1,364 @@
+{
+  "path": "/article/API-Merchant-QRIS",
+  "sourceUrl": "https://www.banksampoerna.com/article/API-Merchant-QRIS",
+  "fetchedAt": "2026-12-04T02:53:50.272308+00:00",
+  "httpStatus": 200,
+  "title": "API Merchant QRIS",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "API Merchant QRIS merupakan solusi digital yang memudahkan penyedia layanan pembayaran (merchant aggregator) dalam mengelola penerimaan pembayaran oleh Merchant secara langsung menggunakan QRIS."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fitur Unggulan"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Membuat QRIS statis atau dinamis secara otomatis",
+        "Terima informasi transaksi saat terjadi pembayaran",
+        "Proses pengembalian dana dengan mudah",
+        "Pengecekan status pembayaran",
+        "Pengecekan saldo",
+        "Pengecekan riwayat transaksi"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Manfaat"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Mudah diintegrasikan Mengikuti Standar Nasional Open API Pembayaran (SNAP) yang ditetapkan oleh Bank Indonesia",
+        "Transaksi Real-Time Mendukung pembayaran QRIS secara langsung dan cepat.",
+        "Efisien dan Modern Mendukung digitalisasi bisnis Anda."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Berapa Biaya Merchant Discount Rate (MDR)?"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Jenis Merchant",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Kategori",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Nominal Transaksi",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "MDR",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Reguler",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 4
+          },
+          {
+            "text": "Usaha Mikro (UMI)",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "≤ Rp500.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": ">Rp500.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,3%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Usaha Kecil (UKE), Usaha Menengah (UME), dan Usaha Besar (UBE)",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "≤ Rp100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "> Rp100.0000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,7%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Khusus",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 5
+          },
+          {
+            "text": "Pendidikan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "≤ Rp100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": ">Rp100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,6%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Stasiun Pengisian Bahan Bakar Umum (SPBU)",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "≤ Rp100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": ">Rp100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,4%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Badan Layanan Umum (BLU), Public Service Obligation (PSO), Government to People (G2P) seperti Bantuan Sosial (Bansos), People to Government(P2G) antara lain Pajak, Paspor, dan Donasi Sosial (Nirlaba)",
+            "header": false,
+            "colSpan": 2,
+            "rowSpan": 1
+          },
+          {
+            "text": "0%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Bank Sahabat Sampoerna membuka peluang kerja sama dengan Merchant Aggregator dengan skema pembagian biaya Merchant Discount Rate (MDR) dari transaksi QRIS"
+    },
+    {
+      "type": "paragraph",
+      "text": "Kategori Usaha (Sesuai UU No. 20 Tahun 2008)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Kategori",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Kriteria*",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Usaha Mikro",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Kekayaan bersih sampai dengan Rp50 juta atau penjualan per tahun s.d. Rp300 juta.",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Usaha Kecil",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Kekayaan bersih lebih dari Rp50 juta s.d. Rp500 juta atau penjualan per tahun lebih dari Rp300 juta s.d. Rp2,5 miliar.",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Usaha Menengah",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Kekayaan bersih lebih dari Rp500 juta s.d. Rp10 miliar atau penjualan per tahun lebih dari Rp2,5 miliar s.d. Rp50 miliar.",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Usaha Besar",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Lebih besar dari kriteria Usaha Menengah",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "*) Tidak termasuk tanah dan bangunan tempat usaha"
+    },
+    {
+      "type": "paragraph",
+      "text": "Jika Anda memiliki pertanyaan lebih lanjut mengenai layanan API Merchant QRIS, silakan hubungi kami melalui email: bpd.digital@banksampoerna.com"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan - Application Programming Interface (API) Merchant QRIS"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "qris",
+      "href": "https://openapi.banksampoerna.co.id/api-products/qris"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Application Programming Interface (API) Merchant QRIS",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-QRIS-API.pdf"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/WebQRIS_Header_id.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/gambar%20api%20qris.jpg",
+      "alt": ""
+    }
+  ],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Application Programming Interface (API) Merchant QRIS",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-QRIS-API.pdf"
+    }
+  ]
+}

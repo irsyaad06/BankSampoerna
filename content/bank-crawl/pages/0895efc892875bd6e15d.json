@@ -1,0 +1,393 @@
+{
+  "path": "/article/qris-smm",
+  "sourceUrl": "https://www.banksampoerna.com/article/qris-smm",
+  "fetchedAt": "2026-12-04T02:55:14.504475+00:00",
+  "httpStatus": 200,
+  "title": "QRIS SMM",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "QRIS Sampoerna Mobile Merchant"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ajukan QRIS Sampoerna Mobile Merchant agar bisnis kamu bisa menerima pembayaran QRIS dan melakukan aktivitas perbankan lainnya secara mudah, cepat, dan terjangkau."
+    },
+    {
+      "type": "paragraph",
+      "text": "Transaksi Cepat"
+    },
+    {
+      "type": "paragraph",
+      "text": "Terima pembayaran lebih mudah dan cepat, tanpa repot cari kembalian"
+    },
+    {
+      "type": "paragraph",
+      "text": "Real Time"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pembayaran langsung diterima dan dapat dicek saat itu juga"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mudah"
+    },
+    {
+      "type": "paragraph",
+      "text": "Kemudahan dalam proses registrasi, refund , dan dapat memonitor transaksi hanya dengan satu aplikasi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fleksibel"
+    },
+    {
+      "type": "paragraph",
+      "text": "Menyediakan lebih banyak alternatif metode pembayaran bagi pelanggan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Jenis Produk QRIS"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "QR Statis",
+        "QR Dinamis"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Gambar kode QRIS ditampilkan dalam bentuk stiker/ tent card , sehingga dapat digunakan untuk semua transaksi pembayaran",
+        "Akses settlement dan report secara real time",
+        "Notifikasi pembayaran secara real time melalui email dan aplikasi Sampoerna Mobile Merchant"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Memudahkan pelanggan dalam bertransaksi karena nominal pembayaran sudah tercantum pada kode QR",
+        "1 kode QR hanya untuk 1 transaksi",
+        "Notifikasi pembayaran secara real time melalui email dan aplikasi Sampoerna Mobile Merchant"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Fitur-Fitur Sampoerna Mobile Merchant"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dapat membuat kode QR"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cek Status Transaksi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Notifikasi Pembayaran"
+    },
+    {
+      "type": "paragraph",
+      "text": "Refund Transaksi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cek Profil"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cek saldo dan laporan mutasi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Akun terproteksi kata sandi"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Jenis Merchant",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Kategori",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Nominal Transaksi",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "MDR",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Reguler",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 4
+          },
+          {
+            "text": "Usaha Mikro (UMI)",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "≤ Rp500.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": ">Rp500.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,3%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Usaha Kecil (UKE), Usaha Menengah (UME), dan Usaha Besar (UBE)",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "≤ Rp100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "> Rp100.0000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,7%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Khusus",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 5
+          },
+          {
+            "text": "Pendidikan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "≤ Rp100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": ">Rp100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,6%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Stasiun Pengisian Bahan Bakar Umum (SPBU)",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "≤ Rp100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": ">Rp100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,4%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Badan Layanan Umum (BLU), Public Service Obligation (PSO), Government to People (G2P) seperti Bantuan Sosial (Bansos), People to Government(P2G) antara lain Pajak, Paspor, dan Donasi Sosial (Nirlaba)",
+            "header": false,
+            "colSpan": 2,
+            "rowSpan": 1
+          },
+          {
+            "text": "0%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Frequently Asked Questions (FAQs)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Apa itu QRIS?",
+        "Merupakan standar kode QR untuk sistem pembayaran di Indonesia yang dikembangkan oleh Bank Indonesia agar proses transaksi dengan kode QR menjadi lebih mudah, cepat, dan terjangkau.",
+        "Apa Saja Kelebihan Menggunakan QRIS?",
+        "Bagi konsumen: tersedianya pembayaran digital yang mudah, cepat, dan terjangkau.",
+        "Bagi pemilik bisnis: lebih mudah dan cepat menerima dan memonitor transaksi melalui aplikasi.",
+        "Apa Saja Syarat & Ketentuan Penggunaan QRIS?",
+        "Untuk melihat detail syarat dan ketentuan QRIS dapat klik di sini",
+        "Bagaimana Cara Mengetahui Informasi QRIS Bank Sahabat Sampoerna?",
+        "Informasi lebih lanjut mengenai QRIS dapat mengunjungi kantor Cabang Bank Sahabat Sampoerna terdekat atau menghubungi Call Center melalui 1500 035 dan email callcenter@banksampoerna.com"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "details",
+      "href": "https://play.google.com/store/apps/details?id=com.dwidasa.bss.mbqris.android&pli=1"
+    },
+    {
+      "label": "id1613710960",
+      "href": "https://apps.apple.com/id/app/sampoerna-mobile-merchant/id1613710960"
+    },
+    {
+      "label": "klik di sini",
+      "href": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/files/SK%20SMM.pdf"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - QRIS Sampoerna Mobile Merchant",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-QRIS.pdf"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/gambar.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/playstore.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/appstore.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/transaksi_cepat-2.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/real_time-2.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/mudah-2.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/fleksibel-2.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/gambar-2.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/cek.png",
+      "alt": ""
+    }
+  ],
+  "documents": [
+    {
+      "label": "klik di sini",
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/files/SK%20SMM.pdf"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - QRIS Sampoerna Mobile Merchant",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-QRIS.pdf"
+    }
+  ]
+}

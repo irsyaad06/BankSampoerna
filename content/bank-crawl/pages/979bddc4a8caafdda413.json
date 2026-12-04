@@ -1,0 +1,216 @@
+{
+  "path": "/about",
+  "sourceUrl": "https://www.banksampoerna.com/about",
+  "fetchedAt": "2026-12-04T02:53:35.407721+00:00",
+  "httpStatus": 200,
+  "title": "Tentang Kami",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Profil Bank Sampoerna"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Bank Sahabat Sampoerna",
+        "Visi Misi dan Nilai Perusahaan"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Manajemen"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Manajemen"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Pemegang Saham"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pemegang Saham"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Peristiwa Penting"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Peristiwa Penting"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Berita dan CSR"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Berita",
+        "Siaran Pers",
+        "Kepedulian Sosial"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Penghargaan"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Penghargaan"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Mitra"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Mitra"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Karir"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Karir"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Tata Kelola Perusahaan"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Laporan Tata Kelola Perusahaan"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "",
+      "href": "https://www.banksampoerna.com/"
+    },
+    {
+      "label": "Bank Sahabat Sampoerna",
+      "href": "https://www.banksampoerna.com/article/bank-sahabat-sampoerna"
+    },
+    {
+      "label": "Visi Misi dan Nilai Perusahaan",
+      "href": "https://www.banksampoerna.com/article/visi-misi-dan-nilai-perusahaan"
+    },
+    {
+      "label": "Manajemen",
+      "href": "https://www.banksampoerna.com/about/management"
+    },
+    {
+      "label": "Pemegang Saham",
+      "href": "https://www.banksampoerna.com/article/pemegang-saham"
+    },
+    {
+      "label": "Peristiwa Penting",
+      "href": "https://www.banksampoerna.com/article/peristiwa-penting"
+    },
+    {
+      "label": "Berita",
+      "href": "https://www.banksampoerna.com/news"
+    },
+    {
+      "label": "Siaran Pers",
+      "href": "https://www.banksampoerna.com/siaran-pers"
+    },
+    {
+      "label": "Kepedulian Sosial",
+      "href": "https://www.banksampoerna.com/social"
+    },
+    {
+      "label": "Penghargaan",
+      "href": "https://www.banksampoerna.com/awards"
+    },
+    {
+      "label": "Mitra",
+      "href": "https://www.banksampoerna.com/article/mitra-korporasi-dan-strategis"
+    },
+    {
+      "label": "Karir",
+      "href": "https://www.banksampoerna.com/career"
+    },
+    {
+      "label": "Laporan Tata Kelola Perusahaan",
+      "href": "https://www.banksampoerna.com/laporan-tata-kelola-perusahaan"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220630135808-visi-misi-dan-nilai-perusahaan.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220809141508-visi-misi-dan-nilai-perusahaan.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220809134159-manajemen.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220809142336-pemegang-saham.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220809135641-peristiwa-penting.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220809131037-berita.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220809133107-siaran-pers.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220809130645-kepedulian-sosial.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220809134747-penghargaan.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220809125243-mitra.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220817173449-karir.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/proses-peningkatan-kualitas-layanan-2024081415500817024.png",
+      "alt": ""
+    }
+  ],
+  "documents": []
+}
