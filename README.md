@@ -31,6 +31,30 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 
 ## Deploy on Vercel
 
+The CMS requires Node.js 22.13+ with `node:sqlite` support (Node.js 24.x is
+recommended on Vercel). The application directory is read-only on Vercel, so
+SQLite defaults to `sampoerna-cms/sampoerna-cms.sqlite` inside the operating
+system's temporary directory when `VERCEL=1`. Local/self-hosted deployments
+continue to use `.data/sampoerna-cms.sqlite`.
+
+**Vercel storage is temporary and instance-local.** CMS edits, publications,
+sessions, and audit history may disappear after a cold start or redeployment,
+and are not shared between function instances. Use this deployment for preview
+only; use an external database for a durable, multi-instance CMS. Setting
+`CMS_DATABASE_PATH` overrides the default location, but does not make Vercel
+storage persistent. Remove an override pointing into `/var/task` or `.data`
+before redeploying.
+
+Production CMS login still requires `CMS_EDITOR_PASSWORD`,
+`CMS_REVIEWER_PASSWORD`, `CMS_PUBLISHER_PASSWORD`, and `CMS_ADMIN_PASSWORD`
+(at least 14 characters each). Demo credentials are not enabled in production.
+
+Check database path selection and writable-directory initialization with:
+
+```bash
+node --experimental-strip-types --test scripts/test-database-path.mjs
+```
+
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
