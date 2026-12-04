@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { DirectionIcon } from "./direction-icon";
 import { NavigationIcon, type NavigationIconName } from "./navigation-icons";
 import { localSourceHref, type SourcePage } from "./source-content";
 import { SourceArticle } from "./source-article";
@@ -28,9 +29,9 @@ export function CategoryContent({ source, knownPaths }: { source: SourcePage; kn
         <div className="category-card-top"><span className="category-card-icon"><NavigationIcon name={digital ? (index > 2 ? "qris" : "api") : icons[index % icons.length]} /></span><span>{String(index + 1).padStart(2, "0")}</span></div>
         <h3>{section.title}</h3>
         {section.paragraphs.map((text) => <p key={text}>{text}</p>)}
-        <div className="category-card-links">{links.map((link) => <Link key={link.href} href={link.href}><span>{digital ? "Jelajahi layanan" : link.label}</span><span aria-hidden="true">↗</span></Link>)}</div>
+        <div className="category-card-links">{links.map((link) => <Link key={link.href} href={link.href}><span>{digital ? "Jelajahi layanan" : link.label}</span><span aria-hidden="true"><DirectionIcon /></span></Link>)}</div>
       </section>;
     })}</div>
-    <div className="category-help"><div><span className="category-section-kicker">SELALU ADA SAHABAT</span><h3>Mari temukan langkah berikutnya.</h3></div><Link href="/contact">Bicara dengan kami <span aria-hidden="true">↗</span></Link></div>
+    <div className="category-help"><div><span className="category-section-kicker">SELALU ADA SAHABAT</span><h3>Mari temukan langkah berikutnya.</h3></div><Link href="/contact">Bicara dengan kami <span aria-hidden="true"><DirectionIcon /></span></Link></div>
   </section>;
 }

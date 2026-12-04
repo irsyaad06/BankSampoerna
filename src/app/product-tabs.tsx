@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { DirectionIcon } from "./direction-icon";
 import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import type { BankLink } from "./corporate";
 
@@ -38,6 +39,6 @@ export function ProductTabs({ groups }: { groups: Partial<Record<string, BankLin
   }
   return <div className="product-category-browser">
     <div className="product-category-tabs" ref={tabs} role="tablist" aria-label="Kategori produk dan layanan">{entries.map(([name, links], index) => <button key={name} id={`tab-${slug(name)}`} type="button" role="tab" aria-selected={active === name} aria-controls={`panel-${slug(name)}`} tabIndex={active === name ? 0 : -1} onClick={() => select(name)} onKeyDown={(event) => navigate(event, index)}>{name}<span>{String(links?.length ?? 0).padStart(2, "0")}</span></button>)}</div>
-    {entries.map(([name, links]) => <section key={name} id={`panel-${slug(name)}`} className="category-tab-panel" role="tabpanel" aria-labelledby={`tab-${slug(name)}`} hidden={active !== name} tabIndex={0}><div className="category-panel-heading"><h2>{name}</h2><span>{links?.length ?? 0} produk & layanan</span></div><div className="category-product-links">{links?.map((link, index) => { const content = <><span className="category-product-number">{String(index + 1).padStart(2, "0")}</span><span>{link.label}</span><span className="category-product-arrow" aria-hidden="true">↗</span></>; return link.href.startsWith("/") ? <Link key={link.href} href={link.href}>{content}</Link> : <a key={link.href} href={link.href}>{content}</a>; })}</div></section>)}
+    {entries.map(([name, links]) => <section key={name} id={`panel-${slug(name)}`} className="category-tab-panel" role="tabpanel" aria-labelledby={`tab-${slug(name)}`} hidden={active !== name} tabIndex={0}><div className="category-panel-heading"><h2>{name}</h2><span>{links?.length ?? 0} produk & layanan</span></div><div className="category-product-links">{links?.map((link, index) => { const content = <><span className="category-product-number">{String(index + 1).padStart(2, "0")}</span><span>{link.label}</span><span className="category-product-arrow" aria-hidden="true"><DirectionIcon /></span></>; return link.href.startsWith("/") ? <Link key={link.href} href={link.href}>{content}</Link> : <a key={link.href} href={link.href}>{content}</a>; })}</div></section>)}
   </div>;
 }

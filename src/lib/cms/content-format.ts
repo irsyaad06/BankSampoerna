@@ -4,6 +4,8 @@ export function blocksToText(blocks: ContentBlock[]) {
   return blocks.map((block) => {
     if (block.type === "heading") return `## ${block.text}`;
     if (block.type === "paragraph") return block.text;
+    if (block.type === "quote") return `> ${block.text}${block.attribution ? `\n> — ${block.attribution}` : ""}`;
+    if (block.type === "image") return `![${block.alt}](${block.src})${block.caption ? `\n${block.caption}` : ""}`;
     if (block.type === "list") return block.items.map((item, index) => `${block.ordered ? `${index + 1}.` : "-"} ${item}`).join("\n");
     if (block.type === "table") return block.rows.map((row) => `| ${row.map((cell) => cell.text.replace(/\|/g, "/")).join(" | ")} |`).join("\n");
     return "";

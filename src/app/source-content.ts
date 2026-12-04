@@ -1,11 +1,9 @@
 import collected from "./data/crawled-content.json";
 import quality from "./data/crawl-quality.json";
+import type { CmsEntry, ContentBlock, ContentModel } from "@/lib/cms/types";
 
 export type SourceCell = { text: string; header: boolean; colSpan: number; rowSpan: number };
-export type SourceBlock =
-  | { type: "heading" | "paragraph"; text: string }
-  | { type: "list"; ordered: boolean; items: string[] }
-  | { type: "table"; rows: SourceCell[][] };
+export type SourceBlock = ContentBlock;
 export type SourcePage = {
   path: string;
   title: string;
@@ -16,6 +14,9 @@ export type SourcePage = {
   links: { label: string; href: string }[];
   images: { url: string; alt: string }[];
   documents: { label: string; url: string }[];
+  model?: ContentModel;
+  presentation?: Record<string, string>;
+  entries?: CmsEntry[];
 };
 
 function safeUrl(value: string) {

@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { DirectionIcon } from "../../direction-icon";
 import { useState } from "react";
 import { CustomSelect } from "@/app/custom-select";
 import { type CmsAudit, type CmsUser, roleLabels } from "@/lib/cms/types";
@@ -16,7 +17,7 @@ export function AuditList({ events, integrity, user }: { events: CmsAudit[]; int
     <section className="cms-card">
       <div className="cms-audit-toolbar"><label className="cms-search-field"><CmsIcon name="search" size={17} /><input aria-label="Cari jejak audit" value={query} onChange={(event) => { setQuery(event.target.value); setPage(0); }} placeholder="Cari aktor, konten, atau catatan…" /></label><CustomSelect label="Jenis aktivitas" value={action} onChange={(value) => { setAction(value); setPage(0); }} options={[{ value: "all", label: "Semua aktivitas" }, ...Object.entries(actionLabels).map(([value, label]) => ({ value, label }))]} /></div>
       {filtered.length ? <div className="cms-table-wrap"><table className="cms-table cms-audit-table"><thead><tr><th>Aktivitas & konten</th><th>Penanggung jawab</th><th>Waktu</th><th>Integritas</th></tr></thead><tbody>{filtered.slice(page * 15, (page + 1) * 15).map((event) => <tr key={event.id}><td><strong>{actionLabels[event.action] || event.action}</strong><span>{event.title}</span><small>{event.note}</small></td><td><strong>{event.actorName}</strong><small>{roleLabels[event.actorRole as keyof typeof roleLabels] || event.actorRole}</small></td><td className="cms-date-cell">{cmsDate(event.createdAt, true)} WIB</td><td><code title={event.hash}>{event.hash.slice(0, 10)}…</code></td></tr>)}</tbody></table></div> : <CmsEmpty title="Belum ada aktivitas yang sesuai." description="Coba filter lain atau lakukan perubahan konten untuk mulai mencatat aktivitas." />}
-      <div className="cms-pagination"><span>{filtered.length} dari maksimal 500 peristiwa terbaru</span><div><button type="button" disabled={page === 0} onClick={() => setPage(page - 1)}>← Sebelumnya</button><span>{pages ? page + 1 : 0} / {pages}</span><button type="button" disabled={page + 1 >= pages} onClick={() => setPage(page + 1)}>Berikutnya →</button></div></div>
+      <div className="cms-pagination"><span>{filtered.length} dari maksimal 500 peristiwa terbaru</span><div><button type="button" disabled={page === 0} onClick={() => setPage(page - 1)}><DirectionIcon direction="left" /> Sebelumnya</button><span>{pages ? page + 1 : 0} / {pages}</span><button type="button" disabled={page + 1 >= pages} onClick={() => setPage(page + 1)}>Berikutnya <DirectionIcon direction="right" /></button></div></div>
     </section>
   </>;
 }
