@@ -10,6 +10,7 @@ import "./header.css";
 import "./exchange.css";
 import "./image-loading.css";
 import "./category.css";
+import "./editorial-pages.css";
 
 export const metadata: Metadata = {
   title: { default: "Bank Sahabat Sampoerna", template: "%s | Bank Sahabat Sampoerna" },

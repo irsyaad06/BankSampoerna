@@ -12,6 +12,8 @@ import { SourceNews } from "../../source-news";
 import { cmsSourcePage, publicCmsPage } from "@/lib/cms/public";
 import { CategoryHero } from "../../category-hero";
 import { CategoryContent } from "../../category-content";
+import { AboutPage } from "../../about-page";
+import { OpenBankingPage } from "../../open-banking-page";
 
 type Props = { params: Promise<{ path: string[] }> };
 export const dynamicParams = true;
@@ -46,6 +48,8 @@ export default async function BankDetail({ params }: Props) {
   const knownPaths = new Set(["/", ...bankPages.map((entry) => entry.path)]);
   const category = ["/product", "/sampoerna-digital", "/about"].includes(page.path);
   const categoryContent = source && ["/about", "/sampoerna-digital"].includes(page.path);
+  if (page.path === "/about" && source) return <AboutPage source={source} title={page.title} knownPaths={knownPaths} profile={cmsSourcePage("/article/bank-sahabat-sampoerna") || getSourcePage("/article/bank-sahabat-sampoerna")} vision={cmsSourcePage("/article/visi-misi-dan-nilai-perusahaan") || getSourcePage("/article/visi-misi-dan-nilai-perusahaan")} />;
+  if (page.path === "/article/open-banking" && source) return <OpenBankingPage source={source} title={page.title} />;
   const relatedLinks = useSource && source ? source.links.filter((link) => !source.documents.some((document) => document.url === link.href) && new URL(link.href).pathname.replace(/\/$/, "") !== page.path).map((link) => {
     const path = new URL(link.href).pathname.replace(/\/$/, "") || "/";
     const target = bankPages.find((entry) => entry.path === path);
