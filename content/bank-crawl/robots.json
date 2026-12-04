@@ -1,0 +1,5 @@
+{
+  "url": "https://www.banksampoerna.com/robots.txt",
+  "fetchedAt": "2026-12-04T02:53:14.052712+00:00",
+  "text": "User-agent: *\nAllow: /\nCrawl-delay: 3\nSitemap: http://banksampoerna.com/sitemap.xml\nDisallow: /backend/\n"
+}

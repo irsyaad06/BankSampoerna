@@ -1,0 +1,60 @@
+{
+  "path": "/article/contractor-financing",
+  "sourceUrl": "https://www.banksampoerna.com/article/contractor-financing",
+  "fetchedAt": "2026-12-04T02:54:05.302711+00:00",
+  "httpStatus": 200,
+  "title": "Contractor Financing",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pinjaman yang diberikan kepada para kontraktor dari perusahaan mitra Bank Sampoerna untuk pelaksanaan proyek."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fitur:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Jenis fasilitas: Pinjaman Tetap dan Pinjaman Rekening Koran.",
+        "Plafon pinjaman maksimum sebesar Rp10 miliar.",
+        "Jangka waktu pinjaman adalah 1 (satu) tahun.",
+        "Masa penarikan atau aktivasi kredit, yaitu 3 (tiga) bulan sejak penandatanganan Perjanjian Kredit."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Persyaratan:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Telah menjalankan usaha minimal 3 (tiga) tahun.",
+        "Memiliki pengalaman sebagai kontraktor minimal selama 1 (satu) tahun."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan - Contractor Financing (Umum)"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Contractor Financing (Umum)",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Contractor-Financing.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Contractor Financing (Umum)",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Contractor-Financing.pdf"
+    }
+  ]
+}

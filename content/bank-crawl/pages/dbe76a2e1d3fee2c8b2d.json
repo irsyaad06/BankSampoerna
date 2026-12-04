@@ -1,0 +1,1307 @@
+{
+  "path": "/article/remittance",
+  "sourceUrl": "https://www.banksampoerna.com/article/remittance",
+  "fetchedAt": "2026-12-04T02:55:17.525133+00:00",
+  "httpStatus": 200,
+  "title": "Remittance",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Layanan Remittance adalah layanan transfer yang disediakan Bank Sahabat Sampoerna untuk nasabah dalam mengirimkan dan menerima uang dalam bentuk valuta asing (valas) ke luar negeri maupun ke dalam negeri."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Layanan Remittance berlaku untuk nasabah perorangan maupun nasabah korporasi.",
+        "Dalam melakukan transaksi Remittance , nasabah harus memiliki rekening Tabungan Sampoerna Valas dan/atau Giro Sampoerna Valas atau memiliki rekening Tabungan/Giro non-valas lainnya sebagai rekening sumber dana.",
+        "Layanan berlaku untuk Warga Negara Indonesia (WNI) maupun Warga Negara Asing (WNA).",
+        "Biaya yang terjangkau",
+        "Layanan Remittance dapat dilakukan di Kantor Cabang (KC)/ Kantor Cabang Pembantu (KCP) Bank Sahabat Sampoerna berikut:",
+        "Layanan Remittance dibagi menjadi dua yaitu: a. Remittance Direct Settlement (Penyelesaian Langsung) Layanan transfer dana valuta asing di dalam negeri yang diproses secara real time . Menggunakan bank koresponden yang ada di Indonesia untuk menyelesaikan transaksi. b. Remittance Non-Direct Settlement (Dengan Bank Perantara) Layanan transfer dana valuta asing ke luar negeri atau dalam negeri yang tidak diproses secara real-time . Menggunakan bank koresponden/perantara untuk menyelesaikan transaksi."
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Sampoerna Strategic",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Puri Indah",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Surabaya",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Gading Serpong",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Kelapa Gading",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Medan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Pluit",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Jababeka",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Makassar",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Tanah Abang",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Bandung",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Layanan Remittance Direct-Settlement"
+    },
+    {
+      "type": "paragraph",
+      "text": "a. mata uang USD"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mandiri Direct Settlement (MDS)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Jenis Biaya",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Biaya",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Outgoing Remittance (layanan transfer dana BSS ke bank lain di dalam negeri)",
+            "header": false,
+            "colSpan": 2,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "BEN/SHA 1",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Transfer ke Bank mandiri",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,125% min. USD 10 - maks. USD 50",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Transfer ke bank lain",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,125% min. USD 17,5 - maks. USD 50",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "OUR 2",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Transfer ke Bank mandiri",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "USD 25",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Transfer ke bank lain",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "USD 25",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Incoming Remittance (layanan transfer dana BSS ke bank lain di dalam negeri)",
+            "header": false,
+            "colSpan": 2,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "BEN/SHA 1",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Transfer ke Bank mandiri",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "USD 10",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Transfer ke bank lain",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "USD 17,5",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "OUR 2",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Transfer ke Bank mandiri",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "USD 10",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Transfer ke bank lain",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "USD 17,5",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "BCA Direct Settlement (BDS)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Jenis Biaya",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Biaya",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Outgoing Remittance (layanan transfer dana BSS ke bank lain di dalam negeri)",
+            "header": false,
+            "colSpan": 2,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "BEN/SHA 1",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Transfer ke Bank BCA",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,125% min. USD 10 - maks. USD 50",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Transfer ke bank lain",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,125% min. USD 17,5 - maks. USD 50",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "OUR 2",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Transfer ke Bank BCA",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "USD 25",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Transfer ke bank lain",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "USD 25",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Incoming Remittance (layanan transfer dana BSS ke bank lain di dalam negeri)",
+            "header": false,
+            "colSpan": 2,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "BEN/SHA 1",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Transfer ke Bank BCA",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "USD 10",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Transfer ke bank lain",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "USD 17,5",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "OUR 2",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Transfer dari Bank BCA",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "USD 7,5",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Transfer dari bank lain",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "USD 7,5",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Keterangan"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Cut Off Time (COT) atau batas waktu proses transaksi melalui Mandiri Direct Settlement (MDS), baik ke bank lain maupun ke sesama Bank Mandiri, adalah pukul 15.00 WIB . Jika transaksi dilakukan sebelum waktu tersebut, dana akan diterima oleh bank tujuan secara real-time.",
+        "Biaya layanan di atas akan dikenakan per transaksi remittance. Cut Off Time (COT) atau batas waktu proses transaksi melalui BCA Direct Settlement (BDS): - Transfer ke bank lain: maksimum pukul 12.30 WIB - Transfer ke BCA: maksimum pukul 14.30 WIB",
+        "1 Biaya BEN : biaya pengiriman transfer ditanggung oleh penerima, di mana biaya akan dikurangkan dari jumlah uang diterima oleh penerima.",
+        "1 Biaya SHA : biaya pengiriman transfer dibagi antara pengirim dan penerima",
+        "2 Biaya OUR : biaya pengiriman transfer ditanggung oleh pengirim, di mana penerima menerima jumlah uang secara utuh tanpa potongan biaya"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "2.Layanan Remittance Non Direct-Settlement"
+    },
+    {
+      "type": "paragraph",
+      "text": "a. mata uang USD"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "USD",
+            "header": true,
+            "colSpan": 2,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Jenis Biaya",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Biaya",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Outgoing Remittance (layanan transfer uang dari dalam negeri ke luar negeri)",
+            "header": false,
+            "colSpan": 2,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya provisi",
+            "header": false,
+            "colSpan": 2,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Non-FULLPAY",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Nominal USD 1 s.d USD 50.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "USD 15",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Nominal > USD 50.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "USD 25",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Our/FULLPAY 1",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "USD 30",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya SWIFT",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Ekuivalen Rp50.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya Pembatalan 2 (dana dikembalikan ke rekening nasabah)",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "USD 10",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya Repair 3",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "USD 5 per 1 (satu) field perubahan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Incoming Remittance* (layanan transfer uang dari luar negeri ke dalam negeri)",
+            "header": false,
+            "colSpan": 2,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya provisi Nominal USD 1 s.d USD 50.000 Nominal > USD 50.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "USD 10 USD 20",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "b. mata uang SGD"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "SGD",
+            "header": true,
+            "colSpan": 2,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Jenis Biaya",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Biaya",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Outgoing Remittance (layanan transfer uang dari dalam negeri ke luar negeri",
+            "header": false,
+            "colSpan": 2,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Beneficiary Bank yang tidak memiliki rekening (Non Account Holder) di UOB Bank Singapore: Beneficiary bank yang berdomisili di Singapore Beneficiary bank yang berdomisili di luar Singapore",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "SGD 25 0,125% min. SGD 15 - maks. SGD 100",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya SWIFT",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Ekuivalen Rp50.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya Pembatalan 2 (dana dikembalikan ke rekening nasabah)",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "SGD 50",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya Repair 3",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "SGD 5 per 1 (satu) field perubahan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Incoming Remittance* (layanan transfer uang dari luar negeri ke dalam negeri)",
+            "header": false,
+            "colSpan": 2,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya provisi",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "SGD 5",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "c. mata uang AUD"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "AUD",
+            "header": true,
+            "colSpan": 2,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Jenis Biaya",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Biaya",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Outgoing Remittance (layanan transfer uang dari dalam negeri ke luar negeri)",
+            "header": false,
+            "colSpan": 2,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya BEN 4",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "• BCA sebagai bank penerima",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "AUD 25",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "• BCA bukan sebagai bank penerima",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "AUD 25",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya OUR 5",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "AUD 30",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya SWIFT",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Ekuivalen Rp50.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya Perubahan 2",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "AUD 25",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya Pembatalan 3",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "AUD 25",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "d. Mata Uang EUR"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "EUR",
+            "header": true,
+            "colSpan": 2,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Jenis Biaya",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Biaya",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Outgoing Remittance (Transfer dana dari BSS ke bank luar negeri)",
+            "header": false,
+            "colSpan": 2,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya BEN 4",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,10% min. EUR 15 maks. EUR 150",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya OUR 5",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "EUR 30",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya SWIFT",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Ekuivalen Rp50.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya Amendment Fee 2",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "EUR 30",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya Cancellation Fee 3",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "EUR 30",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Incoming Remittance* (Transfer dana dari bank luar negeri ke BSS)",
+            "header": false,
+            "colSpan": 2,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya Provisi",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Bebas Biaya",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "e. mata uang CNY"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "CNY",
+            "header": true,
+            "colSpan": 2,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Jenis Biaya",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Biaya",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Outgoing Remittance (Transfer dana dari BSS ke bank luar negeri)",
+            "header": false,
+            "colSpan": 2,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya BEN 4",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "1. Mainland China",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "CNY 60",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "2. Outside Mainland China",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "CNY 70",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya SHA 4a",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "1. Mainland China",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "CNY 60",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "2. Outside Mainland China",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "CNY 70",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya OUR 5",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "1. Mainland China",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "CNY 80",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "2. Outside Mainland China",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "CNY 100",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya SWIFT",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Ekuivalen Rp50.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya Amendment Fee 2",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "CNY 50",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya Cancellation Fee 3",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "CNY 50",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Incoming Remittance* (BSS menerima transfer dana dari bank luar negeri)",
+            "header": false,
+            "colSpan": 2,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya BEN 4",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "CNY 30",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya SHA 4a",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "CNY 30",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Keterangan:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Biaya di atas dapat berubah sewaktu-waktu sesuai dengan ketentuan manajemen, termasuk jika terjadi perubahan biaya oleh bank koresponden. Apabila terdapat perubahan biaya dan ketentuan, pihak BSS akan melakukan sosialisasi ke nasabah yang mengacu pada ketentuan regulasi yang berlaku.",
+        "1 Layanan OUR/FULLPAY merupakan layanan outgoing remittance dengan jaminan dana dapat diterima secara penuh oleh penerima tanpa ada potongan biaya. Syarat dan ketentuan untuk layanan OUR/FULLPAY sebagai berikut: 1. Maksimum per transaksi untuk layanan outgoing remittance sebesar ekuivalen USD 3.000.000. 2. Layanan OUR/FULLPAY tidak berlaku untuk transaksi remittance dengan tujuan bank di Jepang atau cabang bank Jepang yang ada di negara lain. 3. Biaya layanan berlaku untuk semua nominal remittance (sistem berjenjang tidak berlaku).",
+        "2 Biaya Pembatalan/ Cancellation Fee: biaya akan dibebankan ke pengirim dana, apabila melakukan pembatalan atau pengiriman dana ke bank koresponden.",
+        "3 Biaya Perubahan/ Amendment Fee: biaya akan dibebankan ke pengirim dana apabila melakukan pembatalan atau pengiriman dana ke bank koresponden ( misalnya: perubahan nomor rekening penerima, perubahan nama penerima, perubahan alamat penerima, dan perubahan informasi penerima).",
+        "4 BEN: biaya pengiriman transfer dana yang dibebankan ke penerima dana, sehingga dana yang diterima akan dipotong dari biaya transfer.",
+        "4a SHA: biaya pengiriman transfer dana yang pembebanannya dibagi dua antara pengirim dana dan penerima dana, sehingga dana yang diterima akan dipotong dari biaya transfer.",
+        "5 OUR: biaya pengiriman transfer dana yang dibebankan ke pengirim dana, sehingga penerima dana menerima dana secara utuh tanpa adanya potongan biaya.",
+        "*Biaya Provisi/ Incoming Remittance: biaya yang dibebankan ke nasabah BSS atas transaksi penerimaan dana transfer dari luar negeri, dimana biaya tersebut menyesuaikan ketentuan biaya yang ditetapkan oleh bank koresponden."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan - Remittance"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Remittance",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Remittance.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Remittance",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Remittance.pdf"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "path": "/article/supplier-financing",
+  "sourceUrl": "https://www.banksampoerna.com/article/supplier-financing",
+  "fetchedAt": "2026-12-04T02:55:29.445392+00:00",
+  "httpStatus": 200,
+  "title": "Supplier Financing",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pinjaman untuk membiayai piutang nasabah/debitur kepada perusahaan yang telah menjadi mitra Bank Sampoerna."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fitur:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Jenis fasilitas: Pinjaman Tetap.",
+        "Plafon pinjaman s.d. 100% dari nilai tagihan bersih ( net invoice value) dan maksimum Rp20 miliar per debitur.",
+        "Jangka waktu kredit 12 bulan dengan jangka waktu jatuh tempo promes (surat sanggup bayar/ promisory note ) maksimal 120 hari."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Persyaratan:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Telah menjalankan usaha minimal 3 (tiga) tahun.",
+        "Memiliki pengalaman sebagai supplier minimal selama 2 (dua) tahun dengan perusahaan mitra Bank Sampoerna.",
+        "Mempunyai kontrak atau penunjukan secara tertulis atau Surat Keterangan dari perusahaan mitra Bank Sampoerna."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan - Supplier Financing (Umum)"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Supplier Financing (Umum)",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Supplier-Financing.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Supplier Financing (Umum)",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Supplier-Financing.pdf"
+    }
+  ]
+}

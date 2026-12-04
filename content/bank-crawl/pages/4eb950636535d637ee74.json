@@ -1,0 +1,301 @@
+{
+  "path": "/contact",
+  "sourceUrl": "https://www.banksampoerna.com/contact",
+  "fetchedAt": "2026-12-04T02:53:32.262113+00:00",
+  "httpStatus": 200,
+  "title": "Hubungi Kami",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "PT Bank Sahabat Sampoerna"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Sampoerna Strategic Square, North Tower, Mezzanine Floor Jl. Jend. Sudirman Kav. 45, Jakarta 12930",
+        "1500 035",
+        "complainthandling.bss@banksampoerna.com info@banksampoerna.com"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "MEDIA PENYAMPAIAN"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sesuai dengan ketentuan Regulator, Bank Sahabat Sampoerna menyediakan berbagai sarana media penyampaian pengaduan nasabah."
+    },
+    {
+      "type": "heading",
+      "text": "CALL CENTER"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hubungi call center 1500 035"
+    },
+    {
+      "type": "heading",
+      "text": "CABANG"
+    },
+    {
+      "type": "paragraph",
+      "text": "Datangi Cabang Bank Sampoerna Terdekat"
+    },
+    {
+      "type": "heading",
+      "text": "MEDIA SOSIAL"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "IG: @banksampoerna",
+        "Twitter: @bankSampoerna",
+        "FB: Bank Sampoerna"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "E-MAIL"
+    },
+    {
+      "type": "paragraph",
+      "text": "ComplaintHandling.BSS@banksampoerna.com"
+    },
+    {
+      "type": "heading",
+      "text": "WEBSITE"
+    },
+    {
+      "type": "paragraph",
+      "text": "www.banksampoerna.com/contact"
+    },
+    {
+      "type": "heading",
+      "text": "Cara Penanganan Pengaduan:"
+    },
+    {
+      "type": "heading",
+      "text": "Langkah 1"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nasabah Menyampaikan Pengaduan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nasabah menyampaikan pengaduan melalui sarana media yang tersedia di Bank Sahabat Sampoerna."
+    },
+    {
+      "type": "heading",
+      "text": "Langkah 2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Terima & Identifikasi Data Pengaduan Nasabah"
+    },
+    {
+      "type": "paragraph",
+      "text": "Petugas bank menerima dan melakukan identifikasi pengaduan serta verifikasi dokumen pendukung yang disampaikan oleh nasabah."
+    },
+    {
+      "type": "heading",
+      "text": "Langkah 3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Proses & Tindak Lanjut Pengaduan Nasabah"
+    },
+    {
+      "type": "paragraph",
+      "text": "Petugas bank memproses pengaduan nasabah pada system bank sebagai proses administratif dan berkoordinasi dengan pihak internal bank untuk tindak lanjut pengaduan nasabah."
+    },
+    {
+      "type": "heading",
+      "text": "Langkah 4"
+    },
+    {
+      "type": "paragraph",
+      "text": "Memberikan Tanggapan Atas Pengaduan Nasabah"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pihak bank memberikan solusi dan tanggapan atas pengaduan nasabah."
+    },
+    {
+      "type": "heading",
+      "text": "Langkah 5"
+    },
+    {
+      "type": "paragraph",
+      "text": "Penyelesaian Pengaduan Nasabah"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Apabila nasabah sepakat dengan solusi dan penyelesaian yang diberikan bank, maka pengaduan dianggap selesai.",
+        "Apabila tidak sepakat maka:"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Nasabah dapat mengajukan penyelesaian pengaduan melalui Lembaga Alternatif Penyelesaian Sengketa (LAPS) Sektor Jasa Keuangan www.lapssjk.id .",
+        "Nasabah dapat mengajukan tiket pengaduan baru ke Bank Sahabat Sampoerna"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "PERSYARATAN PENYAMPAIAN PENGADUAN"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "No. Rekening/ No. NIK KTP",
+        "Nama lengkap sesuai KTP",
+        "Nomor handphone",
+        "Kronologis permasalahan yang diadukan",
+        "Dokumen pendukung lainnya (sesuai jenis pengaduan dan/atau permintaan yang disampaikan)"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Bank Sahabat Sampoerna berhak menolak untuk menangani pengaduan nasabah jika:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Persyaratan dokumen pendukung tidak dapat dilengkapi sesuai waktu yang ditetapkan.",
+        "Pengaduan sebelumnya telah diselesaikan oleh Bank Sahabat Sampoerna sesuai dengan peraturan OJK.",
+        "Pengaduan tidak terkait dengan kerugian dan/ atau potensi kerugian materil, wajar, dan secara langsung sebagaimana tercantum dalam perjanjian dan/ atau dokumen transaksi keuangan.",
+        "Pengaduan tidak terkait dengan transaksi keuangan/ layanan/ laporan yang dikeluarkan oleh Bank Sahabat Sampoerna."
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "",
+      "href": "https://www.banksampoerna.com/"
+    },
+    {
+      "label": "ID",
+      "href": "https://www.banksampoerna.com/setting/bahasa/17c2465105ee85503571969ec37fa4ae12c9fb4e3dbd22e4b231336d018a465e4162b2280465dfb1712ed28e57ab06ea364c612fd35ca70e42fcf19579ecbfaettHII-dDcfIKhyG8AOeph6pLK7IX62oQZa777__F6d0~/6c6573fa4e681d404d1796a675f2c2029a1e17c3f0000dec57c21d1eb8cf71c1a99676719d98dea1e72fa9185fb26641ab049b1dbf8004b0ac464fdd76586cd3geYBhhkV1sVQTB2Q6xTV6B3nkTxBAWFTI39dkPquUce9mULNMwC0cU9KxirEbDMdt210JRH6C0envDiLvX6jbg~~"
+    },
+    {
+      "label": "EN",
+      "href": "https://www.banksampoerna.com/setting/bahasa/32ae20d4485e4031d88d5b5c417d0ac7265259054a0907af65efb9810166b738a2c19579d298a4d39226ceada62bfe81d760bf5308107a92e4d14ee0bf1cff2eahOc4RoingfCoBMVlWjgeM88zqskhet3GhaQJuVvDiY~/e1110cd59ac156da8bdc04fefd34b3922f61934cbdc5a897f68871134c893f10bfcefac37562a53f50684850c90dca93ae9fbb7d6f99e22c2292fa2b1b20ec3fq0fig_XH6D8aCnQUrirwFmr68XF1c5onNT5PToXt9WmGFJE--Wpv4WTnxLiwYU-izzFP1Qg4loDy64myyHefIw~~"
+    },
+    {
+      "label": "banksampoerna",
+      "href": "https://instagram.com/banksampoerna?igshid=YmMyMTA2M2Y="
+    },
+    {
+      "label": "@BankSampoerna",
+      "href": "https://twitter.com/BankSampoerna?t=Wid2JVM3ZKIbdbGwW14mmQ&s=09"
+    },
+    {
+      "label": "banksahabatsampoerna",
+      "href": "https://www.facebook.com/banksahabatsampoerna/"
+    },
+    {
+      "label": "www.lapssjk.id",
+      "href": "http://www.lapssjk.id"
+    },
+    {
+      "label": "Bank Sahabat Sampoerna",
+      "href": "https://youtube.com/channel/UC8CatxyCdfL3k4upcLfyMSg"
+    },
+    {
+      "label": "Syarat & Ketentuan Umum",
+      "href": "https://www.banksampoerna.com/term-and-condition"
+    },
+    {
+      "label": "Kebijakan Privasi",
+      "href": "https://www.banksampoerna.com/privacy-policy"
+    },
+    {
+      "label": "Produk & Layanan",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "Jaringan Kantor",
+      "href": "https://www.banksampoerna.com/office"
+    },
+    {
+      "label": "Tentang Kami",
+      "href": "https://www.banksampoerna.com/about"
+    },
+    {
+      "label": "Hubungan Investor",
+      "href": "https://www.banksampoerna.com/hubungan-investor"
+    },
+    {
+      "label": "Individu",
+      "href": "https://ibank.banksampoerna.co.id/ibi/"
+    },
+    {
+      "label": "Korporasi",
+      "href": "https://ibank.banksampoerna.co.id/bib/"
+    },
+    {
+      "label": "Sampoerna Mobile Banking",
+      "href": "https://sampoernamobile.banksampoerna.com/"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://www.banksampoerna.com/uploads/img/upload/images/call-center.png",
+      "alt": ""
+    },
+    {
+      "url": "https://www.banksampoerna.com/uploads/img/upload/images/branch.png",
+      "alt": ""
+    },
+    {
+      "url": "https://www.banksampoerna.com/uploads/img/upload/images/sosmed-2.png",
+      "alt": ""
+    },
+    {
+      "url": "https://www.banksampoerna.com/uploads/img/upload/images/email.png",
+      "alt": ""
+    },
+    {
+      "url": "https://www.banksampoerna.com/uploads/img/upload/images/website.png",
+      "alt": ""
+    },
+    {
+      "url": "https://www.banksampoerna.com/uploads/img/upload/images/1.png",
+      "alt": ""
+    },
+    {
+      "url": "https://www.banksampoerna.com/uploads/img/upload/images/2.png",
+      "alt": ""
+    },
+    {
+      "url": "https://www.banksampoerna.com/uploads/img/upload/images/3.png",
+      "alt": ""
+    },
+    {
+      "url": "https://www.banksampoerna.com/uploads/img/upload/images/4.png",
+      "alt": ""
+    },
+    {
+      "url": "https://www.banksampoerna.com/uploads/img/upload/images/5.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/assets/images/twitter-x.svg",
+      "alt": "X"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/assets/images/call-center.png",
+      "alt": "call-center"
+    }
+  ],
+  "documents": []
+}

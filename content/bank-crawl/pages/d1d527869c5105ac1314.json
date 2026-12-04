@@ -1,0 +1,63 @@
+{
+  "path": "/kisah-sahabat",
+  "sourceUrl": "https://www.banksampoerna.com/kisah-sahabat",
+  "fetchedAt": "2026-12-04T02:57:23.585075+00:00",
+  "httpStatus": 200,
+  "title": "Bank Sahabat Sampoerna",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Bertumbuh Seiring Sahabat Edisi Ketiga"
+    },
+    {
+      "type": "heading",
+      "text": "Bertumbuh Bersama Sahabat Edisi Kedua"
+    },
+    {
+      "type": "heading",
+      "text": "Bertumbuh Bersama Sahabat Edisi Pertama"
+    }
+  ],
+  "links": [
+    {
+      "label": "Unduh",
+      "href": "https://statics.banksampoerna.com/uploads/file/book/bertumbuh-seiring-sahabat-20260506110950.pdf"
+    },
+    {
+      "label": "Unduh",
+      "href": "https://statics.banksampoerna.com/uploads/file/book/⁠E2-Bertumbuh Seiring Sahabat Edisi Kedua.pdf"
+    },
+    {
+      "label": "Unduh",
+      "href": "https://statics.banksampoerna.com/uploads/file/book/E1-Bertumbuh Bersama Sahabat Edisi Pertama.pdf"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/book/bertumbuh-seiring-sahabat-2026042912083434512.jpg",
+      "alt": "Bertumbuh Seiring Sahabat"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/book/bertumbuh-bersama-sahabat-edisi-kedua-ii-2025091214444849867.JPG",
+      "alt": "Bertumbuh Bersama Sahabat"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/book/bertumbuh-bersama-sahabat-2024062114045312763.JPG",
+      "alt": "Bertumbuh Bersama Sahabat"
+    }
+  ],
+  "documents": [
+    {
+      "label": "Unduh",
+      "url": "https://statics.banksampoerna.com/uploads/file/book/bertumbuh-seiring-sahabat-20260506110950.pdf"
+    },
+    {
+      "label": "Unduh",
+      "url": "https://statics.banksampoerna.com/uploads/file/book/⁠E2-Bertumbuh Seiring Sahabat Edisi Kedua.pdf"
+    },
+    {
+      "label": "Unduh",
+      "url": "https://statics.banksampoerna.com/uploads/file/book/E1-Bertumbuh Bersama Sahabat Edisi Pertama.pdf"
+    }
+  ]
+}

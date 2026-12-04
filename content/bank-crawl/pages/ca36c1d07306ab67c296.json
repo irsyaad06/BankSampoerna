@@ -1,0 +1,275 @@
+{
+  "path": "/article/sampoerna-mobile-time-deposit",
+  "sourceUrl": "https://www.banksampoerna.com/article/sampoerna-mobile-time-deposit",
+  "fetchedAt": "2026-12-04T02:55:26.420727+00:00",
+  "httpStatus": 200,
+  "title": "Sampoerna Mobile Time Deposit",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Buka Deposito tanpa repot, langsung dari genggaman Anda dengan Sampoerna Mobile Banking. Kelola deposito kapan saja dan suku bunga kompetitif."
+    },
+    {
+      "type": "paragraph",
+      "text": "Manfaat"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Minimum penempatan Rp1 juta, dan maksimum penempatan Rp1 miliar.",
+        "Suku bunga kompetitif hingga 4,88% per tahun, lebih tinggi dari deposito konvensional (sesuai nominal & tenor yang dipilih).",
+        "Pilihan tenor 1, 3, 6, 12, 15, 18 bulan dengan pilihan perpanjangan:",
+        "Deposito dapat dijadikan jaminan untuk pengajuan kredit di Bank Sahabat Sampoerna.",
+        "Simpanan yang dijamin LPS memiliki total saldo per nasabah per bank s.d. Rp2 miliar dengan tingkat suku bunga sesuai ketentuan LPS di www.lps.go.id"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Automatic Roll Over (ARO) + Pokok",
+        "Automatic Roll Over (ARO) Pokok + Bunga",
+        "Non- Automatic Roll Over (ARO)"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Suku Bunga"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Penempatan Dana",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "Suku Bunga Deposito (Per Tahun)",
+            "header": true,
+            "colSpan": 6,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "1",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "3",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "6",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "12",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "15",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "18",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "< Rp100 juta",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "3,88%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "3,88%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "3,88%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "3,28%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "3,28%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "3,28%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "≥ Rp100 juta - < Rp500 juta",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "4,88%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "4,88%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "4,88%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "4,28%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "4,28%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "4,28%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "≥ Rp500 Juta - Rp1 miliar",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "4,88%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "4,88%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "4,88%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "4,28%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "4,28%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "4,28%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Suku bunga berlaku per 2 November 2026",
+        "Suku bunga dapat berubah sewaktu-waktu"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Biaya"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Penalti pencairan sebelum jatuh tempo: 0,25% dari pokok deposito yang dicairkan.",
+        "Pajak bunga: 20% dari total bunga yang dikenakan oleh nasabah."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan - Sampoerna Mobile Time Deposit (Umum)"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "www.lps.go.id",
+      "href": "https://lps.go.id/"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Sampoerna Mobile Time Deposit (Umum)",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Sampoerna-Mobile-Time-Deposit.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Sampoerna Mobile Time Deposit (Umum)",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Sampoerna-Mobile-Time-Deposit.pdf"
+    }
+  ]
+}

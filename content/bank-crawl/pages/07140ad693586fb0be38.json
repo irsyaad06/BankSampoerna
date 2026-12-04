@@ -1,0 +1,52 @@
+{
+  "path": "/article/safe-deposit-box",
+  "sourceUrl": "https://www.banksampoerna.com/article/safe-deposit-box",
+  "fetchedAt": "2026-12-04T02:55:20.433580+00:00",
+  "httpStatus": 200,
+  "title": "Safe Deposit Box",
+  "blocks": [
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Fasilitas untuk menyimpan harta dan surat-surat berharga",
+        "Dirancang secara khusus dari baja dan tersimpan di ruang khasanah sehingga terhindar dari risiko kebakaran, kejahatan dan bencana alam",
+        "Dilengkapi sistem keamanan 24 jam",
+        "*Ukuran dan tarif sewa"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "5 x 10 x 20 inci : Rp500.000/ tahun",
+        "10 x 10 x 20 inci : Rp750.000/ tahun"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "*Tersedia khusus di KC Sampoerna Strategic, Jakarta dan KC Surabaya."
+    },
+    {
+      "type": "paragraph",
+      "text": "*Harga belum termasuk biaya PPN 11% Ringkasan Informasi Produk dan Layanan - Safe Deposit Box (Umum)"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Safe Deposit Box (Umum)",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Safe-Deposit-Box-Umum.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Safe Deposit Box (Umum)",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Safe-Deposit-Box-Umum.pdf"
+    }
+  ]
+}

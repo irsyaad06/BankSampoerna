@@ -1,0 +1,26 @@
+{
+  "path": "/article/pemegang-saham",
+  "sourceUrl": "https://www.banksampoerna.com/article/pemegang-saham",
+  "fetchedAt": "2026-12-04T02:54:56.374374+00:00",
+  "httpStatus": 200,
+  "title": "Pemegang Saham",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pemegang Saham Pengendali Terakhir ( Ultimate Shareholder): Michael Joseph Sampoerna & Ekadharmajanto Kasih melalui PT Sampoerna Investama (Grup Sampoerna Strategic)"
+    }
+  ],
+  "links": [
+    {
+      "label": "about",
+      "href": "https://www.banksampoerna.com/about"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/Diagram%20Pemegang%20Saham%20BSS%20-%20Mei%202023%20(4).png",
+      "alt": ""
+    }
+  ],
+  "documents": []
+}

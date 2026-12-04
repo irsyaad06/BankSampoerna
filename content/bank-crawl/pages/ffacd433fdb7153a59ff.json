@@ -1,0 +1,89 @@
+{
+  "path": "/article/bank-garansi",
+  "sourceUrl": "https://www.banksampoerna.com/article/bank-garansi",
+  "fetchedAt": "2026-12-04T02:53:56.373957+00:00",
+  "httpStatus": 200,
+  "title": "Bank Garansi",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pinjaman non-tunai dalam bentuk jaminan Bank bahwa Bank akan membayar mitra bisnis Anda (pihak yang menerima garansi) apabila pihak yang dijamin cedera janji atau wanprestasi."
+    },
+    {
+      "type": "paragraph",
+      "text": "Jenis-jenis Bank Garansi yang dapat diberikan, antara lain:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Jaminan Tender (Bid Bond) Jaminan yang diberikan kepada pemilik proyek. Tujuannya adalah untuk melindungi pemilik proyek jika pemenang tender tidak memenuhi kewajibannya sesuai dengan kontrak yang telah disepakati.",
+        "Jaminan Pelaksanaan (Perfomance Bond) Jaminan untuk terlaksananya suatu proyek sesuai dengan kontrak yang telah disepakati.",
+        "Jaminan Uang Muka (Advance Payment Bond) Jaminan yang diberikan oleh pelaksana proyek (pemenang tender) kepada pemberi kerja (pemilik proyek). Tujuannya menjamin bahwa pelaksana akan menyelesaikan pekerjaan setelah menerima uang muka. Jaminan ini melindungi pemilik proyek dari risiko kehilangan uang muka jika pelaksana melanggar perjanjian.",
+        "Jaminan Penangguhan Pembayaran Bea Masuk dan Pungutan Lain (Custom Bond) Menjamin penangguhan atau pembebasan pembayaran bea masuk dan pajak atas barang-barang.",
+        "Jaminan Pemeliharaan (Maintenance Bond) Jaminan yang diberikan oleh pelaksana proyek bahwa mereka akan melakukan pemeliharaan terhadap proyek yang telah selesai atau harta pemilik proyek selama masa garansi atau pemeliharaan yang telah ditentukan."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Fitur Utama"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Nilai Jaminan berdasarkan nilai proyek yang tertera dalam perjanjian kerja atau invoice .",
+        "Tenor jaminan hingga 12 bulan",
+        "Proses klaim yang mudah dengan jangka waktu klaim minimum 14 hari kerja dan maksimum 30 hari kerja.",
+        "Kami menerima berbagai jenis jaminan, mulai dari cash collateral hingga aset tetap, yang memungkinkan Anda untuk mendapatkan nilai maksimal dari produk kami."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Manfaat Menggunakan Bank Garansi"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Memberikan keamanan dan kenyamanan dalam berbisnis bagi nasabah dan rekan kerjanya apabila terjadi wanprestasi.",
+        "Memenuhi persyaratan dokumen dari pemberi kerja ( bouwheer ).",
+        "Meningkatkan kredibilitas nasabah dalam memperoleh proyek maupun tender.",
+        "Memberikan fleksibilitas dalam transaksi bisnis tanpa mengganggu arus kas nasabah."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Persyaratan Umum"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Menyerahkan dokumen-dokumen persyaratan kredit sesuai dengan ketentuan Bank Sudah menyerahkan jaminan sesuai ketentuan Bank Sahabat Sampoerna.",
+        "Sudah menyerahkan jaminan sesuai ketentuan Bank Sahabat Sampoerna."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan - Bank Garansi"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Bank Garansi",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Bank-Garansi.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Bank Garansi",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Bank-Garansi.pdf"
+    }
+  ]
+}

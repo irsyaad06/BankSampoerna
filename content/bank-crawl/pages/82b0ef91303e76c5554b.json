@@ -1,0 +1,16 @@
+{
+  "path": "/article/mitra",
+  "sourceUrl": "https://www.banksampoerna.com/article/mitra",
+  "fetchedAt": "2026-12-04T03:03:30.097120+00:00",
+  "httpStatus": 200,
+  "title": "Mitra",
+  "blocks": [],
+  "links": [
+    {
+      "label": "about",
+      "href": "https://www.banksampoerna.com/about"
+    }
+  ],
+  "images": [],
+  "documents": []
+}

@@ -1,0 +1,178 @@
+{
+  "path": "/about/management",
+  "sourceUrl": "https://www.banksampoerna.com/about/management",
+  "fetchedAt": "2026-12-04T02:53:47.287723+00:00",
+  "httpStatus": 200,
+  "title": "Manajemen",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Bank Sahabat Sampoerna dipimpin oleh para profesional yang memiliki pengalaman di bidang perbankan dan memiliki integritas yang tinggi. Jajaran manajemen (Board of Management) eksekutif didominasi oleh orang muda berpotensi dan energik. Mereka adalah individu yang siap untuk menularkan semangat baru, memiliki optimisme tinggi dan memiliki pola pemikiran manajemen yang dinamis, fleksibel dan bijaksana. Hal ini menjadi acuan dasar perusahaan untuk tumbuh cepat, sehat dan menjadi tempat bekerja yang membanggakan."
+    },
+    {
+      "type": "heading",
+      "text": "Dewan Komisaris"
+    },
+    {
+      "type": "heading",
+      "text": "Budi Setiawan Halim"
+    },
+    {
+      "type": "paragraph",
+      "text": "Komisaris Utama"
+    },
+    {
+      "type": "heading",
+      "text": "Harry Mulyadi Santoso"
+    },
+    {
+      "type": "paragraph",
+      "text": "Komisaris"
+    },
+    {
+      "type": "heading",
+      "text": "Dian Danarsito"
+    },
+    {
+      "type": "paragraph",
+      "text": "Komisaris Independen"
+    },
+    {
+      "type": "heading",
+      "text": "Trisno Nugroho"
+    },
+    {
+      "type": "paragraph",
+      "text": "Komisaris Independen"
+    },
+    {
+      "type": "paragraph",
+      "text": "Berdasarkan Keputusan Kepala Departemen Perizinan dan Manajemen Krisis Perbankan Nomor KEPR-23/PB.13/2026 dan KEPR-24/PB.13/2026 per tanggal 21 September 2026 menyetujui pengangkatan Sdr. Dian Danarsito dan Sdr. Trisno Nugroho sebagai Komisaris Independen PT Bank Sahabat Sampoerna"
+    },
+    {
+      "type": "heading",
+      "text": "Jajaran Manajemen"
+    },
+    {
+      "type": "heading",
+      "text": "Ali Rukmijah"
+    },
+    {
+      "type": "paragraph",
+      "text": "President Director"
+    },
+    {
+      "type": "heading",
+      "text": "A. Dendi Hardiansyah"
+    },
+    {
+      "type": "paragraph",
+      "text": "Compliance & Risk Director"
+    },
+    {
+      "type": "heading",
+      "text": "Henky Suryaputra"
+    },
+    {
+      "type": "paragraph",
+      "text": "Finance & Business Planning Director"
+    },
+    {
+      "type": "heading",
+      "text": "Patrick Wong"
+    },
+    {
+      "type": "paragraph",
+      "text": "Business Director"
+    },
+    {
+      "type": "heading",
+      "text": "Hendra Rahardja"
+    },
+    {
+      "type": "paragraph",
+      "text": "Information Technology Director"
+    },
+    {
+      "type": "heading",
+      "text": "Rudy Mahasin"
+    },
+    {
+      "type": "paragraph",
+      "text": "Chief ESME"
+    },
+    {
+      "type": "heading",
+      "text": "Adriana Riani Novitasari"
+    },
+    {
+      "type": "paragraph",
+      "text": "Chief Human Capital Officer"
+    },
+    {
+      "type": "heading",
+      "text": "Nancy Suryani"
+    },
+    {
+      "type": "paragraph",
+      "text": "Chief Internal Auditor"
+    }
+  ],
+  "links": [
+    {
+      "label": "",
+      "href": "https://www.banksampoerna.com/"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/management/budi-setiawan-halim-2025070913491195038.jpg",
+      "alt": "Budi Setiawan Halim"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/management/harry-mulyadi-santoso-2025070913492782657.jpg",
+      "alt": "Harry Mulyadi Santoso"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/management/dian-danarsito-2026081916131957492.jpg",
+      "alt": "Dian Danarsito"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/management/trisno-nugroho-2026060818033694385.jpg",
+      "alt": "Trisno Nugroho"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/management/ali-rukmijah-2026061714501715693.jpg",
+      "alt": "Ali Rukmijah"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/management/a-dendi-hardiansyah-2026061714503150372.jpg",
+      "alt": "A. Dendi Hardiansyah"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/management/henky-suryaputra-2026061714504354186.jpg",
+      "alt": "Henky Suryaputra"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/management/patrick-wong-2026061714505951743.jpg",
+      "alt": "Patrick Wong"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/management/hendra-rahardja-2026061714511028651.jpg",
+      "alt": "Hendra Rahardja"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/management/rudy-mahasin-2026061714511932451.jpg",
+      "alt": "Rudy Mahasin"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/management/adriana-riani-novitasari-2026061714513735189.jpg",
+      "alt": "Adriana Riani Novitasari"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/management/nancy-suryani-2026061714515032714.jpg",
+      "alt": "Nancy Suryani"
+    }
+  ],
+  "documents": []
+}

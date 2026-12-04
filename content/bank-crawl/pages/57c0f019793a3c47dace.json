@@ -1,0 +1,824 @@
+{
+  "path": "/article/deposito-sampoerna-valas",
+  "sourceUrl": "https://www.banksampoerna.com/article/deposito-sampoerna-valas",
+  "fetchedAt": "2026-12-04T02:54:11.298247+00:00",
+  "httpStatus": 200,
+  "title": "Deposito Sampoerna Valas",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Manfaatkan kesempatan untuk menyimpan dana dalam jangka sesuai kebutuhan dengan mata uang asing dan nikmati keuntungan dari suku bunga yang kompetitif."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Suku bunga kompetitif.",
+        "Syarat pembukaan rekening yang mudah.",
+        "Simpanan dijamin oleh Lembaga Penjamin Simpanan (LPS) dengan total saldo per nasabah per bank s.d. Rp2 miliar dengan tingkat suku bunga yang sesuai ketentuan LPS.",
+        "Diperuntukkan bagi nasabah individu dan korporasi yaitu berstatus sebagai Warga Negara Indonesia (WNI) maupun Warga Negara Asing (WNA) dan telah memiliki kartu identitas. Bagi WNI menggunakan kartu identitas berupa KTP (E-KTP) dan bagi WNA menggunakan paspor asli yang masih berlaku dan KITAS (Kartu Izin Tinggal Terbatas) atau KITAP (Kartu Ijin Tinggal Permanen).",
+        "Nasabah harus memiliki Tabungan Sampoerna Valas atau Giro Sampoerna Valas sebagai rekening sumber dana.",
+        "Penempatan dana untuk produk Deposito Sampoerna Valas hanya dapat dilakukan di Kantor Cabang (KC)/Kantor Cabang Pembantu (KCP) Bank Sahabat Sampoerna berikut:"
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Sampoerna Strategic",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Tanah Abang",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Surabaya",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Gading Serpong",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Puri Indah",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Medan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Pluit",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Kelapa Gading",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Makassar",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Jababeka",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Bandung",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Suku bunga USD*"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Jumlah Saldo (USD)",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "Tenor",
+            "header": true,
+            "colSpan": 4,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "1 bulan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2 bulan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "6 bulan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "12 bulan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "1.000 - <100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,25%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,25%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,25%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,25%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "≥100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2,25%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2,25%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2,25%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2,25%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Suku bunga SGD*"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Jumlah Saldo (SGD)",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "Tenor",
+            "header": true,
+            "colSpan": 4,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "1 bulan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2 bulan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "6 bulan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "12 bulan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "1.000 - <100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,25%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,25%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,25%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,25%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "≥100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Suku bunga AUD*"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Jumlah Saldo (AUD)",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "Tenor",
+            "header": true,
+            "colSpan": 4,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "1 bulan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2 bulan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "6 bulan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "12 bulan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "1.000 - <100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "≥100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,00%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Suku bunga EUR*"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Jumlah Saldo (EUR)",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "Tenor",
+            "header": true,
+            "colSpan": 4,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "1 bulan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2 bulan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "6 bulan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "12 bulan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "1.000 - <100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,00%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,00%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,00%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,00%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "≥100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,00%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,00%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,00%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,00%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Suku bunga CNY*"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Jumlah Saldo (CNY)",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "Tenor",
+            "header": true,
+            "colSpan": 4,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "1 bulan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2 bulan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "6 bulan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "12 bulan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "1.000 - <100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,00%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,00%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,00%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,00%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "≥100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,25%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,50%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,75%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,00%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "*Suku bunga berlaku efektif per 2 November 2026"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ketentuan Biaya"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Jenis Biaya",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Biaya",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Setoran minimum",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "USD 1.000 SGD 1.000 AUD 1.000 EUR 1.000 CNY 5.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Biaya penalti pencairan deposito sebelum tanggal jatuh tempo",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Tidak dikenakan biaya penalti namun tidak mendapatkan bunga berjalan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Jangka waktu penyimpanan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1, 3, 6, dan 12 bulan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Jenis perpanjangan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Automatic Roll Over (ARO) Pokok Automatic Roll Over (ARO) Pokok + Bunga Non Automatic Roll Over (ARO)",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Ketentuan Limit Pembelian Valuta Asing Deposito Sampoerna Valas"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Transaksi",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Limit (per bulan per nasabah)",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Batas maksimum (threshold) pembelian valuta asing dengan rupiah tanpa perlu menyertakan bukti transaksi (underlying) .",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "USD 10.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Mengacu pada Rapat Dewan Gubernur tanggal 17-18 Juni 2026 dan Peraturan Dewan Gubernur (PADG) nomor 15 tahun 2026 tentang Perubahan Ketiga Atas Peraturan Anggota Dewan Gubernur nomor 11 Tahun 2024 tentang Transaksi di Pasar Valuta Asing maupun seluruh peraturan pelaksanaannya, perubahannya, serta penggantinya dari waktu ke waktu. Terkait threshold pembelian valuta asing terhadap Rupiah bahwa batas nilai maksimum untuk pembelian yang dilakukan tanpa underlying transaksi adalah sebesar USD 10.000 (Sepuluh ribu United States Dollar atau ekuivalennya per bulan per nasabah",
+        "Limit bulanan di atas dapat berubah sewaktu-waktu sesuai dengan ketentuan regulator yang berlaku."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan - Deposito Valas (Umum)"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Deposito Valas (Umum)",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Deposito-Valas.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Deposito Valas (Umum)",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Deposito-Valas.pdf"
+    }
+  ]
+}

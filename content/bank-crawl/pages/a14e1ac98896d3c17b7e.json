@@ -1,0 +1,82 @@
+{
+  "path": "/article/pembiayaan-institusi-keuangan",
+  "sourceUrl": "https://www.banksampoerna.com/article/pembiayaan-institusi-keuangan",
+  "fetchedAt": "2026-12-04T02:54:50.387298+00:00",
+  "httpStatus": 200,
+  "title": "Pembiayaan Institusi Keuangan",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Ingin mengembangkan bisnis dan membutuhkan modal kerja Kami mendukung lembaga keuangan sebagai mitra, seperti Bank Perkreditan Rakyat (BPR), Multifinance, Koperasi, Modal Ventura, dan Perusahaan Rintisan. Nikmati berbagai skema pembiayaan fleksibel yang dapat disesuaikan dengan kebutuhan bisnis Anda."
+    },
+    {
+      "type": "paragraph",
+      "text": "Kami menyediakan pilihan pembiayaan:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Executing : Kredit pembiayaan modal kerja yang ditujukan kepada institusi finansial untuk kebutuhan penyaluran kembali kredit kepada konsumen (end user) dengan jaminan berupa piutang dan/atau jaminan lain yang disepakati.",
+        "Channeling : Pembiayaan langsung kepada konsumen (end user) , dengan Mitra bertindak sebagai agen.",
+        "Asset Buying : Bank mengambil alih aset kredit dari Mitra sesuai kesepakatan.",
+        "Joint Financing : Pembiayaan dilakukan bersama antara Bank dan Mitra untuk memenuhi kebutuhan konsumen (end user) ."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Keunggulan Layanan Kami"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Tersedia dalam bentuk Pinjaman Angsuran (PA), Pinjaman Rekening Koran (PRK), dan Pinjaman Tetap (PT) dengan berbagai tujuan seperti modal kerja, investasi, atau multiguna.",
+        "Kami memberikan plafon pinjaman mulai dari Rp5 miliar sampai dengan Rp50 miliar, tergantung jenis lembaga dan kebutuhan bisnis Anda.",
+        "Pinjaman fleksibel hingga 60 bulan (5 tahun), yang dapat memberikan keleluasaan dalam pengelolaan arus kas usaha Anda."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Persyaratan Kemitraan* Kami bermitra dengan lembaga:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Memiliki izin resmi dari Otoritas Jasa Keuangan, Bank Indonesia serta dan Kementerian terkait",
+        "Badan Usaha berbentuk BPR, Multifinance , Koperasi, Modal Ventura, atau Perusahaan Rintisan yang memenuhi ketentuan Bank",
+        "Memenuhi ketentuan minimum lama usaha sesuai jenis lembaga dan ketentuan Bank"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "* Persyaratan lainnya dapat dilihat pada (RIPLAY)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dapatkan akses ke modal yang Anda butuhkan untuk memperluas bisnis dan memaksimalkan potensi pertumbuhan Anda bersama Bank Sahabat Sampoerna."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan - Pembiayaan Institusi Keuangan"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Pembiayaan Institusi Keuangan",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Pembiayaan-Institusi-Keuangan.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Pembiayaan Institusi Keuangan",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Pembiayaan-Institusi-Keuangan.pdf"
+    }
+  ]
+}

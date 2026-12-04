@@ -1,0 +1,68 @@
+{
+  "collected": 205,
+  "integrated": 193,
+  "aliases": [
+    {
+      "path": "/article/PDaja.com",
+      "target": "/",
+      "reason": "Source returns homepage content."
+    },
+    {
+      "path": "/article/tabungan-saku",
+      "target": "/",
+      "reason": "Source returns homepage content."
+    },
+    {
+      "path": "/article/kartu-atm-debit",
+      "target": "/",
+      "reason": "Source returns homepage content."
+    },
+    {
+      "path": "/article/pembiayaan-pemilikan-mobil-ppm",
+      "target": "/",
+      "reason": "Source returns homepage content."
+    },
+    {
+      "path": "/news/detail/e-newsletter-juli-sep-2025",
+      "target": "/news",
+      "reason": "Source returns news index instead of an article."
+    },
+    {
+      "path": "/news/detail/newsletter-tabungan-hati-periode-desember-2023",
+      "target": "/news",
+      "reason": "Source returns news index instead of an article."
+    },
+    {
+      "path": "/news/detail/newsletter-tabungan-hati-periode-apr-jun-2026",
+      "target": "/news",
+      "reason": "Source returns news index instead of an article."
+    },
+    {
+      "path": "/article/high-yield-saving",
+      "target": "/",
+      "reason": "Source returns homepage content."
+    },
+    {
+      "path": "/article/loket-bank-sampoerna",
+      "target": "/",
+      "reason": "Source returns homepage content."
+    }
+  ],
+  "unavailable": [
+    {
+      "path": "/promo",
+      "title": "Promosi",
+      "reason": "Source returns a soft 404 page."
+    },
+    {
+      "path": "/article/mitra",
+      "title": "Mitra",
+      "reason": "No detailed text, images, or documents in public source HTML."
+    },
+    {
+      "path": "/article/mitra-korporasi-dan-strategis",
+      "title": "Mitra Korporasi dan Strategis",
+      "reason": "No detailed text, images, or documents in public source HTML."
+    }
+  ]
+}

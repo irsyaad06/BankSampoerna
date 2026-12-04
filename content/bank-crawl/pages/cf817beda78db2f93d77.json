@@ -1,0 +1,125 @@
+{
+  "path": "/article/mobile-internet-banking",
+  "sourceUrl": "https://www.banksampoerna.com/article/mobile-internet-banking",
+  "fetchedAt": "2026-12-04T02:54:44.385575+00:00",
+  "httpStatus": 200,
+  "title": "Mobile & Internet Banking",
+  "blocks": [
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Transaksi real time online antar bank",
+        "Multi-rekening dengan 1 user ID",
+        "Transaksi lebih optimal dengan fitur Payroll*",
+        "Keamanan yang Terjamin"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Verifikasi dengan User ID & Password yang unik",
+        "Sistem A uto Log-Out",
+        "Verifikasi transaksi menggunakan hard token**"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Kenyamanan Bertransaksi"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Akses 24/7",
+        "User Friendly",
+        "Proses aktivasi yang mudah"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Fitur Transaksi"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Informasi saldo",
+        "Informasi mutasi & histori transaksi",
+        "Pembayaran tagihan pascabayar, TV kabel, kartu kredit, e-wallet, & pembelian pulsa, token listrik dan lainnya (informasi selanjutnya klik di sini )",
+        "Bagian Transfer secara batch hanya bisa dilakukan di Internet Banking",
+        "Bagian Transfer terjadwal bisa dilakukan di Internet dan Mobile Banking",
+        "Pembayaran Menggunakan QRIS hanya dapat dilakukan di Mobile Banking"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "*Internet banking bisnis **Internet banking Ringkasan Informasi Produk dan Layanan - Internet Banking Individu (Umum) Ringkasan Informasi Produk dan Layanan - Internet Banking Korporasi (Umum) Ringkasan Informasi Produk dan Layanan - Mobile Banking (Umum)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "INDIVIDU",
+        "KORPORASI",
+        "MOBILE"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "di sini",
+      "href": "https://www.banksampoerna.com/news/detail/mengenal-layanan-pembayaran-dan-pembelian-pada-sampoerna-mobile-banking-dan-internet-banking-individu"
+    },
+    {
+      "label": "(Umum)",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Internet-Banking-Individu.pdf"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Internet Banking Korporasi (Umum)",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Internet-Banking-Korporasi.pdf"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Mobile Banking",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Mobile-Banking.pdf"
+    },
+    {
+      "label": "INDIVIDU",
+      "href": "https://ibank.banksampoerna.co.id/ibi/"
+    },
+    {
+      "label": "KORPORASI",
+      "href": "https://ibank.banksampoerna.co.id/bib/"
+    },
+    {
+      "label": "MOBILE",
+      "href": "https://sampoernamobile.banksampoerna.com/"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "(Umum)",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Internet-Banking-Individu.pdf"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Internet Banking Korporasi (Umum)",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Internet-Banking-Korporasi.pdf"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Mobile Banking",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Mobile-Banking.pdf"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "path": "/institusi-keuangan-dan-korporasi/corporate-debit-card",
+  "sourceUrl": "https://www.banksampoerna.com/institusi-keuangan-dan-korporasi/corporate-debit-card",
+  "fetchedAt": "2026-12-04T03:02:39.085354+00:00",
+  "httpStatus": 200,
+  "title": "Corporate Debit Card",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Apa itu Corporate Debit Card"
+    },
+    {
+      "type": "paragraph",
+      "text": "Kartu CDC khusus diterbitkan untuk perusahaan Anda yang terhubung pada rekening giro perusahaan Anda di Bank Sahabat Sampoerna. Kartu CDC dapat digunakan untuk melakukan pembayaran menggunakan kanal mesin EDC di toko/ merchant."
+    },
+    {
+      "type": "paragraph",
+      "text": "Salah satu mitra Kartu CDC Bank Sahabat Sampoerna adalah Kredivo. Untuk informasi lebih lanjut mengenai kerja sama dengan Kredivo klik di sini"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Hubungi Kami",
+        "bpd.digital@banksampoerna.com"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Apa Saja Fitur-Fiturnya"
+    },
+    {
+      "type": "paragraph",
+      "text": "Berbagai fitur Corporate Debit Card yang dapat Anda manfaatkan dalam membantu kegiatan transaksi bisnis Anda"
+    },
+    {
+      "type": "paragraph",
+      "text": "Buat PIN baru, ganti PIN, reset PIN, blokir PIN, blokir kartu, buka blokir kartu, tutup kartu."
+    },
+    {
+      "type": "paragraph",
+      "text": "Debit payment melalui mesin EDC."
+    },
+    {
+      "type": "heading",
+      "text": "Apa Saja Keuntungannya"
+    },
+    {
+      "type": "paragraph",
+      "text": "Gunakan layanan Corporate Debit Card untuk kemudahan transaksi bisnis Anda, dengan berbagai keuntungan yang ditawarkan."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Praktis Cukup membuka satu rekening Giro yang dapat dihubungkan dengan banyak kartu Corporate Debit Card.",
+        "Mudah Dapat dengan mudah melakukan pemantauan transaksi setiap kartu Corporate Debit Card yang digunakan melalui Internet Banking.",
+        "Fleksibel Dapat melakukan konfigurasi Corporate Debit Card sesuai dengan kebutuhan bisnis di masing-masing sektor.",
+        "Personalisasi Dapat menentukan desain kartu Corporate Debit Card sesuai dengan kebutuhan.",
+        "Rekonsiliasi & Laporan Transaksi Laporan transaksi dan laporan lainnya diberikan dalam rangka menjalankan proses rekonsiliasi secara harian."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Layanan Lainnya"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virtual Account & Fund Transfer Host to Host"
+    },
+    {
+      "type": "paragraph",
+      "text": "Rekening Dana Lender"
+    }
+  ],
+  "links": [
+    {
+      "label": "klik di sini",
+      "href": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/file/institusi/Corporate%20Debit%20Card%20Kerjasama%20Bank%20Sahabat%20Sampoerna%20dengan%20Kredivo.pdf"
+    },
+    {
+      "label": "Virtual Account & Fund Transfer Host to Host",
+      "href": "https://www.banksampoerna.com/institusi-keuangan-dan-korporasi/virtual-account-fund-transfer-host-to-host"
+    },
+    {
+      "label": "Rekening Dana Lender",
+      "href": "https://www.banksampoerna.com/institusi-keuangan-dan-korporasi/rekening-dana-lender"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/corporate-debit-card-20220627001613.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/fitur/20220824130635-buat-pin-baru-ganti-pin-reset-pin-blokir-pin-blokir-kartu-buka-blokir-kartu-tutup-kartu.png",
+      "alt": "Buat PIN baru, ganti PIN, reset PIN, blokir PIN, blokir kartu, buka blokir kartu, tutup kartu."
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/fitur/20220824131843-debit-payment-melalui-mesin-edc.png",
+      "alt": "Debit payment melalui mesin EDC."
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/benefit-corporate-debit-card-20220701010536.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/syarat-corporate-debit-card-edit.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/virtual-account-fund-transfer-host-to-host-2025071615023247936.jpg",
+      "alt": "Virtual Account & Fund Transfer Host to Host"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/cover-rekening-dana-lender-20220630214841.png",
+      "alt": "Rekening Dana Lender"
+    }
+  ],
+  "documents": [
+    {
+      "label": "klik di sini",
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/file/institusi/Corporate%20Debit%20Card%20Kerjasama%20Bank%20Sahabat%20Sampoerna%20dengan%20Kredivo.pdf"
+    }
+  ]
+}

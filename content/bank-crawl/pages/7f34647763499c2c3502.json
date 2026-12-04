@@ -1,0 +1,59 @@
+{
+  "path": "/article/kredit-alat-berat",
+  "sourceUrl": "https://www.banksampoerna.com/article/kredit-alat-berat",
+  "fetchedAt": "2026-12-04T02:54:35.308987+00:00",
+  "httpStatus": 200,
+  "title": "Kredit Alat Berat",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pinjaman untuk pembelian kendaraan alat berat usaha produktif."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fitur:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Jenis fasilitas: Pinjaman Angsuran.",
+        "Jangka waktu pinjaman berdasarkan jenis aset. - Aset baru: maksimal 60 (enam puluh) bulan. - Aset lama: maksimal 36 (tiga puluh enam) bulan.",
+        "Maksimal pembiayaan sebesar 80% untuk aset baru dan 70% untuk aset bekas."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Persyaratan:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Untuk pembelian alat berat.",
+        "Dapat diberikan Availability Period (jangka waktu penarikan)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan - Kredit Alat Berat (Umum)"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Kredit Alat Berat (Umum)",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Kredit-Alat-Berat.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Kredit Alat Berat (Umum)",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Kredit-Alat-Berat.pdf"
+    }
+  ]
+}

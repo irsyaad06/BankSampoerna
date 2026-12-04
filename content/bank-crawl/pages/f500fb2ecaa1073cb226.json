@@ -1,0 +1,21 @@
+{
+  "path": "/article/ikhtisar-keuangan",
+  "sourceUrl": "https://www.banksampoerna.com/article/ikhtisar-keuangan",
+  "fetchedAt": "2026-12-04T02:54:29.400755+00:00",
+  "httpStatus": 200,
+  "title": "Ikhtisar Keuangan",
+  "blocks": [],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/images/Financial-Highlight-2025-IND.jpg",
+      "alt": ""
+    }
+  ],
+  "documents": []
+}

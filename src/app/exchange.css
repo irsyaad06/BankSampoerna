@@ -1,0 +1,50 @@
+/* Soft, rounded surfaces for the exchange table and simulator. */
+.exchange-grid{min-width:0}
+.exchange-grid>.bank-panel,.refined-home .exchange-grid>.bank-panel{min-width:0;border:1px solid #e8dfd5;border-radius:30px;padding:28px;background:#fffdf9;box-shadow:0 12px 36px #59402d06}
+.exchange-table-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:24px}
+.exchange-eyebrow{display:block;font-size:9px;font-weight:600;letter-spacing:.14em;color:#957b61}
+.exchange-table-heading h3,.exchange-grid .exchange-calculator-heading h3{font-size:27px;font-weight:400;letter-spacing:-.04em;color:#624535;margin:9px 0 0}
+.exchange-snapshot{display:inline-flex;align-items:center;gap:7px;padding:8px 11px;border:1px solid #e5e6d8;border-radius:999px;background:#f3f5ec;color:#64724d;font-size:9px;white-space:nowrap}
+.exchange-snapshot::before{content:"";width:5px;height:5px;border-radius:50%;background:#81915f}
+.exchange-grid .table-scroll{border-radius:18px;border:1px solid #eee6dc}
+.exchange-grid .table-scroll:focus-visible{outline:2px solid #92572e;outline-offset:4px}
+.exchange-grid .table-scroll table{font-variant-numeric:tabular-nums}
+.exchange-grid .table-scroll thead,.refined-home .exchange-grid .table-scroll thead{background:#f5efe5;color:#806a52}
+.exchange-grid .table-scroll th,.exchange-grid .table-scroll td{padding:14px 12px;border-color:#eee7dd;vertical-align:middle}
+.exchange-grid .table-scroll tbody tr{transition:background .18s}
+.exchange-grid .table-scroll tbody tr:hover{background:#faf5ed}
+.exchange-grid .table-scroll tbody tr[data-selected]{background:#f2eadf}
+.exchange-grid .table-scroll tbody tr:last-child>*{border-bottom:0}
+.exchange-currency{display:inline-flex;align-items:center;justify-content:center;min-width:45px;padding:6px 8px;border-radius:10px;background:#f1ede6;color:#6b503b;font-size:11px;font-weight:600}
+.exchange-grid tr[data-selected] .exchange-currency{background:#7c4e35;color:#fff}
+.exchange-grid .bank-note,.refined-home .exchange-grid .bank-note{font-size:10px;line-height:1.8;color:#8a7662;margin-top:18px}
+.exchange-grid .calculator,.refined-home .exchange-grid .calculator{gap:20px 14px}
+.exchange-calculator-heading{grid-column:1/-1;margin-bottom:4px}
+.exchange-calculator-heading p{font-size:11px;line-height:1.7;color:#927d69;margin-top:9px}
+.exchange-grid .calculator label{display:flex;flex-direction:column;align-items:stretch;gap:7px}
+.exchange-grid .calculator label,.exchange-grid .custom-select-label{font-size:10px;color:#826a53}
+.exchange-grid .custom-select-trigger,.exchange-grid .calculator input,.refined-home .exchange-grid .custom-select-trigger,.refined-home .exchange-grid .calculator input{min-height:46px;border:1px solid #e5d9c9;border-radius:15px;background:#fffcf7;color:#6c503b;padding:12px 14px;font-size:12px;transition:border-color .2s,box-shadow .2s}
+.exchange-grid .custom-select-trigger:hover,.exchange-grid .calculator input:hover{border-color:#bda58a}
+.exchange-grid .custom-select-trigger:focus-visible,.exchange-grid .calculator input:focus-visible,.exchange-grid .custom-select-trigger[aria-expanded=true]{outline:none;border-color:#a47b55;box-shadow:0 0 0 3px #a47b5518}
+.exchange-grid .custom-select-options{border-radius:17px;padding:6px}
+.exchange-grid .custom-select-options>[role=option]{border-radius:11px;padding:12px}
+.exchange-grid .calculator output,.refined-home .exchange-grid .calculator output{display:flex;flex-direction:column;gap:12px;border:1px solid #e8dac6;border-radius:22px;background:radial-gradient(ellipse at 100% 0,#e8d7ba55,transparent 70%),#f5eee3;padding:23px;color:#7f4e2e;font-weight:400;min-width:0}
+.exchange-grid .calculator output::before{content:none}
+.exchange-result-label{font-size:9px;letter-spacing:.14em;color:#8c7153}
+.exchange-grid .calculator output strong{font-size:clamp(26px,2.7vw,39px);font-weight:600;line-height:1.2;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.exchange-result-rate{font-size:10px;color:#8d7155;padding-top:12px;border-top:1px solid #dfceb680}
+.exchange-grid .exchange-disclaimer{font-size:10px;line-height:1.8;color:#8b7864}
+@media(max-width:1100px){.exchange-grid>.bank-panel,.refined-home .exchange-grid>.bank-panel{padding:22px;border-radius:26px}}
+@media(max-width:760px){
+  .exchange-grid>.bank-panel,.refined-home .exchange-grid>.bank-panel{padding:20px 16px;border-radius:24px}
+  .exchange-table-heading{gap:10px;margin-bottom:20px}
+  .exchange-table-heading h3,.exchange-grid .exchange-calculator-heading h3{font-size:25px}
+  .exchange-eyebrow{font-size:8px}
+  .exchange-snapshot{font-size:8px;padding:7px 9px}
+  .exchange-grid .table-scroll th,.exchange-grid .table-scroll td{padding:12px 9px}
+  .exchange-grid .calculator,.refined-home .exchange-grid .calculator{gap:18px 10px}
+  .exchange-grid .custom-select-trigger{padding-inline:11px;font-size:11px}
+  .exchange-grid .calculator output,.refined-home .exchange-grid .calculator output{padding:20px;border-radius:19px}
+}
+@media(max-width:380px){.exchange-grid .calculator,.refined-home .exchange-grid .calculator{grid-template-columns:1fr}.exchange-table-heading{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){.exchange-grid .table-scroll tbody tr,.exchange-grid .custom-select-trigger,.exchange-grid .calculator input{transition:none}}

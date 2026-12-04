@@ -1,0 +1,178 @@
+{
+  "path": "/hubungan-investor",
+  "sourceUrl": "https://www.banksampoerna.com/hubungan-investor",
+  "fetchedAt": "2026-12-04T02:53:38.303474+00:00",
+  "httpStatus": 200,
+  "title": "Bank Sahabat Sampoerna",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Ikhtisar Keuangan"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Ikhtisar Keuangan"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Laporan Tahunan dan Keberlanjutan"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Laporan Tahunan dan Keberlanjutan"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Suku Bunga Dasar Kredit"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Suku Bunga Dasar Kredit"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Laporan Keuangan Entitas Induk"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Laporan Keuangan Entitas Induk"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Fakta Material"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Fakta Material"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Laporan Keuangan Diaudit"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Laporan Keuangan Diaudit"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Laporan Publikasi"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Bulanan",
+        "Kuartalan",
+        "Eksposur Risiko & Modal",
+        "Rasio Likuiditas"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "",
+      "href": "https://www.banksampoerna.com/"
+    },
+    {
+      "label": "Ikhtisar Keuangan",
+      "href": "https://www.banksampoerna.com/article/ikhtisar-keuangan"
+    },
+    {
+      "label": "Laporan Tahunan dan Keberlanjutan",
+      "href": "https://www.banksampoerna.com/hubungan-investor/laporan-tahunan-dan-berkelanjutan"
+    },
+    {
+      "label": "Suku Bunga Dasar Kredit",
+      "href": "https://www.banksampoerna.com/suku-bunga-dasar-kredit"
+    },
+    {
+      "label": "Laporan Keuangan Entitas Induk",
+      "href": "https://www.banksampoerna.com/hubungan-investor/laporan-keuangan-entitas-induk"
+    },
+    {
+      "label": "Fakta Material",
+      "href": "https://www.banksampoerna.com/hubungan-investor/fakta-material"
+    },
+    {
+      "label": "Laporan Keuangan Diaudit",
+      "href": "https://www.banksampoerna.com/hubungan-investor/laporan-keuangan-diaudit"
+    },
+    {
+      "label": "Bulanan",
+      "href": "https://www.banksampoerna.com/laporan-publikasi/bulanan"
+    },
+    {
+      "label": "Kuartalan",
+      "href": "https://www.banksampoerna.com/laporan-publikasi/kuartalan"
+    },
+    {
+      "label": "Eksposur Risiko & Modal",
+      "href": "https://www.banksampoerna.com/laporan-publikasi/eksposur-risiko-dan-modal"
+    },
+    {
+      "label": "Rasio Likuiditas",
+      "href": "https://www.banksampoerna.com/laporan-publikasi/rasio-likuiditas"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220810153358-ikhtisar-keuangan.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220810154526-laporan-tahunan-dan-berkelanjutan.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220811091418-suku-bunga-dasar-kredit.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220811084302-laporan-keuangan-entitas-induk.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220811092434-fakta-material.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220811100513-laporan-keuangan-diaudit.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220811093324-bulanan.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220811093333-kuartalan.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/20220811095955-eksposur-risiko-modal.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/submenu/rasio-likuiditas-2026102008371684097.png",
+      "alt": ""
+    }
+  ],
+  "documents": []
+}

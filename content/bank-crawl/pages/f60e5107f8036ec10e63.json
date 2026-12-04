@@ -1,0 +1,101 @@
+{
+  "path": "/article/her-cash-solution",
+  "sourceUrl": "https://www.banksampoerna.com/article/her-cash-solution",
+  "fetchedAt": "2026-12-04T02:54:20.308522+00:00",
+  "httpStatus": 200,
+  "title": "#HER Cash Solution",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Bank Sahabat Sampoerna hadir memberikan solusi cepat, tepat, dan mudah untuk berbagai kebutuhan bisnis wanita Indonesia."
+    },
+    {
+      "type": "paragraph",
+      "text": "Informasi produk"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Fasilitas Plafon Rekening Koran (PRK) dengan keunggulan :",
+        "Proses cepat dan syarat dokumen mudah",
+        "Jaminan berupa ruko, rumah, apartemen dan gudang",
+        "Suku bunga efektif dan provisi yang kompetitif",
+        "Plafon pinjaman mulai dari Rp200 juta sampai dengan Rp5 miliar"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "- Dapat digunakan sesuai kebutuhan",
+        "- Setiap bulan hanya membayar bunga dari dana yang digunakan",
+        "- Pembayaran pokok dapat ditarik kembali (revolving)"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Persyaratan Umum"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Pengaju adalah karyawati (termasuk PNS)/pengusaha/professional/badan usaha.",
+        "Dokumen Usaha",
+        "Salah satu dari dokumen keuangan :",
+        "Dokumen legalitas usaha:",
+        "Kepemilikan Jaminan",
+        "Lokasi jaminan berada dalam radius 50 km dari cabang Bank Sahabat Sampoerna terdekat. Untuk informasi lebih lanjut hubungi Whatsapp Official PDaja.com 0812-5185-5234"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Jika karyawati dibuktikan dengan Surat Keterangan Kerja, slip gaji dan rekening payroll",
+        "Jika Wiraswasta dibuktikan dengan NIB atas nama debitur (perempuan)"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "SIUP, atau",
+        "SKU (untuk pengajuan pinjaman > Rp1,5 Miliar) atau",
+        "Kartu Tanda Pedagang/ Surat Keterangan Izin Berdagang/ Bukti Tanda Pengenal Pedagang Tambahan, atau",
+        "dokumen untuk pengajuan oleh badan usaha: SKDP/ SITU/ HO/ format izin usaha khusus yang diterbitkan oleh pihak berwenang."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan - Her Cash Solution"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "PDaja.com",
+      "href": "https://www.banksampoerna.com/article/PDaja.com"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Her Cash Solution",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-For-Her.pdf"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/Banner-%23HER-Cash-Solution%20%281%29.jpg",
+      "alt": ""
+    }
+  ],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Her Cash Solution",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-For-Her.pdf"
+    }
+  ]
+}

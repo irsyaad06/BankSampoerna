@@ -1,0 +1,19 @@
+{
+  "startedAt": "2026-12-04T02:53:14.052712+00:00",
+  "completedAt": "2026-12-04T03:03:33.221441+00:00",
+  "source": "https://www.banksampoerna.com",
+  "crawlDelaySeconds": 3.0,
+  "maxPages": 240,
+  "pagesCollected": 205,
+  "imagesIndexed": 595,
+  "documentsIndexed": 545,
+  "sitemapUrls": 500,
+  "failed": [],
+  "skipped": [],
+  "pendingPaths": [],
+  "notes": [
+    "Public HTML only; no login, form submissions, customer data, or backend endpoints.",
+    "Image and document URLs are indexed; binaries and PDF contents are not downloaded.",
+    "Content is a dated snapshot, not a live promise of rates, promotions, or availability."
+  ]
+}

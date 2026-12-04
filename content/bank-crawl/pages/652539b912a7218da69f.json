@@ -1,0 +1,906 @@
+{
+  "path": "/program-pemberi-referensi-nasabah",
+  "sourceUrl": "https://www.banksampoerna.com/program-pemberi-referensi-nasabah",
+  "fetchedAt": "2026-12-04T03:03:27.208252+00:00",
+  "httpStatus": 200,
+  "title": "Program Pemberi Referensi Nasabah",
+  "blocks": [
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Deposito Insentif* yang akan diperoleh pemberi referensi Diberikan selama 3 tahun berturut – turut: Ilustrasi Perhitungan Insentif Ari mereferensikan Budi untuk menempatkan dana pada Deposito Bank Sampoerna. Pada tanggal 1 April 2021, Budi membuka Deposito dengan tenor 1 tahun senilai Rp 1,2 miliar. Pada tanggal 1 April 2022, Budi kembali membuka Deposito dengan tenor 1 tahun dengan nilai yang meningkat menjadi Rp 3 miliar. Selanjutnya, pada tanggal 1 April 2023, Budi memperpanjang Deposito senilai Rp 3 miliar dengan tenor 1 tahun. Insentif yang akan diterima Ari dari dana yang ditempatkan Budi: Tahun ke-1 (Periode 1 April 2021 – 31 Maret 2022): = Rp 1.2 miliar x 0,25% = Rp 3.000.000 Insentif di bulan April 2021: (Rp. 3.00.000 x 31) : 365 hari = Rp 254.795 per bulan Tahun ke-2 (Periode 1 April 2022 – 31 Maret 2023): = Rp 3 miliar x 0,15% = Rp 4.500.000 Insentif di bulan April 2022: (Rp. 3.00.000 x 31) : 365 hari = Rp 382.192 per bulan Tahun ke-3 (Periode 1 April 2023 – 31 Maret 2024): = Rp 3 miliar x 0,10% = Rp 3.000.000 Insentif di bulan April 2023: (Rp. 3.00.000 x 31) : 365 hari = Rp 254.795 per bulan Total insentif yang diterima Ari : 3.000.000 + 4.500.000 juta + 3.000.000 = Rp 10.500.000",
+        "Tabungan & Giro Insentif* yang akan diperoleh pemberi referensi * per Januari 2021, dapat berubah sewaktu-waktu Ilustrasi Perhitungan Insentif Rudy mereferensikan Faisal untuk menempatkan dana di Tabungan Hasil Tinggi Bank Sampoerna. Pada tanggal 1 Maret 2021, Faisal membuka rekening dan menempatkan dana senilai Rp 1,2 miliar. Pada tanggal 1 September 2021 Faisal meningkatkan dana yang disimpan menjadi Rp 3 miliar. Insentif yang akan diterima Rudy dari dana yang ditempatkan Faisal Periode 1 Maret – 31 Agustus 2021: Rp 1.2 miliar x 0,5% = Rp. 6.000.000 Insentif di bulan Maret 2021: (Rp 6.000.000 : 12 bulan) = Rp. 500.000 per bulan Periode 1 September – 28 Februari 2022: Rp 3 miliar x 0,5% = Rp. 15.000.000 Insentif di bulan September 2021: (Rp 15.000.000 : 12 bulan) = Rp. 1.250.000 per bulan Total insentif yang diterima Rudy = (6 x 500.000) + (6 x Rp 1.250.000) = Rp 10.500.000"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "*per Januari 2021, dapat berubah sewaktu-waktu",
+        "Insentif dibayarkan setiap bulan",
+        "Untuk produk Deposito diberlakukan minimum penempatan dana Rp 100 juta per nasabah dan maksimum penempatan dana Rp 10 miliar per nasabah",
+        "Pajak penghasilan atas insentif, ditanggung oleh pemberi referensi"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Sebesar 0,50% per tahun dari dana yang disimpan oleh nasabah baru",
+        "Insentif dibayarkan setiap bulan selama 1 tahun",
+        "Untuk produk Tabungan & Giro diberlakukan minimum penempatan dana Rp 10 juta per nasabah dan tidak ada batasan maksimum",
+        "Pajak penghasilan atas insentif, ditanggung oleh pemberi referensi"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Yang harus kamu lakukan ketika mereferensikan teman atau keluargamu"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cari calon nasabah yang akan direfensikan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Kunjungi Relationship Manager atau Customer Service di cabang Bank Sampoerna terdekat."
+    },
+    {
+      "type": "paragraph",
+      "text": "Isi formulir program pemberi referensi simpanan dan sampaikan data diri calon nasabah yang akan direferensikan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Bank Sampoerna akan menghubungi calon nasabah dan melanjutkan proses program pemberi referensi simpanan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Jika simpanan telah ditempatkan, kamu mendapat insentif!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Insentif* yang akan diperoleh pemberi referensi"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Sampai dengan 2% dari pinjaman yang disalurkan",
+        "Beragam insentif: i. Insentif pencairan ii. Insentif maintain/perpanjangan iii. Insentif loyalti",
+        "Pajak penghasilan atas insentif, ditanggung oleh pemberi referensi * per Maret 2019, dapat berubah sewaktu-waktu"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Insentif yang bisa kamu terima sebagai pemberi referensi (persentase terhadap pencairan)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Provisi",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 3
+          },
+          {
+            "text": "1",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2",
+            "header": true,
+            "colSpan": 2,
+            "rowSpan": 1
+          },
+          {
+            "text": "3",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Total",
+            "header": true,
+            "colSpan": 2,
+            "rowSpan": 2
+          }
+        ],
+        [
+          {
+            "text": "Insentif Pencairan",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "Insentif Maintain a",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "Insentif Atas Perpanjangan b",
+            "header": true,
+            "colSpan": 2,
+            "rowSpan": 1
+          },
+          {
+            "text": "Insentif Loyalti c",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 2
+          }
+        ],
+        [
+          {
+            "text": "Pertama",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Kedua",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "P. Angsuran",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "P. Fleksibel",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "5%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,750%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,875%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,875%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,525%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,2500%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 5
+          },
+          {
+            "text": "2,875%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "3,400%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "4%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,250%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,625%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,625%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,375%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2,125%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2,500%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "3%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,750%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,375%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,375%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,225%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,375%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1,600%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "2%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,250%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,125%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,125%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,075%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,625%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "0,700%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "1%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "–",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "–",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "–",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "–",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "–",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "–",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "a. Atas pinjaman angsuran. b. Atas pinjaman fleksibel (pinjaman rekening koran) dan diberikan jika pinjaman berstatus lancar, tidak direstrukturisasi dan tidak melanggar ketentuan apapun. c. Diberikan jika sekurangnya terdapat 6 peminjam yang direferensikan dalam 1 tahun."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ilustrasi Perhitungan Insentif Di tahun 2019, Cinta membantu Rangga mengajukan Pinjaman Angsuran di Bank Sampoerna sebesar Rp 1 miliar. Provisi yang dikenakan sebesar 5%. Cinta juga membantu pengajuan 9 pinjaman anggota lain dengan jumlah dan provisi yang sama. 4 di antara 10 pinjaman angsuran tersebut telah berjalan selama 9 bulan pada akhir tahun. Hingga akhir tahun 2019 seluruh pinjaman berstatus lancar. Insentif yang diperoleh Cinta adalah:"
+    },
+    {
+      "type": "paragraph",
+      "text": "Insentif Pencairan"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Plafon",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": ":",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1 miliar",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Provisi",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": ":",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "5%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Total Anggota",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": ":",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "10",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Insentif",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": ":",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Plafon x Intensif",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "=",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp 1 miliar x 1,75%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "=",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp 17.500.000/anggota",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "=",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp 175.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Insentif Maintain"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Plafon",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": ":",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "1 miliar",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Provisi",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": ":",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "5%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Jumlah anggota ≥ 9 bulan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": ":",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "4 anggota",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Insentif",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": ":",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Plafon x Intensif",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "=",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp 1 miliar x 0,875%%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "=",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp 8.750.000/anggota",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "=",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp 35.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Insentif Loyalti"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Total Anggota",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": ":",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "10",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Total Plafon",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": ":",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "10 miliar",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Insentif",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": ":",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Plafon x Insentif",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "=",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp 10 miliar x 0,25%",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "=",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp 25.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Total Insentif : 175 juta + 35 juta + 25 juta = Rp 235 juta"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yang harus kamu lakukan ketika mereferensikan teman atau keluargamu"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cari calon nasabah yang akan direfensikan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Kunjungi Relationship Manager atau Customer Service di cabang Bank Sampoerna terdekat."
+    },
+    {
+      "type": "paragraph",
+      "text": "Isi formulir program pemberi referensi simpanan dan sampaikan data diri calon nasabah yang akan direferensikan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Bank Sampoerna akan menghubungi calon nasabah dan melanjutkan proses program pemberi referensi simpanan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Jika simpanan telah ditempatkan, kamu mendapat insentif!"
+    },
+    {
+      "type": "heading",
+      "text": "Daftar jadi pemberi referensi"
+    }
+  ],
+  "links": [],
+  "images": [
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/other/program-pemberi-referensi-nasabah-2025031115282289632.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/PPRN-INA-Simpanan.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/01-300x210.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/02-300x210.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/03-300x210.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/04-300x210.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/05-300x209.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://www.banksampoerna.com/uploads/img/upload/images/PPRN-INA-Probiz%281%29.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://www.banksampoerna.com/uploads/img/upload/images/01-300x210.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://www.banksampoerna.com/uploads/img/upload/images/02-300x210.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://www.banksampoerna.com/uploads/img/upload/images/03-300x210.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://www.banksampoerna.com/uploads/img/upload/images/04-300x210.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://www.banksampoerna.com/uploads/img/upload/images/05-300x209.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/other/pemberi-referensi-2025031115282249507.jpg",
+      "alt": ""
+    }
+  ],
+  "documents": []
+}

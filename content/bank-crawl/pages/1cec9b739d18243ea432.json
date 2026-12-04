@@ -1,0 +1,40 @@
+{
+  "path": "/article/pembiayaan-koperasi-karyawan",
+  "sourceUrl": "https://www.banksampoerna.com/article/pembiayaan-koperasi-karyawan",
+  "fetchedAt": "2026-12-04T03:03:03.063891+00:00",
+  "httpStatus": 200,
+  "title": "Pembiayaan Koperasi Karyawan",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pinjaman kepada Koperasi Karyawan dalam bentuk pinjaman angsuran (PA) untuk disalurkan kembali kepada anggotanya dalam rangka pemenuhan kebutuhan konsumsi. Pinjaman dapat diberikan baik dalam pola executing (Koperasi tercatat sebagai peminjam) maupun dengan pola channeling (anggota Koperasi tercatat sebagai peminjam)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ketentuan:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Memiliki badan hukum, dibuktikan dengan salinan Akta Pendirian Koperasi Karyawan yang telah disetujui oleh Menteri Koperasi dan UKM dan terdaftar pada Badan Koperasi Wilayah setempat yang berwenang.",
+        "Telah menjalankan usahanya minimal selama 4 tahun.",
+        "Memiliki minimal 100 karyawan yang meruapakan anggota koperasi, kecuali untuk Kopkar BUMN (yang berskala nasional) dan dalam kondisi tertentu, minimal memiliki 30 karyawan yang merupakan anggota koperasi.",
+        "Membukukan keuntungan sebelum pajak selama 2 tahun terakhir.",
+        "Seluruh fasilitas pinjaman yang dimiliki berdasarkan hasil penelusuran Sistem Informasi Debitur OJK/ BI Checking berstatus lancar.",
+        "Berpengalaman mengelola total piutang minimal Rp400 juta selama tahun terakhir.",
+        "Memiliki tenaga yang berdedikasi dan berpengalaman dalam mengelola operasional harian.",
+        "Fasilitas hanya untuk karyawan tetap.",
+        "Tidak berlaku bagi Kopkar Usaha Jasa Kemasyarakatan."
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    }
+  ],
+  "images": [],
+  "documents": []
+}

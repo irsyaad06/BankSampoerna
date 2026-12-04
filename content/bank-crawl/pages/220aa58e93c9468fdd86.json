@@ -1,0 +1,229 @@
+{
+  "path": "/article/open-banking",
+  "sourceUrl": "https://www.banksampoerna.com/article/open-banking",
+  "fetchedAt": "2026-12-04T02:54:47.431440+00:00",
+  "httpStatus": 200,
+  "title": "Open Banking",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "API Open Banking yang Dapat Diintegrasikan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pembukaan Rekening Tabungan BSS"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pembukaan rekening tabungan BSS secara daring (E-KYC) dengan verifikasi data e-KTP dan swafoto melalui aplikasi."
+    },
+    {
+      "type": "paragraph",
+      "text": "Penautan Rekening"
+    },
+    {
+      "type": "paragraph",
+      "text": "Menghubungkan rekening pelanggan ke aplikasi Anda."
+    },
+    {
+      "type": "paragraph",
+      "text": "Virtual Account"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fasilitas penerimaan pembayaran dengan nomor tujuan unik untuk tiap transaksi/nasabah."
+    },
+    {
+      "type": "paragraph",
+      "text": "Transfer Dana"
+    },
+    {
+      "type": "paragraph",
+      "text": "Transfer dana antar rekening BSS maupun ke bank lain, melalui SKN, RTGS, dan BI-FAST."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pembayaran QRIS"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mendukung pembayaran digital menggunakan QRIS"
+    },
+    {
+      "type": "paragraph",
+      "text": "Informasi Saldo dan Mutasi Rekening"
+    },
+    {
+      "type": "paragraph",
+      "text": "Menampilkan saldo rekening secara real-time dan menyediakan riwayat transaksi rekening."
+    },
+    {
+      "type": "paragraph",
+      "text": "Apa saja keuntungannya?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pembukaan Rekening Secara Online"
+    },
+    {
+      "type": "paragraph",
+      "text": "Membantu pelanggan Anda untuk melakukan pengajuan pembukaan rekening BSS secara daring dengan cepat dan mudah."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fleksibel"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pelanggan tidak perlu ke kantor cabang, proses verifikasi yang dilakukan secara digital dan real-time ."
+    },
+    {
+      "type": "paragraph",
+      "text": "Aman dan Handal"
+    },
+    {
+      "type": "paragraph",
+      "text": "Verifikasi data yang aman dan handal dengan autentikasi dua faktor (2FA)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dukungan Integrasi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Proses integrasi yang mudah dan didukung penuh oleh tim kami untuk kelancaran implementasi dari awal hingga akhir."
+    },
+    {
+      "type": "paragraph",
+      "text": "Tentang Kerja Sama"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dalam kolaborasi Open Banking ini, kami menyediakan infrastruktur inti, sementara Anda fokus pada pengembangan aplikasi dan pengalaman pengguna."
+    },
+    {
+      "type": "paragraph",
+      "text": "Kami menyediakan:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Sistem core banking dan Infrastruktur pembayaran.",
+        "Produk dan teknologi perbankan",
+        "Dukungan operasional."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Anda Fokus:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Menyediakan antarmuka dan navigasi aplikasi (UI/UX) yang ramah pengguna.",
+        "Mengembangkan fitur perbankan.",
+        "Menjalankan pemasaran & akuisisi pengguna."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Siap berikan layanan perbankan untuk pelanggan Anda? Mulai kemitraan dan integrasikan aplikasi Anda dengan Open Banking Kami."
+    },
+    {
+      "type": "paragraph",
+      "text": "Informasi lebih lanjut"
+    },
+    {
+      "type": "paragraph",
+      "text": "bpd.digital@banksampoerna.com"
+    },
+    {
+      "type": "paragraph",
+      "text": "atau ajukan kerja sama melalui tautan berikut"
+    },
+    {
+      "type": "paragraph",
+      "text": "Open API Partnership"
+    },
+    {
+      "type": "paragraph",
+      "text": "Informasi Produk dan Layanan - Consumer API Open Banking"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "Open API Partnership",
+      "href": "https://openapi.banksampoerna.co.id/partnership"
+    },
+    {
+      "label": "Informasi Produk dan Layanan - Consumer API Open Banking",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/RIPLAY%20Consumer%20API%20Banking.pdf"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/e-kyc-fix.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/ekyc-1.png",
+      "alt": "Icon"
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/ekyc-2.png",
+      "alt": "Icon"
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/ekyc-3.png",
+      "alt": "Icon"
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/ekyc-4.png",
+      "alt": "Icon"
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/ekyc-5.png",
+      "alt": "Icon"
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/ekyc-6.png",
+      "alt": "Icon"
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/ekyc-7.png",
+      "alt": "Icon"
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/ekyc-9.png",
+      "alt": "Icon"
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/ekyc-8.png",
+      "alt": "Icon"
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/ekyc-11.png",
+      "alt": "Icon"
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/ekyc-12.png",
+      "alt": "Icon"
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/ekyc-13.png",
+      "alt": ""
+    }
+  ],
+  "documents": [
+    {
+      "label": "Informasi Produk dan Layanan - Consumer API Open Banking",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/RIPLAY%20Consumer%20API%20Banking.pdf"
+    }
+  ]
+}

@@ -1,0 +1,1315 @@
+{
+  "path": "/news/detail/mengenal-layanan-pembayaran-dan-pembelian-pada-sampoerna-mobile-banking-dan-internet-banking-individu",
+  "sourceUrl": "https://www.banksampoerna.com/news/detail/mengenal-layanan-pembayaran-dan-pembelian-pada-sampoerna-mobile-banking-dan-internet-banking-individu",
+  "fetchedAt": "2026-12-04T02:59:50.898004+00:00",
+  "httpStatus": 200,
+  "title": "Bank Sahabat Sampoerna",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Mengenal Layanan Pembayaran dan Pembelian Pada Sampoerna Mobile Banking dan Internet Banking Individu"
+    },
+    {
+      "type": "paragraph",
+      "text": "07 July 2026 | Berita"
+    },
+    {
+      "type": "paragraph",
+      "text": "Perkembangan layanan digital perbankan memberikan kemudahan bagi nasabah dalam memenuhi berbagai kebutuhan transaksi sehari-hari. Melalui Sampoerna Mobile Banking (SMB) dan Internet Banking Individu (IBI), nasabah dapat melakukan top up e-wallet, pembayaran tagihan, serta pembelian token listrik dan pulsa secara praktis."
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "E-Wallet",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Biaya Administrasi",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "ShopeePay",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "OVO",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp2.000*",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "GoPay",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp2.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Link Aja",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "*dipotong dari nominal top up ."
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Jenis Layanan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Layanan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Biaya Admin",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Telkom",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Telepon Rumah",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp2.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Internet",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 3
+          },
+          {
+            "text": "Indihome",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp2.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "My Republic",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp0",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "First Media",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp0",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Tiket Pesawat",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Lion Air",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp0",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Tiket Kereta",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "KAI",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp0",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "TV Kabel",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "MNC Vision",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp0",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Transvision",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp2.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "PDAM",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "Aetra",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp3.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Palyja",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp3.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "HP Pascabayar",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 4
+          },
+          {
+            "text": "Matrix",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp0",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Smartfren",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp.0",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Kartu Halo",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp2.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "XL",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp0",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "PLN",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "Tagihan Listrik",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp3.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Non Tagihan Listrik",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp2.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Kartu Kredit",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 12
+          },
+          {
+            "text": "Bukopin Credit Card",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp0",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "CIMB Credit Card JCB",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp7.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "CIMB Credit Card Master",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp7.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "CIMB Credit Card VISA",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp7.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Danamon Credit Card",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp0",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "DBS Credit Card",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp0",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "HSBC Credit Card",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp0",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "MNC Credit Card",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp0",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Panin Credit Card",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp0",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Permata Credit Card",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp0",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "UOB Credit Card",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp0",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Jenis Layanan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Layanan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Nominal",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Biaya Admin",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Token Listrik",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 8
+          },
+          {
+            "text": "PLN",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 8
+          },
+          {
+            "text": "Rp25.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp3.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp50.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp3.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp3.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp200.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp3.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp500.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp3.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp1.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp3.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp5.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp3.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp10.000.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp3.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Isi Pulsa",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 35
+          },
+          {
+            "text": "Indosat",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "Rp50.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Telkomsel",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 10
+          },
+          {
+            "text": "Rp5.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp10.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp20.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp25.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp50.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp150.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp200.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp300.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp500.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "XL",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 7
+          },
+          {
+            "text": "Rp25.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp30.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp50.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp200.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp300.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp500.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Smartfren",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 8
+          },
+          {
+            "text": "Rp25.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp50.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp60.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp150.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp2.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp200.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp2.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp300.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp3.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp500.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp5.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Tri (3)",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 8
+          },
+          {
+            "text": "Rp20.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp2.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp30.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp3.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp50.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp75.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp100.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp150.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp200.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Rp300.000",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Rp1.500",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Berita Lainnya"
+    },
+    {
+      "type": "heading",
+      "text": "Bank Sahabat Sampoerna Ajak Generasi Muda Mengenal Dunia Perbankan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sebagai bagian dari komitmen meningkatkan literasi keuangan sejak dini, Bank Sahabat Sampoerna (BSS) menyelenggarakan program \"Bertualang ke Bank Sahabat Sampoerna\" pada Kamis (25/6) di Jakarta. Kegiatan ini diikuti oleh 46 pelajar mulai dari kelas 4 Sekolah Dasar hingga kelas 3 Sekolah Menengah Pertama dan dibuka oleh Direktur Information Technology BSS, Pak Hendra Rahardja."
+    },
+    {
+      "type": "heading",
+      "text": "Bank Sahabat Sampoerna Berbagi di Hari Raya Iduladha 1447H"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dalam rangka meningkatkan kepedulian sosial kepada masyarakat sekitar dalam momentum Hari Raya Iduladha, Bank Sahabat Sampoerna menyerahkan satu ekor sapi kurban kepada Sampoerna Land untuk didistribusikan kepada warga yang membutuhkan di sekitar gedung Sampoerna Strategic Square."
+    },
+    {
+      "type": "heading",
+      "text": "Semangat Berbagi untuk Yayasan Al-Kahfi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pada bulan suci Ramadan, Rabu, 4 Maret 2026, Bank Sahabat Sampoerna bersama KSP Sahabat Mitra Sejati menyelenggarakan kegiatan buka puasa bersama di Yayasan Al Kahfi, Jakarta Pusat, sebagai wujud kepedulian dan upaya berbagi kebahagiaan dengan anak-anak yayasan."
+    },
+    {
+      "type": "heading",
+      "text": "Berbagi Kasih Natal 2025"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sambut Hari Raya Natal 2025, pada tanggal 16 Desember 2025 Bank Sampoerna menggelar kegiatan Berbagi Kasih Natal di Panti Asuhan Desa Putera sebagai wujud kepedulian serta upaya berbagi kebahagiaan bersama anak-anak panti asuhan."
+    },
+    {
+      "type": "heading",
+      "text": "Bank Sahabat Sampoerna Berbagi di Hari Raya Iduladha 1446H"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dalam rangka meningkatkan kepedulian sosial terhadap masyarakat sekitar pada Hari Raya IdulAdha, Bank Sahabat Sampoerna memberikan satu ekor sapi kepada Sampoerna Land untuk dibagikan kepada warga yang membutuhkan di sekitar gedung Sampoerna Strategic Square."
+    }
+  ],
+  "links": [
+    {
+      "label": "news",
+      "href": "https://www.banksampoerna.com/news"
+    },
+    {
+      "label": "Bank Sahabat Sampoerna Ajak Generasi Muda Mengenal Dunia Perbankan Sebagai bagian dari komitmen meningkatkan literasi keuangan sejak dini, Bank Sahabat Sampoerna (BSS) menyelenggarakan program \"Bertualang ke Bank Sahabat Sampoerna\" pada Kamis (25/6) di Jakarta. Kegiatan ini diikuti oleh 46 pelajar mulai dari kelas 4 Sekolah Dasar hingga kelas 3 Sekolah Menengah Pertama dan dibuka oleh Direktur Information Technology BSS, Pak Hendra Rahardja.",
+      "href": "https://www.banksampoerna.com/news/detail/bank-sahabat-sampoerna-ajak-generasi-muda-mengenal-dunia-perbankan"
+    },
+    {
+      "label": "Bank Sahabat Sampoerna Berbagi di Hari Raya Iduladha 1447H Dalam rangka meningkatkan kepedulian sosial kepada masyarakat sekitar dalam momentum Hari Raya Iduladha, Bank Sahabat Sampoerna menyerahkan satu ekor sapi kurban kepada Sampoerna Land untuk didistribusikan kepada warga yang membutuhkan di sekitar gedung Sampoerna Strategic Square.",
+      "href": "https://www.banksampoerna.com/news/detail/bank-sahabat-sampoerna-berbagi-di-hari-raya-iduladha-1447h"
+    },
+    {
+      "label": "Semangat Berbagi untuk Yayasan Al-Kahfi Pada bulan suci Ramadan, Rabu, 4 Maret 2026, Bank Sahabat Sampoerna bersama KSP Sahabat Mitra Sejati menyelenggarakan kegiatan buka puasa bersama di Yayasan Al Kahfi, Jakarta Pusat, sebagai wujud kepedulian dan upaya berbagi kebahagiaan dengan anak-anak yayasan.",
+      "href": "https://www.banksampoerna.com/news/detail/semangat-berbagi-untuk-yayasan-al-kahfi"
+    },
+    {
+      "label": "Berbagi Kasih Natal 2025 Sambut Hari Raya Natal 2025, pada tanggal 16 Desember 2025 Bank Sampoerna menggelar kegiatan Berbagi Kasih Natal di Panti Asuhan Desa Putera sebagai wujud kepedulian serta upaya berbagi kebahagiaan bersama anak-anak panti asuhan.",
+      "href": "https://www.banksampoerna.com/news/detail/berbagi-kasih-natal-2025"
+    },
+    {
+      "label": "Bank Sahabat Sampoerna Berbagi di Hari Raya Iduladha 1446H Dalam rangka meningkatkan kepedulian sosial terhadap masyarakat sekitar pada Hari Raya IdulAdha, Bank Sahabat Sampoerna memberikan satu ekor sapi kepada Sampoerna Land untuk dibagikan kepada warga yang membutuhkan di sekitar gedung Sampoerna Strategic Square.",
+      "href": "https://www.banksampoerna.com/news/detail/bank-sahabat-sampoerna-berbagi-di-hari-raya-iduladha-1446h"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/news/layanan-pembayaran-dan-pembelian-di-sampoerna-mobile-dan-internet-banking-individu-2026070715200245701.jpg",
+      "alt": "Mengenal Layanan Pembayaran dan Pembelian Pada Sampoerna Mobile Banking dan Internet Banking Individu"
+    }
+  ],
+  "documents": []
+}

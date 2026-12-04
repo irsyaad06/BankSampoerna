@@ -1,0 +1,133 @@
+{
+  "path": "/institusi-keuangan-dan-korporasi/virtual-account-fund-transfer-host-to-host",
+  "sourceUrl": "https://www.banksampoerna.com/institusi-keuangan-dan-korporasi/virtual-account-fund-transfer-host-to-host",
+  "fetchedAt": "2026-12-04T02:56:11.681616+00:00",
+  "httpStatus": 200,
+  "title": "Virtual Account & Fund Transfer Host to Host",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Apa itu Virtual Account & Fund Transfer Host to Host"
+    },
+    {
+      "type": "paragraph",
+      "text": "Layanan transaksi keuangan berbasis elektronik untuk memenuhi kebutuhan bisnis dan operasional Anda dalam menjalankan transaksi keuangan secara realtime dengan menggunakan Application Programming Interface (API)."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Hubungi Kami",
+        "bpd.digital@banksampoerna.com"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Apa Saja Fitur-Fiturnya"
+    },
+    {
+      "type": "paragraph",
+      "text": "Berbagai fitur Virtual Account & Fund Transfer Host to Host yang dapat Anda manfaatkan dalam membantu kegiatan transaksi bisnis Anda"
+    },
+    {
+      "type": "paragraph",
+      "text": "Transfer dana keluar (fund transfer out/disbursement/withdrawal)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cek saldo dan mutasi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Transfer dana masuk (fund transfer in/top up/repayment)"
+    },
+    {
+      "type": "heading",
+      "text": "Apa Saja Keuntungannya"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ada sejumlah keuntungan yang akan Anda dapatkan bila menggunakan layanan Virtuall Account Host-to-Host."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Transaksi Realtime Transaksi dilakukan secara realtime, cepat dan mudah",
+        "Fleksibel Transaksi bisa dilakukan kapan dan di mana saja dalam 24 jam, dapat menerima pembayaran dari semua bank, tidak perlu melakukan konfirmasi dan pengecekan pembayaran secara manual, pemetaan nomor Virtual Account yang dapat disesuaikan dengan tipe bisnis Nasabah.",
+        "Rekonsiliasi & Laporan Transaksi Mempermudah dan mempercepat proses laporan transaksi dan laporan lainnya yang diberikan dalam rangka menjalankan proses rekonsiliasi secara harian.",
+        "Fasilitas Perbankan Akses fasilitas Internet Banking Business untuk menunjang transaksi keuangan lainnya."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan – Virtual Account & Fund Transfer Host to Host"
+    },
+    {
+      "type": "heading",
+      "text": "Layanan Lainnya"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virtual Account & Fund Transfer Host to Host"
+    },
+    {
+      "type": "paragraph",
+      "text": "Rekening Dana Lender"
+    }
+  ],
+  "links": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan – Virtual Account & Fund Transfer Host to Host",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-VA-HostToHost.pdf"
+    },
+    {
+      "label": "Virtual Account & Fund Transfer Host to Host",
+      "href": "https://www.banksampoerna.com/institusi-keuangan-dan-korporasi/virtual-account-fund-transfer-host-to-host"
+    },
+    {
+      "label": "Rekening Dana Lender",
+      "href": "https://www.banksampoerna.com/institusi-keuangan-dan-korporasi/rekening-dana-lender"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/virtual-account-fund-transfer-host-to-host-2026072505292770834.jpeg",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/fitur/20220824134712-transfer-dana-keluar-fund-transfer-outdisbursementwithdrawal.png",
+      "alt": "Transfer dana keluar (fund transfer out/disbursement/withdrawal)"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/fitur/20220824133621-cek-saldo-dan-mutasi.png",
+      "alt": "Cek saldo dan mutasi"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/fitur/20220824134719-transfer-dana-masuk-fund-transfer-intop-uprepayment.png",
+      "alt": "Transfer dana masuk (fund transfer in/top up/repayment)"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/virtual-account-fund-transfer-host-to-host-2025071614571626035.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/syarat-virtual-account-host-to-host-20220630213304.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/virtual-account-fund-transfer-host-to-host-2025071615023247936.jpg",
+      "alt": "Virtual Account & Fund Transfer Host to Host"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/cover-rekening-dana-lender-20220630214841.png",
+      "alt": "Rekening Dana Lender"
+    }
+  ],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan – Virtual Account & Fund Transfer Host to Host",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-VA-HostToHost.pdf"
+    }
+  ]
+}

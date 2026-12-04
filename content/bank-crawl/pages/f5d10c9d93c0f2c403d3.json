@@ -1,0 +1,304 @@
+{
+  "path": "/article/kartu-debit",
+  "sourceUrl": "https://www.banksampoerna.com/article/kartu-debit",
+  "fetchedAt": "2026-12-04T02:54:32.340411+00:00",
+  "httpStatus": 200,
+  "title": "Kartu Debit",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "KARTU DEBIT"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bank Sahabat Sampoerna"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Fitur",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "GPN",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Visa",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "GRATIS tarik tunai di seluruh ATM di Indonesia 30 kali/bulan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "GRATIS transaksi di seluruh EDC di Indonesia",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Transaksi di seluruh ATM dan EDC berlogo Visa di luar negeri",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Terhubung dengan jaringan Visa di lebih 200 negara dan 100 juta lokasi merchant online dan fisik di seluruh dunia",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Terbuka untuk kerja sama Co-Branding",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "* Saat ini fitur pengelolaan kartu di SMB Tersedia hanya untuk kartu Debit VISA."
+    },
+    {
+      "type": "paragraph",
+      "text": "Kelola Kartu Lebih Mudah lewat Sampoerna Mobile Banking"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pengajuan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Linking & Activation*"
+    },
+    {
+      "type": "paragraph",
+      "text": "Buat PIN Baru*"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ubah PIN*"
+    },
+    {
+      "type": "paragraph",
+      "text": "Blokir dan buka blokir*"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dapatkan Kartu Debit Bank Sampoerna Sekarang Melalui Sampoerna Mobile Banking"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pastikan rekening kamu belum terhubung dengan Kartu Debit. Pada aplikasi Sampoerna Mobile Banking, masuk ke menu “Pengaturan Kartu”."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pilih “Kartu ATM” kemudian pilih “Buat Kartu ATM”, lalu pilih sumber rekening sebagai sumber dana pada Kartu ATM dan pilih alamat pengiriman kartu."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pilih Jenis Kartu yang diinginkan (GPN/Visa)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Konfirmasi alamat pengiriman kartu."
+    },
+    {
+      "type": "paragraph",
+      "text": "Setujui syarat dan ketentuan, lalu konfirmasi PIN Sampoerna Mobile Banking kamu."
+    },
+    {
+      "type": "paragraph",
+      "text": "Kartu Debit Bank Sahabat Sampoerna kamu akan dikirim."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan - Kartu Debit GPN (Umum)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan - Kartu Debit Visa (Umum)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan - Kartu Debit Visa Co Branding (Umum)"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "details",
+      "href": "https://play.google.com/store/apps/details?id=com.dwidasa.bss.mb.android&pcampaignid=web_share"
+    },
+    {
+      "label": "id1371862087",
+      "href": "https://apps.apple.com/id/app/sampoerna-mobile-banking/id1371862087"
+    },
+    {
+      "label": "(Umum)",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-ATM-GPN.pdf"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Kartu Debit Visa",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-ATM-Debit-Visa.pdf"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Kartu Debit Visa Co Branding",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-ATM-Debit-Visa-CoBrand.pdf"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/atm%20new.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/cek.png",
+      "alt": ""
+    },
+    {
+      "url": "https://www.banksampoerna.com/uploads/img/upload/images/cek.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/hp.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/sampoerna.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/playstore.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/app_store.png",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/step1.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/step2.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/step3.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/step4.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/step5.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://storage.googleapis.com/statics.banksampoerna.com/uploads/img/upload/images/step6.jpg",
+      "alt": ""
+    }
+  ],
+  "documents": [
+    {
+      "label": "(Umum)",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-ATM-GPN.pdf"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Kartu Debit Visa",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-ATM-Debit-Visa.pdf"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Kartu Debit Visa Co Branding",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-ATM-Debit-Visa-CoBrand.pdf"
+    }
+  ]
+}

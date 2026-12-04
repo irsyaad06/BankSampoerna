@@ -1,0 +1,75 @@
+{
+  "path": "/article/kredit-kud",
+  "sourceUrl": "https://www.banksampoerna.com/article/kredit-kud",
+  "fetchedAt": "2026-12-04T03:03:06.045721+00:00",
+  "httpStatus": 200,
+  "title": "Kredit KUD",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "KREDIT KUD"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pinjaman untuk memenuhi kebutuhan modal kerja dan investasi yang diberikan kepada KUD."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Kebutuhan modal kerja",
+        "Kebutuhan investasi"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Untuk usaha simpan pinjam yang akan disalurkan kembali kepada anggota KUD (pola executing) , pembelian pupuk dan kebutuhan lainnya."
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Untuk pembelian kendaraan dan lahan usaha produktif serta kebutuhan investasi lainnya."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Fitur:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Jenis fasilitas: Pinjaman Angsuran",
+        "Jangka waktu pinjaman s.d. 5 tahun ditambah Availability Period (jangka waktu penarikan).",
+        "Availability period (jangka waktu penarikan) 6 bulan.",
+        "Pinjaman maksimum Rp 10 miliar per KUD dan maksimum Rp 50 juta per anggota KUD."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Persyaratan:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "KUD telah menjalankan usaha minimum 3 tahun.",
+        "KUD memiliki Perjanjian Kerja Sama (PKS) dengan Perusahaan atau Pabrik Kelapa Sawit minimum 5 tahun dan PKS masih aktif saat pengajuan kredit.",
+        "Memiliki legalitas Koperasi dan legalitas usaha.",
+        "Memiliki Laporan Rapat Anggota Tahunan (RAT) 2 tahun terakhir."
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    }
+  ],
+  "images": [],
+  "documents": []
+}

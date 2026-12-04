@@ -1,0 +1,542 @@
+{
+  "path": "/article/tabungan-saku",
+  "sourceUrl": "https://www.banksampoerna.com/article/tabungan-saku",
+  "fetchedAt": "2026-12-04T03:02:33.412910+00:00",
+  "httpStatus": 200,
+  "title": "Bank Sahabat Sampoerna",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Produk & Layanan E-Banking Kontak Jaringan Kantor Tentang Kami Hubungan Investor"
+    },
+    {
+      "type": "heading",
+      "text": "Mari Berkembang Bersama"
+    },
+    {
+      "type": "heading",
+      "text": "Solusi Perbankan Digital"
+    },
+    {
+      "type": "paragraph",
+      "text": "Kami menyediakan berbagai produk dan layanan digital sebagai solusi atas kebutuhan finansial Anda."
+    },
+    {
+      "type": "heading",
+      "text": "Turut Memajukan UMKM"
+    },
+    {
+      "type": "paragraph",
+      "text": "Menyalurkan lebih dari 50% pinjaman kepada UMKM, kami mengajak Anda untuk turut memberdayakan UMKM di Indonesia"
+    },
+    {
+      "type": "heading",
+      "text": "Siap Melayani Siapa pun Anda"
+    },
+    {
+      "type": "paragraph",
+      "text": "Baik perorangan, UMKM, fintech, institusi keuangan, koperasi atupun korporasi, kami memiliki solusi spesifik untuk kebutuhan anda"
+    },
+    {
+      "type": "heading",
+      "text": "Pinjaman Multiguna untuk Kebutuhan Bisnis yang Fleksibel"
+    },
+    {
+      "type": "paragraph",
+      "text": "Melalui fasilitas Pinjaman Rekening Koran dari PDaja.com by Bank Sahabat Sampoerna, memudahkan Anda akses pendanaan yang fleksibel dengan bunga yang dibayarkan sesuai pemakaian."
+    },
+    {
+      "type": "heading",
+      "text": "Transaksi Virtual Account dan Fund Transfer Host-to-Host Nasabah Korporasi, serta Penerimaan QRIS Merchant Aggregator Melalui Jaringan PRIMA, ATM Bersama, BI-Fast dan QRIS"
+    },
+    {
+      "type": "heading",
+      "text": "Sampoerna Digital"
+    },
+    {
+      "type": "paragraph",
+      "text": "Solusi layanan perbankan berbasis digital"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virtual Account & Fund Transfer Host to Host"
+    },
+    {
+      "type": "paragraph",
+      "text": "Rekening Dana Lender"
+    },
+    {
+      "type": "paragraph",
+      "text": "QRIS Sampoerna Mobile Merchant"
+    },
+    {
+      "type": "paragraph",
+      "text": "Open Banking"
+    },
+    {
+      "type": "paragraph",
+      "text": "API Merchant QRIS"
+    },
+    {
+      "type": "heading",
+      "text": "Kurs Valuta Asing"
+    },
+    {
+      "type": "paragraph",
+      "text": "Informasi nilai kurs terkini"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Mata Uang",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 2
+          },
+          {
+            "text": "Transfer (TT)",
+            "header": true,
+            "colSpan": 2,
+            "rowSpan": 1
+          },
+          {
+            "text": "Bank Notes",
+            "header": true,
+            "colSpan": 2,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Beli",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Jual",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Beli",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Jual",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "AUD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "12.060",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "12.317",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "12.050",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "12.327",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "CNY",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2.706",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2.806",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2.676",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "2.844",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "EUR",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "19.750",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "20.028",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "19.740",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "20.038",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "SGD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "14.079",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "14.336",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "14.069",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "14.346",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "USD",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "18.270",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "18.520",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "18.250",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "18.540",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Terakhir diperbarui pada 4 Desember 2026 09:55 WIB Kurs jual dan beli dari sisi bank"
+    },
+    {
+      "type": "paragraph",
+      "text": "Transfer (TT)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bank Notes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Terakhir diperbarui pada 16/5/2025 - 09.45 WIB Perhitungan ini merupakan simulasi. Kurs jual dan beli dari sisi bank"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Individu",
+        "Korporasi",
+        "Sampoerna Mobile Banking"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "",
+      "href": "https://www.banksampoerna.com/"
+    },
+    {
+      "label": "ID",
+      "href": "https://www.banksampoerna.com/setting/bahasa/ead91b1e957fe76e9a1745f368122c4157b1a4ea876446546322b8b8c6483c96cf502c74a68da093d5e79c8d9d068c755c94d1a3094ad5b414b942f9f1b2ec0cVvOh8bm-pogr5YIipqdZabAQ80VhM3tTm05yvjSM0PQ~/c59e70f5721cc25df891e3a85430973dc5f24bb7a30b95c487cea2e446d1a7f81d7b6ded3e41d7694526e3670becb4d5f9f3f5b652c91c618ec0d2f4ff548e33s1jexIVIm6FOxEVi-imDmfpcOlF_vM4vd5KQ3NSvHScEaptOTZc3NE8mmeJh0Oe6"
+    },
+    {
+      "label": "EN",
+      "href": "https://www.banksampoerna.com/setting/bahasa/857d186451a616aca696f7ef11e70451ee7fb1557cf2d0d5a04e961063851dcc98b6b5b214764eb9018c1141b3e4e2f25ec57cb5c6f45286a27b66e457b1d0ec4EeuuU8bXNqlzOINES0N3YztnzmQZiwkDHKemSfFNY4~/903f38f4e8183390d4acc26b269c2081e1de5488cecdc0d7c5b948a7fdcf5d86626f63ff400a0e9948543d12f2a623d6fc3799b381241f78ed84883128cc5c824_bSk6qMpqPblZSXlpHSdbOOEYHWsmmxPFtwfwR2aKvPlIPAPtC2lvd4TLkfjrLU"
+    },
+    {
+      "label": "viewform",
+      "href": "https://docs.google.com/forms/d/e/1FAIpQLSd0UeYGSLlwFqWvZ6zyJlBr8vyTKHp76QIqMxcVfSHQyQrPuQ/viewform"
+    },
+    {
+      "label": "Pinjaman Multiguna untuk Kebutuhan Bisnis yang Fleksibel Melalui fasilitas Pinjaman Rekening Koran dari PDaja.com by Bank Sahabat Sampoerna, memudahkan Anda akses pendanaan yang fleksibel dengan bunga yang dibayarkan sesuai pemakaian.",
+      "href": "https://pdaja.com"
+    },
+    {
+      "label": "BankPesertaLPSRate   ",
+      "href": "https://apps.lps.go.id/BankPesertaLPSRate   "
+    },
+    {
+      "label": "",
+      "href": "https://sampoernamobile.banksampoerna.com/program-yakin-cuan/"
+    },
+    {
+      "label": "",
+      "href": "https://openapi.banksampoerna.co.id/"
+    },
+    {
+      "label": "",
+      "href": "https://sampoernamobile.banksampoerna.com/makin-cuan-bareng-program-spesial-kastil-smtd/"
+    },
+    {
+      "label": "Siap Melayani Siapa pun Anda Baik perorangan, UMKM, fintech, institusi keuangan, koperasi atupun korporasi, kami memiliki solusi spesifik untuk kebutuhan anda",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "Kontak",
+      "href": "https://www.banksampoerna.com/contact"
+    },
+    {
+      "label": "Jaringan Kantor",
+      "href": "https://www.banksampoerna.com/office"
+    },
+    {
+      "label": "Tentang Kami",
+      "href": "https://www.banksampoerna.com/about"
+    },
+    {
+      "label": "Hubungan Investor",
+      "href": "https://www.banksampoerna.com/hubungan-investor"
+    },
+    {
+      "label": "Solusi Perbankan Digital Kami menyediakan berbagai produk dan layanan digital sebagai solusi atas kebutuhan finansial Anda.",
+      "href": "https://www.banksampoerna.com/sampoerna-digital"
+    },
+    {
+      "label": "Turut Memajukan UMKM Menyalurkan lebih dari 50% pinjaman kepada UMKM, kami mengajak Anda untuk turut memberdayakan UMKM di Indonesia",
+      "href": "https://www.banksampoerna.com/article/testimoni-nasabah"
+    },
+    {
+      "label": "Virtual Account & Fund Transfer Host to Host",
+      "href": "https://www.banksampoerna.com/institusi-keuangan-dan-korporasi/virtual-account-fund-transfer-host-to-host"
+    },
+    {
+      "label": "Rekening Dana Lender",
+      "href": "https://www.banksampoerna.com/institusi-keuangan-dan-korporasi/rekening-dana-lender"
+    },
+    {
+      "label": "QRIS Sampoerna Mobile Merchant",
+      "href": "https://www.banksampoerna.com/article/qris-smm"
+    },
+    {
+      "label": "Open Banking",
+      "href": "https://www.banksampoerna.com/article/open-banking"
+    },
+    {
+      "label": "API Merchant QRIS",
+      "href": "https://www.banksampoerna.com/article/API-Merchant-QRIS"
+    },
+    {
+      "label": "mitra-korporasi-dan-strategis",
+      "href": "https://www.banksampoerna.com/article/mitra-korporasi-dan-strategis"
+    },
+    {
+      "label": "testimoni-nasabah-korporasi",
+      "href": "https://www.banksampoerna.com/article/testimoni-nasabah-korporasi"
+    },
+    {
+      "label": "Individu",
+      "href": "https://ibank.banksampoerna.co.id/ibi/"
+    },
+    {
+      "label": "Korporasi",
+      "href": "https://ibank.banksampoerna.co.id/bib/"
+    },
+    {
+      "label": "Sampoerna Mobile Banking",
+      "href": "https://sampoernamobile.banksampoerna.com/"
+    },
+    {
+      "label": "banksahabatsampoerna",
+      "href": "https://www.facebook.com/banksahabatsampoerna/"
+    },
+    {
+      "label": "banksampoerna",
+      "href": "https://instagram.com/banksampoerna?igshid=YmMyMTA2M2Y="
+    },
+    {
+      "label": "Bank Sahabat Sampoerna",
+      "href": "https://youtube.com/channel/UC8CatxyCdfL3k4upcLfyMSg"
+    },
+    {
+      "label": "@BankSampoerna",
+      "href": "https://twitter.com/BankSampoerna?t=Wid2JVM3ZKIbdbGwW14mmQ&s=09"
+    },
+    {
+      "label": "Syarat & Ketentuan Umum",
+      "href": "https://www.banksampoerna.com/term-and-condition"
+    },
+    {
+      "label": "Kebijakan Privasi",
+      "href": "https://www.banksampoerna.com/privacy-policy"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/slider/20221005090613-slider-1.jpg",
+      "alt": "Slider 1"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/slider/pdaja-2026101617474374126.jpg",
+      "alt": "PDAja"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/slider/jaminan-lps-2025061816294983490.png",
+      "alt": "Jaminan LPS"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/slider/relokasi-kc-palembang-2026082617122014702.jpg",
+      "alt": "Relokasi KC Palembang"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/slider/slider-yakin-cuan-2026110311231816489.png",
+      "alt": "Slider Yakin Cuan"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/slider/slider-open-api-2026110311260402598.jpg",
+      "alt": "Slider Open API"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/slider/slider-specal-kastil-smtd-2026110311274315932.png",
+      "alt": "Slider Specal Kastil SMTD"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/banner/20220905203252-solusi-perbankan-digital.jpg",
+      "alt": "Solusi Perbankan Digital"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/banner/20220905203330-turut-memajukan-umkm.jpg",
+      "alt": "Turut Memajukan UMKM"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/banner/20220905203450-siap-melayani-siapa-pun-anda.jpg",
+      "alt": "Siap Melayani Siapa pun Anda"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/banner/pinjaman-multiguna-untuk-kebutuhan-bisnis-yang-fleksibel-2026022317335413058.jpg",
+      "alt": "Pinjaman Multiguna untuk Kebutuhan Bisnis yang Fleksibel"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/assets/images/VA-Switching-BI-Fast---Fin-id.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/digital/thumb/virtual-account-fund-transfer-host-to-host-2026072506145528437.jpg",
+      "alt": "Virtual Account & Fund Transfer Host to Host"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/digital/thumb/rekening-dana-lender-2026072506144557396.jpg",
+      "alt": "Rekening Dana Lender"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/digital/thumb/qris-sampoerna-mobile-merchant-2026072506120663947.jpg",
+      "alt": "QRIS Sampoerna Mobile Merchant"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/digital/thumb/open-banking-2026072506141754607.jpg",
+      "alt": "Open Banking"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/digital/thumb/api-merchant-qris-2026072520565581037.jpg",
+      "alt": "API Merchant QRIS"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/banner/20230927164742-mitra-korporasi-dan-strategis.jpg",
+      "alt": "Mitra Korporasi dan Strategis"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/banner/20220831133147-bank-sampoerna-di-mata-mereka.jpg",
+      "alt": "Bank Sampoerna di mata Mereka"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/assets/images/twitter-x.svg",
+      "alt": "X"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/assets/images/call-center.png",
+      "alt": "call-center"
+    }
+  ],
+  "documents": []
+}

@@ -1,0 +1,29 @@
+{
+  "path": "/all-for-her",
+  "sourceUrl": "https://www.banksampoerna.com/all-for-her",
+  "fetchedAt": "2026-12-04T03:02:36.030901+00:00",
+  "httpStatus": 200,
+  "title": "Bank Sahabat Sampoerna",
+  "blocks": [],
+  "links": [
+    {
+      "label": "her-cash-solution",
+      "href": "https://www.banksampoerna.com/article/her-cash-solution"
+    },
+    {
+      "label": "her-savings",
+      "href": "https://www.banksampoerna.com/article/her-savings"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://statics.banksampoerna.com/assets/images/banner-cash-solution.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/assets/images/banner-savings.jpg",
+      "alt": ""
+    }
+  ],
+  "documents": []
+}

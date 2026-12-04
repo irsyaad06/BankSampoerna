@@ -1,0 +1,81 @@
+{
+  "path": "/article/pinjaman-tunai-non-tunai",
+  "sourceUrl": "https://www.banksampoerna.com/article/pinjaman-tunai-non-tunai",
+  "fetchedAt": "2026-12-04T03:02:48.102555+00:00",
+  "httpStatus": 200,
+  "title": "Pinjaman Tunai & Non Tunai",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pinjaman Tunai"
+    },
+    {
+      "type": "paragraph",
+      "text": "A. Pinjaman Angsuran Pinjaman terutama untuk pembelian atau penambahan alat produksi, sarana pengangkutan, tanah dan bangunan, pabrik, gudang atau kantor. Angsuran pinjaman ini disesuaikan dengan arus dana usaha serta, dari nilai ekonomis obyek pembiayaan. Fitur:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Jangka waktu s.d. 36 bulan untuk modal kerja.",
+        "Jangka waktu pinjaman s.d. 60 bulan untuk kebutuhan pendanaan investasi.",
+        "Dapat diberikan grace period (jangka waktu penundaan pembayaran angsuran pokok) dan availability period (jangka waktu penundaan penarikan)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "B. Pinjaman Tetap Pinjaman untuk memenuhi kebutuhan modal kerja debitur yang bersifat khusus, seperti untuk membiayai persediaan barang/piutang/proyek atau kebutuhan khusus lainnya. Fitur:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Jangka waktu pinjaman s.d. 12 bulan dan dapat diberikan availability period.",
+        "Media penarikan dengan promissory notes / surat promes/ tanda terima uang nasabah."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "C. Pinjaman Rekening Koran Pinjaman untuk modal kerja usaha yang memungkinkan peminjam menarik pinjaman dan melakukan pengembalian kapanpun selama periode pinjaman. Fitur:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Jangka waktu pinjaman s.d. 12 bulan.",
+        "Media penarikan dengan cek/ bilyet giro.",
+        "Bunga kredit dihitung berdasarkan saldo pemakaian harian."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Pinjaman Non-Tunai"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bank Garansi (BG) Pinjaman non-tunai dalam bentuk jaminan Bank bahwa Bank akan membayar pihak yang menerima garansi apabila pihak yang dijamin cedera janji atau wan-prestasi."
+    },
+    {
+      "type": "paragraph",
+      "text": "Jenis-jenis BG yang dapat diberikan, antara lain:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Jaminan Tender ( Bid Bond )",
+        "Jaminan Pelaksanaan ( Performance Bond)",
+        "Jaminan Uang Muka ( Advance Payment Bond )",
+        "Jaminan Penangguhan Pembayaran Bea Masuk dan Pungutan Lain (Custom Bond )"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    }
+  ],
+  "images": [],
+  "documents": []
+}

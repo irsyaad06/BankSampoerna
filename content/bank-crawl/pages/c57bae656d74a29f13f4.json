@@ -1,0 +1,916 @@
+{
+  "path": "/laporan-publikasi/eksposur-risiko-dan-modal",
+  "sourceUrl": "https://www.banksampoerna.com/laporan-publikasi/eksposur-risiko-dan-modal",
+  "fetchedAt": "2026-12-04T02:57:29.757179+00:00",
+  "httpStatus": 200,
+  "title": "Laporan Eksposur Risiko dan Modal",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Pengungkapan Eksposur Risiko Kredit"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pengungkapan Eksposur Risiko Kredit per September 2026",
+        "Pengungkapan Eksposur Risiko Kredit per Juni 2026",
+        "Pengungkapan Eksposur Risiko Kredit per Maret 2026"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pengungkapan Eksposur Risiko Kredit per Desember 2025",
+        "Pengungkapan Eksposur Risiko Kredit per September 2025",
+        "Pengungkapan Eksposur Risiko Kredit per Juni 2025",
+        "Pengungkapan Eksposur Risiko per Maret 2025"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pengungkapan Eksposur Risiko Kredit per Desember 2024",
+        "Pengungkapan Eksposur Risiko Kredit per September 2024",
+        "Pengungkapan Eksposur Risiko Kredit per Juni 2024",
+        "Pengungkapan Eksposur Risiko Kredit per Maret 2024"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pengungkapan Eksposur Risiko per Desember 2023",
+        "Pengungkapan Eksposur Risiko Per September 2023",
+        "Pengungkapan Eksposur Risiko per Juni 2023",
+        "Pengungkapan Eksposur Risiko per Maret 2023"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pengungkapan Eksposur Risiko per Desember 2022",
+        "Pengungkapan Eksposur Risiko per September 2022",
+        "Pengungkapan Eksposur Risiko per Juni 2022",
+        "Pengungkapan Eksposur Risiko per Maret 2022"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pengungkapan Eksposur Risiko per Desember 2021",
+        "Pengungkapan Eksposur Risiko per September 2021",
+        "Pengungkapan Eksposur Risiko per Juni 2021",
+        "Pengungkapan Eksposur Risiko per Maret 2021"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pengungkapan Eksposur Risiko per Desember 2020",
+        "Pengungkapan Eksposur Risiko per September 2020",
+        "Pengungkapan Eksposur Risiko per Juni 2020",
+        "Pengungkapan Eksposur Risiko per Maret 2020"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Pengungkapan Eksposur Risiko Pasar"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pengungkapan Eksposur Risiko Pasar per Juni 2026"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pengungkapan Eksposur Risiko Pasar per Desember 2025",
+        "Pengungkapan Eksposur Risiko Pasar per Juni 2025"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pengungkapan Eksposur Risiko Pasar per Desember 2024",
+        "Pengungkapan Eksposur Risiko Pasar per Juni 2024"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Total Eksposur Rasio Pengungkit"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Total Eksposur Rasio Pengungkit September 2026",
+        "Total Eksposur Rasio Pengungkit Juni 2026",
+        "Total Eksposur Rasio Pengungkit Maret 2026"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Total Eksposur Rasio Pengungkit Desember 2025",
+        "Total Eksposur Rasio Pengungkit September 2025",
+        "Total Eksposur Rasio Pengungkit Juni 2025",
+        "Total Eksposur Rasio Pengungkit Maret 2025"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Total Eksposur Rasio Pengungkit Desember 2024",
+        "Total Eksposur Rasio Pengungkit September 2024",
+        "Total Eksposur Rasio Pengungkit Juni 2024",
+        "Total Eksposur Rasio Pengungkit Maret 2024"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Total Eksposur Rasio Pengungkit Desember 2023",
+        "Total Eksposur Rasio Pengungkit September 2023",
+        "Total Eksposur Rasio Pengungkit Juni 2023",
+        "Total Eksposur Rasio Pengungkit Maret 2023"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Total Eksposur Rasio Pengungkit Desember 2022",
+        "Total Eksposur Rasio Pengungkit September 2022",
+        "Total Eksposur Rasio Pengungkit Juni 2022",
+        "Total Eksposur Rasio Pengungkit Maret 2022"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Total Eksposur Rasio Pengungkit Desember 2021",
+        "Total Eksposur Rasio Pengungkit September 2021",
+        "Total Eksposur Rasio Pengungkit Juni 2021",
+        "Total Eksposur Rasio Pengungkit Maret 2021"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Total Eksposur Rasio Pengungkit Desember 2020",
+        "Total Eksposur Rasio Pengungkit September 2020"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Perhitungan Rasio Pengungkit"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Perhitungan Rasio Pengungkit September 2026",
+        "Perhitungan Rasio Pengungkit Juni 2026",
+        "Perhitungan Rasio Pengungkit Maret 2026"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Perhitungan Rasio Pengungkit Desember 2025",
+        "Perhitungan Rasio Pengungkit September 2025",
+        "Perhitungan Rasio Pengungkit Juni 2025",
+        "Perhitungan Rasio Pengungkit Maret 2025"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Perhitungan Rasio Pengungkit Desember 2024",
+        "Perhitungan Rasio Pengungkit September 2024",
+        "Perhitungan Rasio Pengungkit Juni 2024",
+        "Perhitungan Rasio Pengungkit Maret 2024"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Perhitungan Rasio Pengungkit Desember 2023",
+        "Perhitungan Rasio Pengungkit September 2023",
+        "Perhitungan Rasio Pengungkit Juni 2023",
+        "Perhitungan Rasio Pengungkit Maret 2023"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Perhitungan Rasio Pengungkit Desember 2022",
+        "Perhitungan Rasio Pengungkit September 2022",
+        "Perhitungan Rasio Pengungkit Juni 2022",
+        "Perhitungan Rasio Pengungkit Maret 2022"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Perhitungan Rasio Pengungkit Desember 2021",
+        "Perhitungan Rasio Pengungkit September 2021",
+        "Perhitungan Rasio Pengungkit Juni 2021",
+        "Perhitungan Rasio Pengungkit Maret 2021"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Perhitungan Rasio Pengungkit Desember 2020",
+        "Perhitungan Rasio Pengungkit September 2020"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "hubungan-investor",
+      "href": "https://www.banksampoerna.com/hubungan-investor"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Kredit per September 2026",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-rasio-risiko-kredit-per-september-2026-20261023171506.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Kredit per Juni 2026",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-kredit-per-juni-2026-20260813153312.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Kredit per Maret 2026",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-kredit-per-maret-2026-20260427113438.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Kredit per Desember 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-kredit-per-desember-2025-20260428094958.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Kredit per September 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-pasar-per-september-2025-20251016095315.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Kredit per Juni 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-kredit-per-juni-2025-20250813155204.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Maret 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-per-maret-2025-20250425093107.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Kredit per Desember 2024",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-kredit-per-desember-2024-20250430150953.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Kredit per September 2024",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-kredit-per-september-2024-20241104110021.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Kredit per Juni 2024",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-per-juni-2024-20240814170127.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Kredit per Maret 2024",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-per-maret-2024-20240502164535.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Desember 2023",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-per-desember-2024-20240430112721.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Per September 2023",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20231228141227-pengungkapan-eksposur-risiko-per-september-2023.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Juni 2023",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20230816152432-pengungkapan-eksposur-risiko-per-juni-2023.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Maret 2023",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20230515160316-pengungkapan-eksposur-risiko-per-maret-2023.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Desember 2022",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20230331125805-pengungkapan-eksposur-risiko-per-desember-2022.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per September 2022",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20221101094418-pengungkapan-eksposur-risiko-per-september-2022.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Juni 2022",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20221101084942-pengungkapan-eksposur-risiko-per-juni-2022.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Maret 2022",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20230331131219-pengungkapan-eksposur-risiko-per-maret-2022.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Desember 2021",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712161325-pengungkapan-eksposur-risiko-per-desember-2021.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per September 2021",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712161203-pengungkapan-eksposur-risiko-per-september-2021.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Juni 2021",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712161114-pengungkapan-eksposur-risiko-per-juni-2021.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Maret 2021",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712161007-pengungkapan-eksposur-risiko-per-maret-2021.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Desember 2020",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712155911-pengungkapan-eksposur-risiko-per-desember-2020.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per September 2020",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712155808-pengungkapan-eksposur-risiko-per-september-2020.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Juni 2020",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712154823-eksposur-juni-2020.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Maret 2020",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712160232-pengungkapan-eksposur-risiko-per-maret-2020.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Pasar per Juni 2026",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-pasar-per-juni-2026-20260810095712.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Pasar per Desember 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-pasar-per-desember-2025-20260428143256.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Pasar per Juni 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-pasar-per-juni-2025-20250807155754.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Pasar per Desember 2024",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-pasar-per-desember-2024-20250429143027.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Pasar per Juni 2024",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-pasar-per-juni-2024-20240815161039.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit September 2026",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-september-2026-20261023165913.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Juni 2026",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-juni-2026-20260715164901.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Maret 2026",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-maret-2026-20260423135003.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Desember 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-desember-2025-20260428095435.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit September 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-september-2025-20251010165821.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Juni 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-juni-2025-20250730113014.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Maret 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-maret-2025-20250414150838.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Desember 2024",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-desember-2024-20250414152309.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit September 2024",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-september-2024-20241018131928.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Juni 2024",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-juni-2024-20240805144922.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Maret 2024",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-maret-2024-20240502102254.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Desember 2023",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-desember-2023-20240430112839.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit September 2023",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20231018095316-total-eksposur-rasio-pengungkit-september-2023.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Juni 2023",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20230809163611-total-eksposur-rasio-pengungkit-juni-2023.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Maret 2023",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20230512153119-total-eksposur-rasio-pengungkit-maret-2023.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Desember 2022",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20230330160126-total-eksposur-rasio-pengungkit-desember-2022.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit September 2022",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20221017111455-total-eksposur-rasio-pengungkit-september-2022.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Juni 2022",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220831165112-total-eksposur-rasio-pengungkit-juni-2022.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Maret 2022",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712162414-total-eksposur-rasio-pengungkit-maret-2022.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Desember 2021",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712162221-total-eksposur-rasio-pengungkit-desember-2021.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit September 2021",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712162151-total-eksposur-rasio-pengungkit-september-2021.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Juni 2021",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712162112-total-eksposur-rasio-pengungkit-juni-2021.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Maret 2021",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712162023-total-eksposur-rasio-pengungkit-maret-2021.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Desember 2020",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20221102095958-total-eksposur-rasio-pengungkit-desember-2020.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit September 2020",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20221102100338-total-eksposur-rasio-pengungkit-september-2020.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit September 2026",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-september-2026-20261023165545.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Juni 2026",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-juni-2025-20260715165023.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Maret 2026",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-maret-2026-20260423135108.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Desember 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-desember-2025-20260428095600.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit September 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-september-2025-20251010170326.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Juni 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-juni-2025-20250730113156.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Maret 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-maret-2025-20250414150245.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Desember 2024",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-desember-2024-20250414152615.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit September 2024",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-september-2024-20241018131647.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Juni 2024",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-juni-2024-20240805144806.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Maret 2024",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-maret-2024-20240502105416.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Desember 2023",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-desember-2023-20240430113020.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit September 2023",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20231018095620-perhitungan-rasio-pengungkit-september-2023.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Juni 2023",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20230809163734-perhitungan-rasio-pengungkit-juni-2023.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Maret 2023",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20230512153302-perhitungan-rasio-pengungkit-maret-2023.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Desember 2022",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20230330155749-perhitungan-rasio-pengungkit-desember-2022.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit September 2022",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20221017111720-perhitungan-rasio-pengungkit-september-2022.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Juni 2022",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220831165237-perhitungan-rasio-pengungkit-maret-2022.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Maret 2022",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712163112-perhitungan-rasio-pengungkit-maret-2022.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Desember 2021",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712163011-perhitungan-rasio-pengungkit-desember-2021.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit September 2021",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712162943-perhitungan-rasio-pengungkit-september-2021.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Juni 2021",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712162919-perhitungan-rasio-pengungkit-juni-2021.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Maret 2021",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712162851-perhitungan-rasio-pengungkit-maret-2021.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Desember 2020",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712162648-perhitungan-rasio-pengungkit-desember-2020.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit September 2020",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712162618-perhitungan-rasio-pengungkit-september-2020.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Pengungkapan Eksposur Risiko Kredit per September 2026",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-rasio-risiko-kredit-per-september-2026-20261023171506.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Kredit per Juni 2026",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-kredit-per-juni-2026-20260813153312.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Kredit per Maret 2026",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-kredit-per-maret-2026-20260427113438.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Kredit per Desember 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-kredit-per-desember-2025-20260428094958.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Kredit per September 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-pasar-per-september-2025-20251016095315.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Kredit per Juni 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-kredit-per-juni-2025-20250813155204.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Maret 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-per-maret-2025-20250425093107.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Kredit per Desember 2024",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-kredit-per-desember-2024-20250430150953.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Kredit per September 2024",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-kredit-per-september-2024-20241104110021.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Kredit per Juni 2024",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-per-juni-2024-20240814170127.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Kredit per Maret 2024",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-per-maret-2024-20240502164535.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Desember 2023",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-per-desember-2024-20240430112721.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Per September 2023",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20231228141227-pengungkapan-eksposur-risiko-per-september-2023.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Juni 2023",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20230816152432-pengungkapan-eksposur-risiko-per-juni-2023.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Maret 2023",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20230515160316-pengungkapan-eksposur-risiko-per-maret-2023.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Desember 2022",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20230331125805-pengungkapan-eksposur-risiko-per-desember-2022.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per September 2022",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20221101094418-pengungkapan-eksposur-risiko-per-september-2022.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Juni 2022",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20221101084942-pengungkapan-eksposur-risiko-per-juni-2022.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Maret 2022",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20230331131219-pengungkapan-eksposur-risiko-per-maret-2022.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Desember 2021",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712161325-pengungkapan-eksposur-risiko-per-desember-2021.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per September 2021",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712161203-pengungkapan-eksposur-risiko-per-september-2021.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Juni 2021",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712161114-pengungkapan-eksposur-risiko-per-juni-2021.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Maret 2021",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712161007-pengungkapan-eksposur-risiko-per-maret-2021.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Desember 2020",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712155911-pengungkapan-eksposur-risiko-per-desember-2020.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per September 2020",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712155808-pengungkapan-eksposur-risiko-per-september-2020.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Juni 2020",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712154823-eksposur-juni-2020.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko per Maret 2020",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712160232-pengungkapan-eksposur-risiko-per-maret-2020.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Pasar per Juni 2026",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-pasar-per-juni-2026-20260810095712.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Pasar per Desember 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-pasar-per-desember-2025-20260428143256.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Pasar per Juni 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-pasar-per-juni-2025-20250807155754.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Pasar per Desember 2024",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-pasar-per-desember-2024-20250429143027.pdf"
+    },
+    {
+      "label": "Pengungkapan Eksposur Risiko Pasar per Juni 2024",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/pengungkapan-eksposur-risiko-pasar-per-juni-2024-20240815161039.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit September 2026",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-september-2026-20261023165913.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Juni 2026",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-juni-2026-20260715164901.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Maret 2026",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-maret-2026-20260423135003.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Desember 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-desember-2025-20260428095435.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit September 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-september-2025-20251010165821.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Juni 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-juni-2025-20250730113014.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Maret 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-maret-2025-20250414150838.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Desember 2024",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-desember-2024-20250414152309.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit September 2024",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-september-2024-20241018131928.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Juni 2024",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-juni-2024-20240805144922.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Maret 2024",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-maret-2024-20240502102254.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Desember 2023",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/total-eksposur-rasio-pengungkit-desember-2023-20240430112839.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit September 2023",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20231018095316-total-eksposur-rasio-pengungkit-september-2023.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Juni 2023",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20230809163611-total-eksposur-rasio-pengungkit-juni-2023.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Maret 2023",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20230512153119-total-eksposur-rasio-pengungkit-maret-2023.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Desember 2022",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20230330160126-total-eksposur-rasio-pengungkit-desember-2022.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit September 2022",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20221017111455-total-eksposur-rasio-pengungkit-september-2022.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Juni 2022",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220831165112-total-eksposur-rasio-pengungkit-juni-2022.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Maret 2022",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712162414-total-eksposur-rasio-pengungkit-maret-2022.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Desember 2021",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712162221-total-eksposur-rasio-pengungkit-desember-2021.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit September 2021",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712162151-total-eksposur-rasio-pengungkit-september-2021.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Juni 2021",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712162112-total-eksposur-rasio-pengungkit-juni-2021.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Maret 2021",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712162023-total-eksposur-rasio-pengungkit-maret-2021.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit Desember 2020",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20221102095958-total-eksposur-rasio-pengungkit-desember-2020.pdf"
+    },
+    {
+      "label": "Total Eksposur Rasio Pengungkit September 2020",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20221102100338-total-eksposur-rasio-pengungkit-september-2020.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit September 2026",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-september-2026-20261023165545.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Juni 2026",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-juni-2025-20260715165023.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Maret 2026",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-maret-2026-20260423135108.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Desember 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-desember-2025-20260428095600.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit September 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-september-2025-20251010170326.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Juni 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-juni-2025-20250730113156.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Maret 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-maret-2025-20250414150245.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Desember 2024",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-desember-2024-20250414152615.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit September 2024",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-september-2024-20241018131647.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Juni 2024",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-juni-2024-20240805144806.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Maret 2024",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-maret-2024-20240502105416.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Desember 2023",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/perhitungan-rasio-pengungkit-desember-2023-20240430113020.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit September 2023",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20231018095620-perhitungan-rasio-pengungkit-september-2023.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Juni 2023",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20230809163734-perhitungan-rasio-pengungkit-juni-2023.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Maret 2023",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20230512153302-perhitungan-rasio-pengungkit-maret-2023.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Desember 2022",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20230330155749-perhitungan-rasio-pengungkit-desember-2022.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit September 2022",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20221017111720-perhitungan-rasio-pengungkit-september-2022.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Juni 2022",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220831165237-perhitungan-rasio-pengungkit-maret-2022.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Maret 2022",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712163112-perhitungan-rasio-pengungkit-maret-2022.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Desember 2021",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712163011-perhitungan-rasio-pengungkit-desember-2021.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit September 2021",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712162943-perhitungan-rasio-pengungkit-september-2021.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Juni 2021",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712162919-perhitungan-rasio-pengungkit-juni-2021.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Maret 2021",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712162851-perhitungan-rasio-pengungkit-maret-2021.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit Desember 2020",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712162648-perhitungan-rasio-pengungkit-desember-2020.pdf"
+    },
+    {
+      "label": "Perhitungan Rasio Pengungkit September 2020",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-publikasi/20220712162618-perhitungan-rasio-pengungkit-september-2020.pdf"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "path": "/article/buyer-financing",
+  "sourceUrl": "https://www.banksampoerna.com/article/buyer-financing",
+  "fetchedAt": "2026-12-04T03:02:51.153683+00:00",
+  "httpStatus": 200,
+  "title": "Buyer Financing",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pinjaman untuk membeli barang persediaan maupun barang modal dari perusahaan mitra Bank Sampoerna."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fitur:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Agunan berupa barang yang dibeli.",
+        "Agunan tambahan bersifat fleksibel."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Persyaratan:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Telah menjalankan usaha minimal 3 (tiga) tahun.",
+        "Berpengalaman lebih dari 1 (satu) tahun sebagai rekanan usaha mitra.",
+        "Memiliki rekomendasi tertulis dari perusahaan mitra Bank Sampoerna."
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    }
+  ],
+  "images": [],
+  "documents": []
+}

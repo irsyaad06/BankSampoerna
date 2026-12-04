@@ -1,0 +1,147 @@
+{
+  "path": "/article/kredit-mikro-sampoerna",
+  "sourceUrl": "https://www.banksampoerna.com/article/kredit-mikro-sampoerna",
+  "fetchedAt": "2026-12-04T02:54:38.423934+00:00",
+  "httpStatus": 200,
+  "title": "Kredit Mikro Sampoerna",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pembiayaan yang diberikan kepada usaha kecil/perorangan untuk kebutuhan modal kerja maupun investasi dalam bentuk Pinjaman Angsuran (PA) dengan plafon Rp5 juta s.d. Rp500 Juta."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Proses Cepat dan Mudah",
+        "Bunga Bersaing",
+        "Khusus bagi nasabah lama:"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Mendapatkan prioritas mengikuti Program Pinjaman Tambahan Langsung Disetujui ( Top-Up ‘pre-approved’ ).",
+        "Mendapatkan plafon pinjaman di atas nilai jaminan."
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Tujuan Pinjaman",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Jangka Waktu",
+            "header": true,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Modal Kerja",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Sampai dengan 36 bulan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "Investasi",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Sampai dengan 60 bulan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "text": "Jaminan yang diterima",
+            "header": true,
+            "colSpan": 4,
+            "rowSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "BPKB",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Deposito",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Tanah dan Bangunan",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          },
+          {
+            "text": "Kebun",
+            "header": false,
+            "colSpan": 1,
+            "rowSpan": 1
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "PERSYARATAN"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Fotokopi KTP, Kartu Keluarga (KK) serta Surat Nikah (bagi yang menikah).",
+        "Usia minimal 21 tahun dan maksimal berusia 60 tahun saat jatuh tempo pinjaman.",
+        "Usaha telah berjalan sekurangnya 2 tahun di lokasi dan bidang usaha yang sama.",
+        "Melampirkan NPWP, khusus kredit Rp50 juta ke atas.",
+        "Fotokopi Kelengkapan Ijin Usaha."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Bank Sampoerna bekerjasama dengan Koperasi Simpan Pinjam Sahabat Mitra Sejati (Sahabat UKM) untuk menyalurkan kredit mikro di cabang-cabang koperasi di seluruh Indonesia. Keterangan lebih lanjut kunjungi : www.sahabat-ukm.com"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "www.sahabat-ukm.com",
+      "href": "http://www.sahabat-ukm.com"
+    }
+  ],
+  "images": [],
+  "documents": []
+}

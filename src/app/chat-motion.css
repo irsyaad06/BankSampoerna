@@ -1,0 +1,37 @@
+:root{--bank-brand-red:#9c2938;--bank-brand-red-hover:#7a1c2a}
+.chat-launcher{background:var(--bank-brand-red);border-color:var(--bank-brand-red);box-shadow:0 7px 25px #9c293827;transition:background .2s,box-shadow .2s}
+.chat-launcher:hover{background:var(--bank-brand-red-hover);border-color:var(--bank-brand-red-hover);box-shadow:0 9px 28px #9c293838}
+.chat-launcher-icon,.chat-morph-capsule .chat-launcher-icon{color:#fff;background:#ffffff12}
+.chat-launcher-dot,.chat-morph-capsule .chat-launcher-dot{background:#f1d3c0}
+.chat-heading{background:var(--bank-brand-red);color:#fff}
+.chat-heading>div{min-width:0}.chat-heading .chat-avatar{background:#ffffff14;color:#fff}
+.chat-heading p{color:#f1cdd3}.chat-heading p i{background:#f0d4bc}
+.chat-heading .chat-close-button{display:grid;place-items:center;align-self:center;flex:0 0 36px;width:36px;height:36px;min-height:36px;margin:0 0 0 auto;padding:0;border:1px solid #ffffff40;border-radius:50%;background:#ffffff0c;color:#fff;line-height:1;transition:background .2s,color .2s,border-color .2s,box-shadow .2s}
+.chat-close-button svg{display:block;transition:transform .2s}
+.chat-heading .chat-close-button:hover{background:#fff;border-color:#fff;color:var(--bank-brand-red);box-shadow:0 3px 12px #64122130}
+.chat-heading .chat-close-button:hover svg{transform:rotate(90deg)}
+.chat-heading .chat-close-button:focus-visible{outline:2px solid #fff;outline-offset:3px;background:#ffffff25}
+.chat-heading .chat-close-button:active{background:#f6dfe3;color:var(--bank-brand-red)}
+.sahabat-chat{border-color:#e6d8d8;background:#fcfaf8}
+.chat-notice{color:#8c6d68;background:#f5eeeb;border-color:#eaded9}
+.chat-date,.chat-sender,.chat-disclaimer{color:#9b817c}
+.chat-message{border-color:#eadfd9}.chat-message.user{background:#f5e5e8;border-color:#edd4da}
+.chat-message a{color:var(--bank-brand-red);border-color:#eadfd9}.chat-message a:hover{color:var(--bank-brand-red-hover)}
+.chat-suggestions{border-color:#eadfd9}.chat-suggestions button{border-color:#e6d4d0;color:#9b665c}.chat-suggestions button:hover{background:#f5e8e5}
+.chat-compose{border-color:#e6d4d0}.chat-compose:focus-within{border-color:#b8606e;box-shadow:0 0 0 3px #9c293810}
+.chat-compose button{background:var(--bank-brand-red)}.chat-compose button:hover:not(:disabled){background:var(--bank-brand-red-hover)}.chat-compose button:disabled{background:#e9dcda;color:#b5a19b}
+.chat-typing>span:not(.chat-typing-label){background:#b67876}.chat-typing-label{color:#aa8980}
+.chat-launcher[data-chat-active]{opacity:0;pointer-events:none}
+.sahabat-chat[open]{display:block;animation:none;box-sizing:border-box}
+.chat-window-content{display:flex;flex-direction:column;min-height:0;width:100%;height:100%;position:relative}
+.sahabat-chat[data-motion=opening] .chat-window-content,.sahabat-chat[data-motion=closing] .chat-window-content{opacity:0;pointer-events:none}
+.sahabat-chat[data-motion=opening],.sahabat-chat[data-motion=closing]{will-change:width,height,left,top,border-radius;background-clip:padding-box}
+.chat-morph-capsule{position:absolute;right:0;bottom:0;width:var(--chat-capsule-width);height:var(--chat-capsule-height);display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 17px 10px 11px;box-sizing:border-box;color:#fff;font-size:11px;white-space:nowrap;pointer-events:none;opacity:0}
+.sahabat-chat[data-motion=opening] .chat-morph-capsule{opacity:1}
+.chat-morph-capsule .chat-launcher-icon,.chat-morph-capsule .chat-launcher-dot{flex-shrink:0}
+.sahabat-chat[data-motion=opening]::backdrop{animation:chat-backdrop-in .35s ease both}
+.sahabat-chat[data-motion=closing]::backdrop{animation:chat-backdrop-out .33s ease both}
+@keyframes chat-backdrop-in{from{background:#1d251b00;backdrop-filter:blur(0)}to{background:#1d251b20;backdrop-filter:blur(3px)}}
+@keyframes chat-backdrop-out{from{background:#1d251b20;backdrop-filter:blur(3px)}to{background:#1d251b00;backdrop-filter:blur(0)}}
+@media(max-width:760px){.chat-morph-capsule{padding:7px 11px 7px 7px;font-size:10px}}
+@media(prefers-reduced-motion:reduce){.sahabat-chat::backdrop{animation:none!important}}

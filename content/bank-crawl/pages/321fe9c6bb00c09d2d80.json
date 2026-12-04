@@ -1,0 +1,25 @@
+{
+  "path": "/promo",
+  "sourceUrl": "https://www.banksampoerna.com/promo",
+  "fetchedAt": "2026-12-04T02:53:44.314833+00:00",
+  "httpStatus": 200,
+  "title": "Page not Found",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "404"
+    },
+    {
+      "type": "paragraph",
+      "text": "Page not found"
+    }
+  ],
+  "links": [
+    {
+      "label": "Go to Home Page",
+      "href": "https://www.banksampoerna.com/"
+    }
+  ],
+  "images": [],
+  "documents": []
+}

@@ -1,0 +1,112 @@
+{
+  "path": "/article/pinjaman-angsuran-pa",
+  "sourceUrl": "https://www.banksampoerna.com/article/pinjaman-angsuran-pa",
+  "fetchedAt": "2026-12-04T02:55:02.559795+00:00",
+  "httpStatus": 200,
+  "title": "Pinjaman Angsuran (PA)",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Nikmati kemudahan dalam mengelola pembiayaan bisnis dengan Pinjaman Angsuran (PA) dari Bank Sahabat Sampoerna. Dengan skema cicilan pokok dan bunga tetap sesuai perjanjian awal, Anda dapat merencanakan arus kas bisnis dengan tenang tanpa khawatir perubahan angsuran bulanan, kecuali terdapat penyesuaian suku bunga yang diinformasikan terlebih dahulu."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fitur Utama:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Tujuan Pembiayaan: Dapat digunakan untuk modal kerja, investasi usaha, atau kombinasi keduanya.",
+        "Jenis Fasilitas:",
+        "Jangka Waktu Pinjaman hingga 120 bulan, dengan plafon pinjaman mulai dari Rp25 juta hingga Rp30 miliar.",
+        "Suku Bunga Pinjaman: Bersifat efektif floating (mengambang) mengikuti kondisi pasar dan kebijakan Bank.",
+        "Non-Revolving, plafon yang sudah terpakai atau telah dibayar tidak dapat digunakan kembali."
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "PA Reguler: Pencairan pinjaman sekaligus di depan dengan pilihan:",
+        "PA Bertahap: Pencairan bertahap sesuai plafon yang ditetapkan selama periode tertentu."
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "PA Penuh pencairan pinjaman diberikan sejumlah plafon yang disetujui.",
+        "PA Dimuka, pencairan pinjaman diberikan sejumlah plafon yang disetujui, dikurangi cicilan pertama"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Manfaat yang Anda Dapatkan:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pengelolaan modal kerja lebih fleksibel, ideal untuk menghadapi fluktuasi usaha.",
+        "Skema cicilan tetap, memberikan kepastian pembayaran dan menjaga stabilitas arus kas.",
+        "Suku bunga kompetitif, sesuai kesepakatan awal."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Persyaratan Umum:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Debitur merupakan Warga Negara Indonesia dengan usia minimum 21 tahun dan maksimum 65 tahun saat akhir kredit atau 18 tahun (bila sudah menikah).",
+        "Debitur berupa individu (wiraswasta, profesional/karyawan) maupun perusahaan (PT/CV/Firma dan termasuk bentuk usaha Koperasi).",
+        "Plafon pinjaman minimum Rp25 juta hingga Rp30 miliar.",
+        "Memiliki jaminan*."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Kemudahan Proses:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pengajuan mudah dengan pencairan dana ke rekening Anda atau di transfer langsung ke pemasok (supplier) , sesuai kebutuhan usaha.",
+        "Pembayaran praktis melalui autodebet dari rekening tabungan Bank Sahabat Sampoerna Anda."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Dengan Pinjaman Angsuran (PA), Anda dapat fokus pada pengembangan usaha, sementara kami bantu menjaga kestabilan keuangan Anda."
+    },
+    {
+      "type": "paragraph",
+      "text": "*Untuk jaminan yang dapat diterima dapat dilihat di lampiran 2 pada Ringkasan Informasi Produk dan Layanan - Pinjaman Angsuran (PA)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan - Pinjaman Angsuran"
+    }
+  ],
+  "links": [
+    {
+      "label": "product",
+      "href": "https://www.banksampoerna.com/product"
+    },
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Pinjaman Angsuran",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Pinjaman-Angsuran.pdf"
+    }
+  ],
+  "images": [],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Pinjaman Angsuran",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Pinjaman-Angsuran.pdf"
+    }
+  ]
+}

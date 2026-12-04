@@ -1,0 +1,78 @@
+{
+  "path": "/probiz",
+  "sourceUrl": "https://www.banksampoerna.com/probiz",
+  "fetchedAt": "2026-12-04T03:02:15.082830+00:00",
+  "httpStatus": 200,
+  "title": "Probiz",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Keunggulan ProBiz"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Plafon Pinjaman:",
+        "Suku bunga efektif dan provisi yang kompetitif.",
+        "Pembayaran bunga sesuai dengan pemakaian fasilitas kredit.",
+        "Jaminan berupa Tanah dan Bangunan atau BPKB serta bebas biaya appraisal*",
+        "Proses cepat (5 hari kerja) semenjak dokumen lengkap."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Persyaratan Umum"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Karyawan (termasuk PNS), pengusaha, professional atau badan usaha.",
+        "Salah satu dari dokumen keuangan:",
+        "Dokumen legalitas usaha:",
+        "Kepemilikan jaminan: *Khusus jaminan berupa kendaraan bermotor, BPKB yang masih atas nama pihak lain dapat diterima jika dilengkapi dengan kwitansi jual beli, fotokopi KTP pemilik lama, fotokopi STNK, invoice/faktur pembelian, surat pelepasan/pengalihan hak khusus untuk BPKB atas nama badan usaha dan dokumen pendukung lainnya.",
+        "Lokasi jaminan berada dalam radius 50 km dari cabang Bank Sampoerna terdekat."
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "SIUP, atau",
+        "SKU (untuk pengajuan pinjaman > Rp1,5 miliar) atau",
+        "Kartu Tanda Pedagang/ surat keterangan ijin berdagang/ Bukti Tanda Pengenal Pedagang Tambahan dokumen untuk pengajuan oleh badan usaha: SKDP/ SITU/ HO/ format izin usaha khusus yang diterbitkan oleh pihak berwenang."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan - Probiz"
+    },
+    {
+      "type": "paragraph",
+      "text": "Daftar di sini"
+    }
+  ],
+  "links": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Probiz",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Probiz.pdf"
+    },
+    {
+      "label": "Daftar di sini",
+      "href": "https://www.banksampoerna.com/probiz/register"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/images/Probiz.jpg",
+      "alt": ""
+    }
+  ],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan - Probiz",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Probiz.pdf"
+    }
+  ]
+}

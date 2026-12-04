@@ -1,0 +1,150 @@
+{
+  "path": "/institusi-keuangan-dan-korporasi/rekening-dana-lender",
+  "sourceUrl": "https://www.banksampoerna.com/institusi-keuangan-dan-korporasi/rekening-dana-lender",
+  "fetchedAt": "2026-12-04T02:56:08.616930+00:00",
+  "httpStatus": 200,
+  "title": "Rekening Dana Lender",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Apa itu Rekening Dana Lender"
+    },
+    {
+      "type": "paragraph",
+      "text": "Produk simpanan dan rekening khusus yang diperuntukan bagi Lender (Pendana) yang melakukan pendanaan pada platform layanan Peer-to-Peer Lending (Peminjaman uang secara langsung dari dan ke masyarakat)."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Hubungi Kami",
+        "bpd.digital@banksampoerna.com"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Apa Saja Fitur-Fiturnya"
+    },
+    {
+      "type": "paragraph",
+      "text": "Berbagai fitur Rekening Dana Lender yang dapat Anda manfaatkan dalam membantu kegiatan transaksi bisnis Anda"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pembukaan Rekening Dana Lender"
+    },
+    {
+      "type": "paragraph",
+      "text": "Transfer dana keluar (fund transfer out/disbursement/withdrawal)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Transfer dana masuk (fund transfer in/top up/repayment)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cek Saldo Rekening Dana Lender"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cek Mutasi Rekening Dana Lender"
+    },
+    {
+      "type": "heading",
+      "text": "Apa Saja Keuntungannya"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ada sejumlah keuntungan yang akan Anda dapatkan bila menggunakan layanan Rekening Dana Lender."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pembukaan Rekening Secara Realtime Pendana dapat membuka Rekening Dana Lender mudah dan cepat.",
+        "Memberikan Kenyamanan Lebih Dana Pendana ditempatkan pada Rekening Dana Lender dan tidak disimpan pada rekening Escrow milik penyelenggara Peer-to-Peer.",
+        "Fasilitas Perbankan Akses fasilitas Internet Banking Business untuk menunjang transaksi keuangan lainnya.",
+        "Responsif Memberikan respon dan penyelesaian yang cepat jika ditemukan kendala transaksi serta fleksibel dalam menyediakan berbagai fitur dan solusi yang dibutuhkan oleh Anda.",
+        "Rekonsiliasi & Laporan Transaksi Laporan transaksi dan laporan lainnya diberikan dalam rangka menjalankan proses rekonsiliasi secara harian."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Ringkasan Informasi Produk dan Layanan – Rekening Dana Lender"
+    },
+    {
+      "type": "heading",
+      "text": "Layanan Lainnya"
+    },
+    {
+      "type": "paragraph",
+      "text": "Virtual Account & Fund Transfer Host to Host"
+    },
+    {
+      "type": "paragraph",
+      "text": "Rekening Dana Lender"
+    }
+  ],
+  "links": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan – Rekening Dana Lender",
+      "href": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Rekening-Dana-Lender.pdf"
+    },
+    {
+      "label": "Virtual Account & Fund Transfer Host to Host",
+      "href": "https://www.banksampoerna.com/institusi-keuangan-dan-korporasi/virtual-account-fund-transfer-host-to-host"
+    },
+    {
+      "label": "Rekening Dana Lender",
+      "href": "https://www.banksampoerna.com/institusi-keuangan-dan-korporasi/rekening-dana-lender"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/rekening-dana-lender-2026072505295749802.jpeg",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/fitur/20220824145015-pembukaan-rekening-dana-lender.png",
+      "alt": "Pembukaan Rekening Dana Lender"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/fitur/20220825084536-transfer-dana-keluar-fund-transfer-outdisbursementwithdrawal.png",
+      "alt": "Transfer dana keluar (fund transfer out/disbursement/withdrawal)"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/fitur/20220825084528-transfer-dana-masuk-fund-transfer-intop-uprepayment.png",
+      "alt": "Transfer dana masuk (fund transfer in/top up/repayment)"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/fitur/20220825101157-cek-saldo-rekening-dana-lender.png",
+      "alt": "Cek Saldo Rekening Dana Lender"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/fitur/20220825100527-cek-mutasi-rekening-dana-lender.png",
+      "alt": "Cek Mutasi Rekening Dana Lender"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/benefit-rekening-dana-lender-20220630214841.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/syarat-rekening-dana-lender-20220630214841.png",
+      "alt": ""
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/virtual-account-fund-transfer-host-to-host-2025071615023247936.jpg",
+      "alt": "Virtual Account & Fund Transfer Host to Host"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/institusi/cover-rekening-dana-lender-20220630214841.png",
+      "alt": "Rekening Dana Lender"
+    }
+  ],
+  "documents": [
+    {
+      "label": "Ringkasan Informasi Produk dan Layanan – Rekening Dana Lender",
+      "url": "https://statics.banksampoerna.com/uploads/img/upload/files/Informasi-Rekening-Dana-Lender.pdf"
+    }
+  ]
+}

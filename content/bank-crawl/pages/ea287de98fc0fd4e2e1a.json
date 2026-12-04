@@ -1,0 +1,235 @@
+{
+  "path": "/hubungan-investor/laporan-tahunan-dan-berkelanjutan",
+  "sourceUrl": "https://www.banksampoerna.com/hubungan-investor/laporan-tahunan-dan-berkelanjutan",
+  "fetchedAt": "2026-12-04T02:56:05.533722+00:00",
+  "httpStatus": 200,
+  "title": "Laporan Tahunan dan Keberlanjutan",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Laporan Tahunan"
+    },
+    {
+      "type": "heading",
+      "text": "Annual Report 2025"
+    },
+    {
+      "type": "heading",
+      "text": "Annual Report 2024"
+    },
+    {
+      "type": "heading",
+      "text": "Annual Report 2023"
+    },
+    {
+      "type": "heading",
+      "text": "Annual Report 2022"
+    },
+    {
+      "type": "heading",
+      "text": "Annual Report 2021"
+    },
+    {
+      "type": "heading",
+      "text": "Annual Report 2020"
+    },
+    {
+      "type": "heading",
+      "text": "Annual Report 2019"
+    },
+    {
+      "type": "heading",
+      "text": "Laporan Keberlanjutan"
+    },
+    {
+      "type": "heading",
+      "text": "Sustainability Report 2025"
+    },
+    {
+      "type": "heading",
+      "text": "Sustainability Report 2024"
+    },
+    {
+      "type": "heading",
+      "text": "Sustainability Report 2023"
+    },
+    {
+      "type": "heading",
+      "text": "Sustainability Report 2022"
+    },
+    {
+      "type": "heading",
+      "text": "Sustainability Report 2021"
+    },
+    {
+      "type": "heading",
+      "text": "Sustainability Report 2020"
+    }
+  ],
+  "links": [
+    {
+      "label": "hubungan-investor",
+      "href": "https://www.banksampoerna.com/hubungan-investor"
+    },
+    {
+      "label": "Annual Report 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/annual-report-2025-20260504160443.pdf"
+    },
+    {
+      "label": "Annual Report 2024",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/annual-report-2024-20250430153153.pdf"
+    },
+    {
+      "label": "Annual Report 2023",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/annual-report-2023-20240507095856.pdf"
+    },
+    {
+      "label": "Annual Report 2022",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/20230429145949-annual-report-2022.pdf"
+    },
+    {
+      "label": "Annual Report 2021",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/20220831151437-annual-report-2021.pdf"
+    },
+    {
+      "label": "Annual Report 2020",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/20230703163515-annual-report-2020.pdf"
+    },
+    {
+      "label": "Annual Report 2019",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/20220831152909-annual-report-2019.pdf"
+    },
+    {
+      "label": "Sustainability Report 2025",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/sustainability-report-2025-20260430152555.pdf"
+    },
+    {
+      "label": "Sustainability Report 2024",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/sustainability-report-2024-20250430151740.pdf"
+    },
+    {
+      "label": "Sustainability Report 2023",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/sustainability-report-2023.pdf"
+    },
+    {
+      "label": "Sustainability Report 2022",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/20230428235818-sustainability-report-2022.pdf"
+    },
+    {
+      "label": "Sustainability Report 2021",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/20220831162610-sustainability-report-2021.pdf"
+    },
+    {
+      "label": "Sustainability Report 2020",
+      "href": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/20220831162453-sustainability-report-2020.pdf"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/laporan-tahunan/annual-report-2025-2026043014553412460.JPG",
+      "alt": "Annual Report 2025"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/laporan-tahunan/annual-report-2024-2025042923130075916.JPG",
+      "alt": "Annual Report 2024"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/laporan-tahunan/annual-report-2023.jpg",
+      "alt": "Annual Report 2023"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/laporan-tahunan/20230429145949-annual-report-2022.jpg",
+      "alt": "Annual Report 2022"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/laporan-tahunan/20220714123624-annual-report-2021.jpg",
+      "alt": "Annual Report 2021"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/laporan-tahunan/20220714122821-annual-report-2020.jpg",
+      "alt": "Annual Report 2020"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/laporan-tahunan/20220714122159-annual-report-2019.jpg",
+      "alt": "Annual Report 2019"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/laporan-tahunan/sustainability-report-2025-2026043015255450231.JPG",
+      "alt": "Sustainability Report 2025"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/laporan-tahunan/sustainability-report-2024.jpg",
+      "alt": "Sustainability Report 2024"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/laporan-tahunan/sustainability-report-2023.jpg",
+      "alt": "Sustainability Report 2023"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/laporan-tahunan/20230428235818-sustainability-report-2022.png",
+      "alt": "Sustainability Report 2022"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/laporan-tahunan/20220714124249-sustainability-report-2021.jpg",
+      "alt": "Sustainability Report 2021"
+    },
+    {
+      "url": "https://statics.banksampoerna.com/uploads/img/laporan-tahunan/20220714124113-sustainability-report-2020.jpg",
+      "alt": "Sustainability Report 2020"
+    }
+  ],
+  "documents": [
+    {
+      "label": "Annual Report 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/annual-report-2025-20260504160443.pdf"
+    },
+    {
+      "label": "Annual Report 2024",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/annual-report-2024-20250430153153.pdf"
+    },
+    {
+      "label": "Annual Report 2023",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/annual-report-2023-20240507095856.pdf"
+    },
+    {
+      "label": "Annual Report 2022",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/20230429145949-annual-report-2022.pdf"
+    },
+    {
+      "label": "Annual Report 2021",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/20220831151437-annual-report-2021.pdf"
+    },
+    {
+      "label": "Annual Report 2020",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/20230703163515-annual-report-2020.pdf"
+    },
+    {
+      "label": "Annual Report 2019",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/20220831152909-annual-report-2019.pdf"
+    },
+    {
+      "label": "Sustainability Report 2025",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/sustainability-report-2025-20260430152555.pdf"
+    },
+    {
+      "label": "Sustainability Report 2024",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/sustainability-report-2024-20250430151740.pdf"
+    },
+    {
+      "label": "Sustainability Report 2023",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/sustainability-report-2023.pdf"
+    },
+    {
+      "label": "Sustainability Report 2022",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/20230428235818-sustainability-report-2022.pdf"
+    },
+    {
+      "label": "Sustainability Report 2021",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/20220831162610-sustainability-report-2021.pdf"
+    },
+    {
+      "label": "Sustainability Report 2020",
+      "url": "https://statics.banksampoerna.com/uploads/file/laporan-tahunan/20220831162453-sustainability-report-2020.pdf"
+    }
+  ]
+}
