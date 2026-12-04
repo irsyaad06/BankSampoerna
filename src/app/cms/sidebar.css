@@ -1,0 +1,19 @@
+.cms-workspace{--cms-sidebar-width:238px}
+.cms-workspace[data-sidebar-collapsed]{--cms-sidebar-width:80px}
+.cms-workspace .cms-sidebar{width:var(--cms-sidebar-width);transition:width .22s ease}
+.cms-workspace .cms-main-frame{margin-left:var(--cms-sidebar-width);transition:margin-left .22s ease}
+.cms-sidebar .cms-brand{min-height:51px}
+.cms-side-nav a{position:relative}
+.cms-desktop-sidebar-toggle{border-color:#e6e9ef;background:#fbfcfd}
+.cms-sidebar-tooltip{position:fixed;z-index:120;transform:translateY(-50%);max-width:240px;padding:9px 13px;border:1px solid #e3e7ee;border-radius:10px;background:#fff;color:#68778c;box-shadow:0 5px 20px #2c35451a;font-size:11px;line-height:1.6;white-space:normal;pointer-events:none}
+.cms-workspace[data-sidebar-collapsed] .cms-sidebar .cms-brand{display:grid;place-items:center;width:44px;min-height:44px;margin:23px auto 25px}
+.cms-workspace[data-sidebar-collapsed] .cms-sidebar .cms-brand img{width:40px;height:40px;object-fit:contain}
+.cms-workspace[data-sidebar-collapsed] .cms-sidebar .cms-side-nav{padding:0 12px}
+.cms-workspace[data-sidebar-collapsed] .cms-sidebar .cms-side-nav a{display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin:5px auto;padding:0;border-radius:12px}
+.cms-workspace[data-sidebar-collapsed] .cms-sidebar .cms-side-nav>div[data-section]:not(:first-child){margin-top:18px;padding-top:13px;border-top:1px solid #eef0f4}
+.cms-workspace[data-sidebar-collapsed] .cms-sidebar .cms-side-nav a>b{position:absolute;top:-1px;right:-2px;min-width:16px;height:16px;margin:0;padding:0 3px;border:2px solid #fff;border-radius:999px;font-size:7px;line-height:1}
+.cms-workspace[data-sidebar-collapsed] .cms-sidebar .cms-sidebar-bottom{padding:20px 12px}
+.cms-workspace[data-sidebar-collapsed] .cms-sidebar .cms-sidebar-bottom>a{display:flex;justify-content:center;align-items:center;width:44px;height:44px;margin:0 auto;padding:0;border:1px solid #ece7eb;border-radius:12px;background:#fcfafb}
+.cms-sidebar-bottom>a>span{white-space:nowrap}
+@media(max-width:1050px){.cms-workspace .cms-main-frame{margin-left:0;transition:none}.cms-desktop-sidebar-toggle{display:none}}
+@media(prefers-reduced-motion:reduce){.cms-workspace .cms-sidebar,.cms-workspace .cms-main-frame{transition:none}}
