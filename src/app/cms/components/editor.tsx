@@ -4,7 +4,7 @@ import Image from "../../skeleton-image";
 import { DirectionIcon } from "../../direction-icon";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { CustomSelect } from "@/app/custom-select";
 import { blocksToText } from "@/lib/cms/content-format";
 import { defaultCampaigns } from "@/lib/cms/default-campaigns";
@@ -16,6 +16,7 @@ import { RevisionContent } from "./revision-content";
 import { CmsIcon } from "./icons";
 import { cmsRequest } from "./request";
 import { cmsDate, CmsEmpty, KindBadge, StatusBadge } from "./ui";
+import { CmsToast } from "./toast";
 
 type Fields = { title: string; summary: string; bodyText: string; image: string; imageAlt: string; seoDescription: string; campaign: typeof defaultCampaigns[number] & { position: number }; blocks: ContentBlock[]; presentation: Record<string, string>; entries: CmsEntry[] };
 const workflowLabels: Record<string, string> = { submit: "Ajukan untuk review", approve: "Setujui konten", request_changes: "Minta perbaikan", publish: "Terbitkan ke website", unpublish: "Tarik dari website", archive: "Arsipkan konten", restore: "Kembalikan ke draft" };
@@ -26,6 +27,7 @@ export function CmsEditor({ initial, initialRevisions, user }: { initial: CmsDoc
   const [fields, setFields] = useState<Fields>({ title: initial?.payload.title || "", summary: initial?.payload.summary || "", bodyText: blocksToText(initial?.payload.blocks || []), image: initial?.payload.image || "", imageAlt: initial?.payload.imageAlt || "", seoDescription: initial?.payload.seoDescription || "", campaign: initial?.payload.campaign || { ...defaultCampaigns[0], position: 0 }, blocks: initial?.payload.blocks || [{ type: "heading", text: "Informasi utama" }, { type: "paragraph", text: "" }], presentation: initial?.payload.presentation || {}, entries: initial?.payload.entries || [] });
   const [dirty, setDirty] = useState(false), [busy, setBusy] = useState(false), [tab, setTab] = useState("editor"), [note, setNote] = useState(""), [action, setAction] = useState(""), [workflowNote, setWorkflowNote] = useState(""), [error, setError] = useState(""), [success, setSuccess] = useState(""), [workflowOpen, setWorkflowOpen] = useState(false);
   const [media, setMedia] = useState<CmsMedia[]>([]), [mediaQuery, setMediaQuery] = useState(""), [mediaLoading, setMediaLoading] = useState(false);
+  const dismissSuccess = useCallback(() => setSuccess(""), []);
   const editable = canEdit(user.role) && (!document || !["in_review", "archived"].includes(document.status));
   const model = contentModelFor(path, kind);
   const policy = bodyPolicy(model);
@@ -52,7 +54,7 @@ export function CmsEditor({ initial, initialRevisions, user }: { initial: CmsDoc
       router.refresh();
     } catch (error) { setError((error as Error).message); } finally { setBusy(false); }
   }
-  function requestWorkflow(value: string) { setAction(value); setWorkflowNote(""); setError(""); setWorkflowOpen(true); workflowDialog.current?.showModal(); }
+  function requestWorkflow(value: string) { setAction(value); setWorkflowNote(""); setError(""); setSuccess(""); setWorkflowOpen(true); workflowDialog.current?.showModal(); }
   async function executeWorkflow() {
     if (!document) return;
     setBusy(true); setError("");
@@ -68,7 +70,8 @@ export function CmsEditor({ initial, initialRevisions, user }: { initial: CmsDoc
   return <>
     <div className="cms-editor-breadcrumb"><Link href={kind === "campaign" ? "/cms/campaigns" : "/cms/content"}><DirectionIcon direction="left" /> {kind === "campaign" ? "Kampanye hero" : "Konten website"}</Link><span>/</span><span>{document ? "Kelola konten" : "Konten baru"}</span></div>
     <div className="cms-editor-heading"><div><p className="cms-eyebrow">{document ? "CONTENT EDITOR" : "NEW CONTENT"}</p><h1>{document ? document.payload.title : "Mulai cerita berikutnya."}</h1><div><KindBadge kind={kind} />{document && <StatusBadge status={document.status} />}<span className={dirty ? "cms-unsaved" : "cms-save-indicator"}><i />{dirty ? "Perubahan belum disimpan" : document ? `Versi ${document.version} tersimpan` : "Draft baru"}</span></div></div><div className="cms-editor-actions"><button className="cms-button cms-secondary" type="button" onClick={() => setTab(tab === "preview" ? "editor" : "preview")}><CmsIcon name="eye" size={16} />{tab === "preview" ? "Kembali ke editor" : "Pratinjau"}</button>{editable && <button className="cms-button cms-primary" type="button" onClick={save} disabled={busy || !!document && !dirty}><CmsIcon name="save" size={16} />{busy ? "Menyimpan…" : "Simpan draft"}</button>}</div></div>
-    {error && !workflowOpen && <p className="cms-error" role="alert">{error}</p>}{success && <p className="cms-success" role="status"><CmsIcon name="check" size={17} />{success}</p>}
+    {error && !workflowOpen && <p className="cms-error" role="alert">{error}</p>}
+    {success && <CmsToast key={success} message={success} onDismiss={dismissSuccess} />}
     <div className={`cms-model-banner mode-${model.mode}`}><CmsIcon name={model.mode === "article" ? "file" : model.mode === "template" ? "lock" : "grid"} /><div><strong>{contentModeLabels[model.mode]} <span>/{model.template} · v{model.version}</span></strong><p>{contentModeDescriptions[model.mode]}</p></div></div>
     {document?.publishedVersion !== null && document?.publishedVersion !== undefined && document.status !== "published" && <div className="cms-info"><CmsIcon name="shield" size={18} /><span>Versi publik <strong>v{document.publishedVersion}</strong> tetap tayang. Perubahan draft ini belum ditampilkan kepada pengunjung.</span></div>}
     <div className="cms-editor-layout"><section className="cms-card cms-editor-card"><div className="cms-editor-tabs" role="group" aria-label="Panel editor">{[["editor", "Editor"], ["preview", "Pratinjau"], ["history", "Riwayat versi"]].map(([value, label]) => <button type="button" key={value} aria-pressed={tab === value} onClick={() => setTab(value)}>{label}{value === "history" && <span>{revisions.length}</span>}</button>)}</div>

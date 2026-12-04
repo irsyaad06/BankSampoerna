@@ -1,0 +1,9 @@
+.cms-toast{position:fixed;z-index:100;right:max(24px,env(safe-area-inset-right));bottom:max(24px,env(safe-area-inset-bottom));display:flex;align-items:flex-start;gap:13px;width:420px;max-width:calc(100vw - 32px);padding:18px;border:1px solid #d8e7de;border-radius:19px;background:#fcfffd;color:#446b55;box-shadow:0 12px 45px #283d3020;animation:cms-toast-enter .24s ease-out}
+.cms-toast-icon{display:grid;place-items:center;flex-shrink:0;width:34px;height:34px;border-radius:50%;background:#e9f4ed;color:#5f8b70}
+.cms-toast-copy{min-width:0;flex:1}.cms-toast-copy>strong{display:block;font-size:12px;font-weight:600;line-height:1.5;color:#4a6c56}
+.cms-toast-copy>p{font-size:11px;line-height:1.8;color:#718675;margin-top:4px;overflow-wrap:anywhere}
+.cms-toast-close{display:grid;place-items:center;flex-shrink:0;width:28px;height:28px;padding:0;border:0;border-radius:8px;background:transparent;color:#82968a;cursor:pointer}
+.cms-toast-close:hover{background:#edf5ef;color:#4a6c56}.cms-toast-close:focus-visible{outline:2px solid #718f7b;outline-offset:3px}
+@keyframes cms-toast-enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){.cms-toast{right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));padding:16px;border-radius:17px}}
+@media(prefers-reduced-motion:reduce){.cms-toast{animation:none}}
