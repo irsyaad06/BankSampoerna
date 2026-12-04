@@ -1,4 +1,5 @@
 import Image from "./skeleton-image";
+import { DirectionIcon } from "./direction-icon";
 import Link from "next/link";
 import { BankSearch } from "./bank-tools";
 import { BankNavigation } from "./bank-navigation";
@@ -13,7 +14,7 @@ export function BankHeader() {
         <span className="header-tagline">SAHABAT DI SETIAP LANGKAH.</span>
         <Link href="/hubungan-investor">Hubungan Investor</Link>
         <Link href="/office">Jaringan Kantor</Link>
-        <Link href="/contact">Hubungi Kami ↗</Link>
+        <Link href="/contact">Hubungi Kami <DirectionIcon /></Link>
         <span className="language-label">ID <span>/ EN</span></span>
       </nav></div>
       <div className="shell header-inner bank-header">

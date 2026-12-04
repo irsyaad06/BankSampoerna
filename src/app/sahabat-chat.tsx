@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { DirectionIcon } from "./direction-icon";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 
 type Message = { role: "assistant" | "user"; text: string; link?: { href: string; label: string } };
@@ -136,9 +137,9 @@ export function SahabatChat() {
       <div ref={content} className="chat-window-content">
       <header className="chat-heading"><span className="chat-avatar" aria-hidden="true"><RobotIcon /></span><div><h2 id="chat-title">Sahabat kamu.</h2><p><i />Asisten virtual · Demo</p></div><button type="button" className="chat-close-button" aria-label="Tutup chatbot" onClick={close}><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg></button></header>
       <div className="chat-notice">Ruang demo, bukan layanan nasabah resmi. Jangan kirim PIN, OTP, atau data pribadi.</div>
-      <div ref={conversation} className="chat-conversation" role="log" aria-label="Percakapan dengan Sahabat" aria-live="polite" aria-relevant="additions"><span className="chat-date">LANGKAH BARU, DIMULAI DARI SAPA.</span>{messages.map((message, index) => <div key={index} className={`chat-message ${message.role}`}><span className="chat-sender">{message.role === "assistant" ? "SAHABAT" : "KAMU"}</span><p>{message.text}</p>{message.link && <Link href={message.link.href} onClick={close}>{message.link.label}<span>↗</span></Link>}</div>)}{pending && <div className="chat-typing" role="status"><span /><span /><span /><span className="chat-typing-label">Sahabat sedang mengetik</span></div>}</div>
-      <div className="chat-suggestions" aria-label="Pertanyaan cepat">{suggestions.map((text) => <button key={text} type="button" disabled={pending} onClick={() => send(text)}>{text}<span>↗</span></button>)}</div>
-      <form className="chat-compose" onSubmit={submit}><input ref={input} aria-label="Pesan untuk Sahabat" placeholder="Ceritakan kebutuhanmu…" value={draft} maxLength={500} onChange={(event) => setDraft(event.target.value)} /><button type="submit" aria-label="Kirim pesan" disabled={pending || !draft.trim()}>↑</button></form>
+      <div ref={conversation} className="chat-conversation" role="log" aria-label="Percakapan dengan Sahabat" aria-live="polite" aria-relevant="additions"><span className="chat-date">LANGKAH BARU, DIMULAI DARI SAPA.</span>{messages.map((message, index) => <div key={index} className={`chat-message ${message.role}`}><span className="chat-sender">{message.role === "assistant" ? "SAHABAT" : "KAMU"}</span><p>{message.text}</p>{message.link && <Link href={message.link.href} onClick={close}>{message.link.label}<span><DirectionIcon /></span></Link>}</div>)}{pending && <div className="chat-typing" role="status"><span /><span /><span /><span className="chat-typing-label">Sahabat sedang mengetik</span></div>}</div>
+      <div className="chat-suggestions" aria-label="Pertanyaan cepat">{suggestions.map((text) => <button key={text} type="button" disabled={pending} onClick={() => send(text)}>{text}<span><DirectionIcon /></span></button>)}</div>
+      <form className="chat-compose" onSubmit={submit}><input ref={input} aria-label="Pesan untuk Sahabat" placeholder="Ceritakan kebutuhanmu…" value={draft} maxLength={500} onChange={(event) => setDraft(event.target.value)} /><button type="submit" aria-label="Kirim pesan" disabled={pending || !draft.trim()}><DirectionIcon direction="up" /></button></form>
       <p className="chat-disclaimer">Jawaban simulasi berbasis topik · Bukan nasihat finansial</p>
       </div>
     </dialog>

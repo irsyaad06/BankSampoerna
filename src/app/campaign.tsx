@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "./skeleton-image";
+import { DirectionIcon } from "./direction-icon";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { LandingIcon } from "./landing-icons";
@@ -56,13 +57,13 @@ export function CampaignHero({ campaigns = defaultCampaigns }: { campaigns?: Her
         <p key={`label-${active}`} className="mono-label hero-kicker-motion">{campaign.label}</p>
         <h1 key={`title-${active}`} aria-label={campaign.title.join(" ")}>{campaign.title.map((line, index) => <span key={index} className="hero-title-line" aria-hidden="true"><span className="hero-title-text">{line}</span></span>)}</h1>
         <p key={`description-${active}`} className="hero-description">{campaign.description}</p>
-        <div className="hero-actions"><Link className="campaign-button dark" href={campaign.href}>{campaign.cta}<span aria-hidden="true">↗</span></Link><Link className="campaign-button hero-about-button" href="/about">Tentang kami <span aria-hidden="true">↗</span></Link></div>
+        <div className="hero-actions"><Link className="campaign-button dark" href={campaign.href}>{campaign.cta}<span aria-hidden="true"><DirectionIcon /></span></Link><Link className="campaign-button hero-about-button" href="/about">Tentang kami <span aria-hidden="true"><DirectionIcon /></span></Link></div>
       </div>
       <div className={`hero-visual campaign-${active}`}>
         {campaigns.map((slide, index) => <Image key={slide.image} src={slide.image} alt={slide.alt} fill preload={index === 0} loading={index === 0 ? undefined : "eager"} className={`hero-slide-photo${index === active ? " is-active" : ""}`} aria-hidden={index !== active} sizes="(max-width: 760px) 100vw, (max-width: 1492px) calc(100vw - 112px), 1380px" />)}
         <div className="hero-image-shade" /><div className="hero-photo-top"><span key={active} className="hero-tag-motion">{campaign.tag}</span></div>
         <div key={`caption-${active}`} className="hero-photo-caption"><span>{campaign.caption}</span><strong>{campaign.captionBold}</strong></div>
-        <div className="hero-photo-footer"><span>SAMPOERNA / UNTUKMU</span><span>↗</span></div>
+        <div className="hero-photo-footer"><span>SAMPOERNA / UNTUKMU</span><span><DirectionIcon /></span></div>
         <div className="hero-progress-caption"><span>{autoplay ? "KAMPANYE BERIKUTNYA" : "KAMPANYE DIJEDA"}</span><span>{autoplay ? "2,5 DETIK" : "Ⅱ"}</span></div>
         <div ref={progress} className="hero-campaign-progress" role="progressbar" aria-label="Waktu menuju kampanye berikutnya" aria-valuemin={0} aria-valuemax={100} aria-valuenow={0}><span /></div>
       </div>
@@ -81,12 +82,12 @@ const digitalArtwork = <svg width="120" height="145" viewBox="0 0 100 120" fill=
 const products = {
   personal: [
     { number: "01", category: "TABUNGAN & TRANSAKSI", title: "Tabungan\nSampoerna", body: "Tabungan untuk transaksi sehari-hari dengan fasilitas kartu debit, mobile banking, dan internet banking.", href: "/article/tabungan-sampoerna", cta: "Kenali Tabungan Sampoerna", style: "saving", art: "card", tags: ["Transaksi harian", "Kartu debit"] },
-    { number: "02", category: "SIMPANAN INDIVIDU", title: "High Yield\nSaving Personal", body: "Pilihan tabungan dengan bunga berjenjang dan kemudahan bertransaksi melalui mobile serta internet banking.", href: "/article/high-yield-saving-personal", cta: "Pelajari manfaat produk", style: "financing", art: "↗", tags: ["Bunga berjenjang", "Mobile banking"] },
+    { number: "02", category: "SIMPANAN INDIVIDU", title: "High Yield\nSaving Personal", body: "Pilihan tabungan dengan bunga berjenjang dan kemudahan bertransaksi melalui mobile serta internet banking.", href: "/article/high-yield-saving-personal", cta: "Pelajari manfaat produk", style: "financing", art: <DirectionIcon />, tags: ["Bunga berjenjang", "Mobile banking"] },
     { number: "03", category: "SIMPANAN BERJANGKA", title: "Deposito\nSampoerna", body: "Rencanakan kebutuhan finansial dengan simpanan berjangka. Pelajari pilihan tenor, suku bunga, dan ketentuannya.", href: "/article/deposito", cta: "Jelajahi pilihan deposito", style: "connected", art: <LandingIcon name="building" />, tags: ["Simpanan berjangka", "Pilihan tenor"] },
   ],
   business: [
-    { number: "01", category: "PEMBIAYAAN USAHA", title: "ProBiz &\npembiayaan usaha", body: "Jelajahi pilihan pembiayaan untuk modal kerja dan pengembangan usaha, sesuai kebutuhan serta ketentuan bank.", href: "/product#pembiayaan", cta: "Temukan solusi pembiayaan", style: "financing", art: "↗", tags: ["Modal kerja", "Pengembangan usaha"] },
-    { number: "02", category: "TRANSAKSI KORPORASI", title: "Virtual Account\n& Host to Host", body: "Solusi penerimaan dan transfer dana untuk mendukung transaksi serta operasional bisnis melalui integrasi API.", href: "/institusi-keuangan-dan-korporasi/virtual-account-fund-transfer-host-to-host", cta: "Kenali transaksi korporasi", style: "saving", art: "⇄", tags: ["Penerimaan dana", "Integrasi API"] },
+    { number: "01", category: "PEMBIAYAAN USAHA", title: "ProBiz &\npembiayaan usaha", body: "Jelajahi pilihan pembiayaan untuk modal kerja dan pengembangan usaha, sesuai kebutuhan serta ketentuan bank.", href: "/product#pembiayaan", cta: "Temukan solusi pembiayaan", style: "financing", art: <DirectionIcon />, tags: ["Modal kerja", "Pengembangan usaha"] },
+    { number: "02", category: "TRANSAKSI KORPORASI", title: "Virtual Account\n& Host to Host", body: "Solusi penerimaan dan transfer dana untuk mendukung transaksi serta operasional bisnis melalui integrasi API.", href: "/institusi-keuangan-dan-korporasi/virtual-account-fund-transfer-host-to-host", cta: "Kenali transaksi korporasi", style: "saving", art: <LandingIcon name="exchange" />, tags: ["Penerimaan dana", "Integrasi API"] },
     { number: "03", category: "EKOSISTEM DIGITAL", title: "QRIS &\nOpen Banking", body: "Hubungkan pembayaran merchant dan layanan perbankan dengan kebutuhan ekosistem bisnis Anda.", href: "/sampoerna-digital", cta: "Jelajahi layanan digital", style: "connected", art: digitalArtwork, tags: ["Pembayaran merchant", "Open Banking"] },
   ],
 };
@@ -95,14 +96,14 @@ export function ProductExplorer() {
   const [audience, setAudience] = useState<"personal" | "business">("personal");
   return <>
     <div className="product-filter" role="group" aria-label="Pilih kebutuhan perbankan">
-      <button type="button" aria-pressed={audience === "personal"} onClick={() => setAudience("personal")}>Personal <span aria-hidden="true">↗</span></button>
-      <button type="button" aria-pressed={audience === "business"} onClick={() => setAudience("business")}>Bisnis & Korporasi <span aria-hidden="true">↗</span></button>
-      <Link href="/product">Semua produk & layanan <span>↗</span></Link>
+      <button type="button" aria-pressed={audience === "personal"} onClick={() => setAudience("personal")}>Personal <span aria-hidden="true"><DirectionIcon /></span></button>
+      <button type="button" aria-pressed={audience === "business"} onClick={() => setAudience("business")}>Bisnis & Korporasi <span aria-hidden="true"><DirectionIcon /></span></button>
+      <Link href="/product">Semua produk & layanan <span><DirectionIcon /></span></Link>
     </div>
     <div className="campaign-product-grid" aria-live="polite">{products[audience].map((product) => <Link key={product.category} href={product.href} className={`campaign-product ${product.style}`}>
       <div className="product-card-top"><span>{product.category}</span><span>{product.number}</span></div>
       <div className="product-art" aria-hidden="true">{product.art === "card" ? <div className="mini-bank-card"><span>BANK SAHABAT SAMPOERNA</span><strong>s.</strong><div>ILUSTRASI KARTU<span>DEBIT</span></div></div> : <span>{product.art}</span>}</div>
-      <div className="product-card-copy"><h3>{product.title}</h3><p>{product.body}</p><ul className="product-benefits">{product.tags.map((tag) => <li key={tag}>{tag}</li>)}</ul><div className="product-cta">{product.cta}<span aria-hidden="true">↗</span></div></div>
+      <div className="product-card-copy"><h3>{product.title}</h3><p>{product.body}</p><ul className="product-benefits">{product.tags.map((tag) => <li key={tag}>{tag}</li>)}</ul><div className="product-cta">{product.cta}<span aria-hidden="true"><DirectionIcon /></span></div></div>
     </Link>)}</div>
     <p className="product-terms">Manfaat, biaya, suku bunga, dan persyaratan mengikuti ketentuan masing-masing produk. Pelajari informasi produk sebelum mengambil keputusan.</p>
   </>;

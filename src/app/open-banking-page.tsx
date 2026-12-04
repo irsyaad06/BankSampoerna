@@ -1,8 +1,10 @@
 import Link from "next/link";
+import { DirectionIcon } from "./direction-icon";
 import Image from "./skeleton-image";
 import { NavigationIcon, type NavigationIconName } from "./navigation-icons";
 import { SourceArticle } from "./source-article";
 import { snapshotDate, type SourcePage } from "./source-content";
+import { templateText } from "@/lib/cms/content-models";
 
 const capabilities: { title: string; icon: NavigationIconName; label: string }[] = [
   { title: "Pembukaan Rekening Tabungan BSS", icon: "profile", label: "ONBOARDING" },
@@ -27,25 +29,26 @@ function listAfter(source: SourcePage, label: string) {
 }
 
 export function OpenBankingPage({ source, title }: { source: SourcePage; title: string }) {
+  const copy = (key: string, fallback: string) => templateText(source, key, fallback);
   const partnership = source.links.find((link) => link.label === "Open API Partnership");
-  const services = capabilities.flatMap((service) => {
-    const description = descriptionAfter(source, service.title);
-    return description ? [{ ...service, description }] : [];
+  const services = capabilities.flatMap((service, index) => {
+    const description = copy(`services.${index}.description`, descriptionAfter(source, service.title) || "");
+    return description ? [{ ...service, title: copy(`services.${index}.title`, service.title), description }] : [];
   });
-  const advantages = benefits.flatMap((title) => {
-    const description = descriptionAfter(source, title);
-    return description ? [{ title, description }] : [];
+  const advantages = benefits.flatMap((title, index) => {
+    const description = copy(`benefits.${index}.description`, descriptionAfter(source, title) || "");
+    return description ? [{ title: copy(`benefits.${index}.title`, title), description }] : [];
   });
   return <main id="konten" className="shell section bank-detail editorial-page open-banking-page">
     <nav className="bank-breadcrumb" aria-label="Jejak navigasi"><Link href="/">Beranda</Link><span>/</span><Link href="/sampoerna-digital">Sampoerna Digital</Link><span>/</span><span aria-current="page">{title}</span></nav>
     <header className="ob-hero">
       <div className="ob-hero-copy">
-        <span className="editorial-eyebrow"><span />SAMPOERNA DIGITAL / OPEN BANKING</span>
-        <h1>{title}<em>Lebih terhubung.<br />Lebih banyak peluang.</em></h1>
-        <p>Integrasikan layanan perbankan di aplikasi Anda. Beri kemudahan bagi pelanggan untuk bertransaksi dan mengelola keuangan, dalam pengalaman yang Anda bangun.</p>
+        <span className="editorial-eyebrow"><span />{copy("hero.eyebrow", "SAMPOERNA DIGITAL / OPEN BANKING")}</span>
+        <h1>{title}<em>{copy("hero.line1", "Lebih terhubung.")}<br />{copy("hero.line2", "Lebih banyak peluang.")}</em></h1>
+        <p>{copy("hero.description", "Integrasikan layanan perbankan di aplikasi Anda. Beri kemudahan bagi pelanggan untuk bertransaksi dan mengelola keuangan, dalam pengalaman yang Anda bangun.")}</p>
         <div className="editorial-actions">
-          {partnership && <a className="editorial-button" href={partnership.href} target="_blank" rel="noopener noreferrer">Jajaki kemitraan <span aria-hidden="true">↗</span><span className="editorial-sr-only"> (tab baru)</span></a>}
-          <a className="editorial-text-link" href="#kapabilitas">Jelajahi kapabilitas <span aria-hidden="true">↓</span></a>
+          {partnership && <a className="editorial-button" href={partnership.href} target="_blank" rel="noopener noreferrer">{copy("hero.cta", "Jajaki kemitraan")} <span aria-hidden="true"><DirectionIcon /></span><span className="editorial-sr-only"> (tab baru)</span></a>}
+          <a className="editorial-text-link" href="#kapabilitas">Jelajahi kapabilitas <span aria-hidden="true"><DirectionIcon direction="down" /></span></a>
         </div>
         <span className="ob-hero-footnote">UNTUK MITRA BISNIS & PENGEMBANG APLIKASI</span>
       </div>
@@ -76,13 +79,13 @@ export function OpenBankingPage({ source, title }: { source: SourcePage; title: 
       {advantages.length > 0 && <section className="ob-advantages editorial-section" id="keunggulan"><div className="editorial-section-heading"><div><span className="editorial-eyebrow">DIRANCANG UNTUK KOLABORASI</span><h2>Anda membangun pengalaman.<br /><em>Kami mendukung perbankannya.</em></h2></div></div><div className="ob-advantages-grid">{advantages.map((benefit, index) => <article key={benefit.title}><span>0{index + 1}</span><h3>{benefit.title}</h3><p>{benefit.description}</p></article>)}</div></section>}
       <section className="editorial-section" id="kemitraan">
         <div className="editorial-section-heading"><div><span className="editorial-eyebrow">MODEL KEMITRAAN</span><h2>Peran yang jelas.<br /><em>Tujuan yang sejalan.</em></h2></div><p>{descriptionAfter(source, "Tentang Kerja Sama")}</p></div>
-        <div className="ob-partnership-grid">{[{ title: "Bank Sampoerna", label: "INFRASTRUKTUR & OPERASIONAL", items: listAfter(source, "Kami menyediakan:"), icon: "profile" }, { title: "Mitra bisnis", label: "APLIKASI & PELANGGAN", items: listAfter(source, "Anda Fokus:"), icon: "api" }].map((party) => <article key={party.title}><span className="editorial-icon"><NavigationIcon name={party.icon as NavigationIconName} /></span><span className="editorial-eyebrow">{party.label}</span><h3>{party.title}</h3><ul>{party.items.map((item) => <li key={item}>{item}</li>)}</ul></article>)}</div>
+        <div className="ob-partnership-grid">{[{ title: "Bank Sampoerna", label: "INFRASTRUKTUR & OPERASIONAL", items: listAfter(source, "Kami menyediakan:"), icon: "profile" }, { title: "Mitra bisnis", label: "APLIKASI & PELANGGAN", items: listAfter(source, "Anda Fokus:"), icon: "api" }].map((party) => <article key={party.title}><span className="editorial-icon"><NavigationIcon name={party.icon as NavigationIconName} /></span><span className="editorial-eyebrow">{party.label}</span><h3>{party.title}</h3><ul>{party.items.map((item) => <li key={item}><DirectionIcon />{item}</li>)}</ul></article>)}</div>
       </section>
     </> : <SourceArticle source={source} displayTitle={title} />}
 
     <section className="ob-contact editorial-section" id="mulai">
-      <div><span className="editorial-eyebrow">LANGKAH BERIKUTNYA</span><h2>Mari bangun<br /><em>peluang bersama.</em></h2><p>Diskusikan kebutuhan integrasi Anda dengan tim Bank Sampoerna atau ajukan kerja sama melalui portal kemitraan.</p><div className="editorial-actions">{partnership && <a className="editorial-button" href={partnership.href} target="_blank" rel="noopener noreferrer">Open API Partnership <span aria-hidden="true">↗</span><span className="editorial-sr-only"> (tab baru)</span></a>}<a className="editorial-text-link" href="mailto:bpd.digital@banksampoerna.com">Email tim kemitraan <span aria-hidden="true">↗</span></a></div></div>
-      <div className="ob-document-card"><span className="editorial-icon"><NavigationIcon name="news" /></span><span className="editorial-eyebrow">PELAJARI SEBELUM BERMITRA</span><h3>Informasi produk<br />& layanan.</h3><p>Pelajari ringkasan informasi Consumer API Open Banking sebelum melanjutkan diskusi.</p>{source.documents.map((document) => <a href={document.url} target="_blank" rel="noopener noreferrer" key={document.url}><span>{document.label}<small>PDF · buka di tab baru</small></span><span aria-hidden="true">↗</span></a>)}</div>
+      <div><span className="editorial-eyebrow">LANGKAH BERIKUTNYA</span><h2>Mari bangun<br /><em>peluang bersama.</em></h2><p>Diskusikan kebutuhan integrasi Anda dengan tim Bank Sampoerna atau ajukan kerja sama melalui portal kemitraan.</p><div className="editorial-actions">{partnership && <a className="editorial-button" href={partnership.href} target="_blank" rel="noopener noreferrer">Open API Partnership <span aria-hidden="true"><DirectionIcon /></span><span className="editorial-sr-only"> (tab baru)</span></a>}<a className="editorial-text-link" href="mailto:bpd.digital@banksampoerna.com">Email tim kemitraan <span aria-hidden="true"><DirectionIcon /></span></a></div></div>
+      <div className="ob-document-card"><span className="editorial-icon"><NavigationIcon name="news" /></span><span className="editorial-eyebrow">PELAJARI SEBELUM BERMITRA</span><h3>Informasi produk<br />& layanan.</h3><p>Pelajari ringkasan informasi Consumer API Open Banking sebelum melanjutkan diskusi.</p>{source.documents.map((document) => <a href={document.url} target="_blank" rel="noopener noreferrer" key={document.url}><span>{document.label}<small>PDF · buka di tab baru</small></span><span aria-hidden="true"><DirectionIcon /></span></a>)}</div>
     </section>
     <p className="editorial-source-note">Informasi berdasarkan sumber Bank Sampoerna, diambil {snapshotDate(source)}. Ketersediaan dan ketentuan integrasi mengikuti proses kerja sama bank.</p>
   </main>;

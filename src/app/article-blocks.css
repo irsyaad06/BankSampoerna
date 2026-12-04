@@ -1,0 +1,11 @@
+.article-quote{padding:25px 30px;margin:30px 0;border-left:3px solid #aa805a;border-radius:0 18px 18px 0;background:#f2e9dc;color:#79573b}
+.article-quote p{font:italic 24px/1.6 Georgia,"Times New Roman",serif}.article-quote cite{display:block;font:11px/1.8 Arial,Helvetica,sans-serif;margin-top:15px;color:#a28569}
+.article-inline-image{margin:30px 0}.article-inline-image>div{position:relative;aspect-ratio:1.6;overflow:hidden;border-radius:19px;background:#eee5d8}
+.article-inline-image img{object-fit:contain}.article-inline-image figcaption{font-size:11px;line-height:1.8;margin-top:12px;color:#947e67}
+.people-collection{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.people-collection article{border:1px solid #e9e0d5;border-radius:21px;overflow:hidden;background:#fffdfa;padding-bottom:22px}
+.people-collection article>div{position:relative;aspect-ratio:1;overflow:hidden;background:#f1ebe2}.people-collection img{object-fit:cover}
+.people-group{margin-top:35px}.people-group>h2{font-size:30px;font-weight:400;letter-spacing:-.035em;margin-bottom:25px}
+.people-collection h3{font-size:22px;font-weight:400;letter-spacing:-.03em;margin:22px 22px 12px}.people-collection p{font-size:12px;line-height:1.8;color:#8d7861;margin:0 22px}
+@media(max-width:760px){.people-collection{grid-template-columns:1fr 1fr;gap:13px}.people-collection h3{font-size:19px;margin:17px 16px 10px}.people-collection p{margin-inline:16px}.article-quote{padding:22px}.article-quote p{font-size:22px}}
+@media(max-width:400px){.people-collection{grid-template-columns:1fr}}

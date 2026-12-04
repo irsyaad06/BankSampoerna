@@ -6,6 +6,8 @@ import { sourcePages, sourceTitle } from "@/app/source-content";
 import { defaultCampaigns } from "./default-campaigns";
 import { blocksToText, textToBlocks } from "./content-format";
 import { resolveDatabasePath } from "./database-path";
+import { bodyPolicy, contentModelFor, withContentModel } from "./content-models";
+import { allowedImage, validateModeContent } from "./content-validation";
 import { CmsError, canEdit, canPublish, canReview, type CmsAudit, type CmsDocument, type CmsKind, type CmsMedia, type CmsPayload, type CmsRevision, type CmsStatus, type CmsSummary, type CmsUser, type HeroCampaign } from "./types";
 
 const accounts = [
@@ -89,8 +91,24 @@ export function database() {
   return db;
 }
 
+function hydratePayload(path: string, kind: CmsKind, value: CmsPayload): CmsPayload {
+  const payload = withContentModel(path, kind, value);
+  const source = sourcePages.find((page) => page.path === path);
+  if (payload.model?.mode === "collection" && payload.entries === undefined) {
+    payload.entries = payload.model.template === "documents" ? (source?.documents || []).map((document, index) => ({
+      id: `document-${index}`, title: document.label, url: document.url, description: "", image: "", imageAlt: "",
+      date: source?.blocks.flatMap((block) => block.type === "table" ? block.rows : []).find((row) => row.some((cell) => cell.text === document.label))?.[0]?.text || "",
+    })) : (source?.images || []).filter((image) => image.alt).map((image, index) => {
+      const i = source?.blocks.findIndex((block) => block.type === "heading" && block.text === image.alt) ?? -1;
+      const role = i >= 0 ? source?.blocks[i + 1] : undefined;
+      const group = (source?.blocks.slice(0, Math.max(i, 0)).filter((block) => block.type === "heading" && ["Dewan Komisaris", "Jajaran Manajemen"].includes(block.text)).at(-1));
+      return { id: `person-${index}`, title: image.alt, url: "", date: "", image: image.url, imageAlt: image.alt, description: role?.type === "paragraph" ? role.text : "", group: group?.type === "heading" ? group.text : "Manajemen" };
+    });
+  }
+  return payload;
+}
 function decode(row: Row): CmsDocument {
-  return { id: row.id, path: row.path, kind: row.kind, status: row.status, version: row.version, payload: JSON.parse(row.payload), editorId: row.editor_id, editorName: row.editor_name, approvedBy: row.approved_by, publishedVersion: row.published_version, createdAt: row.created_at, updatedAt: row.updated_at, publishedAt: row.published_at };
+  return { id: row.id, path: row.path, kind: row.kind, status: row.status, version: row.version, payload: hydratePayload(row.path, row.kind, JSON.parse(row.payload)), editorId: row.editor_id, editorName: row.editor_name, approvedBy: row.approved_by, publishedVersion: row.published_version, createdAt: row.created_at, updatedAt: row.updated_at, publishedAt: row.published_at };
 }
 export function getDocument(id: string) {
   const row = database().prepare("SELECT * FROM cms_documents WHERE id=?").get(id) as Row | undefined;
@@ -99,12 +117,12 @@ export function getDocument(id: string) {
 export function listDocuments(): CmsSummary[] {
   return (database().prepare("SELECT * FROM cms_documents ORDER BY updated_at DESC").all() as Row[]).map((row) => {
     const { payload, ...rest } = decode(row);
-    return { ...rest, title: payload.title, summary: payload.summary, image: payload.image };
+    return { ...rest, title: payload.title, summary: payload.summary, image: payload.image, model: contentModelFor(rest.path, rest.kind) };
   });
 }
 export function getPublicRow(path: string): { managed: boolean; payload: CmsPayload | null; updatedAt: string; publishedAt: string | null } {
-  const row = database().prepare("SELECT published_json,published_at,updated_at FROM cms_documents WHERE path=?").get(path) as { published_json: string | null; published_at: string | null; updated_at: string } | undefined;
-  return { managed: !!row, payload: row?.published_json ? JSON.parse(row.published_json) : null, updatedAt: row?.updated_at || now(), publishedAt: row?.published_at || null };
+  const row = database().prepare("SELECT kind,published_json,published_at,updated_at FROM cms_documents WHERE path=?").get(path) as { kind: CmsKind; published_json: string | null; published_at: string | null; updated_at: string } | undefined;
+  return { managed: !!row, payload: row?.published_json ? hydratePayload(path, row.kind, JSON.parse(row.published_json)) : null, updatedAt: row?.updated_at || now(), publishedAt: row?.published_at || null };
 }
 export function publishedCampaigns(): HeroCampaign[] {
   return (database().prepare("SELECT published_json FROM cms_documents WHERE kind='campaign' AND published_json IS NOT NULL").all() as { published_json: string }[]).map((row) => (JSON.parse(row.published_json) as CmsPayload).campaign).filter((campaign): campaign is HeroCampaign & { position: number } => !!campaign).sort((a, b) => a.position - b.position);
@@ -132,22 +150,20 @@ function text(value: unknown, label: string, maximum: number, required = false) 
   return value.trim();
 }
 function safeImage(url: string) {
-  if (!url) return true;
-  if (url.startsWith("/") && !url.startsWith("//") && !url.includes("\\") && !url.includes("..")) return /^\/[\w./%-]+\.(png|jpe?g|webp|avif)$/i.test(url);
-  try { const parsed = new URL(url); return parsed.protocol === "https:" && !parsed.username && !parsed.password && ["statics.banksampoerna.com", "www.banksampoerna.com", "images.unsplash.com"].includes(parsed.hostname) && /\.(png|jpe?g|webp|avif)$/i.test(parsed.pathname); } catch { return false; }
+  return allowedImage(url);
 }
 export function validateMediaUrl(value: unknown) {
   const url = text(value, "URL gambar", 2000, true);
   if (!safeImage(url)) throw new CmsError("Gunakan gambar JPG, PNG, WebP, atau AVIF dari aset lokal atau domain gambar yang diizinkan.");
   return url;
 }
-function validatePayload(input: Record<string, unknown>, previous?: CmsPayload, kind?: CmsKind): CmsPayload {
+function validatePayload(input: Record<string, unknown>, previous: CmsPayload | undefined, kind: CmsKind, path: string): CmsPayload {
   const title = text(input.title, "Judul", 220, true), summary = text(input.summary ?? "", "Ringkasan", 700);
   const image = text(input.image ?? "", "Gambar", 2000);
   if (!safeImage(image)) throw new CmsError("URL gambar tidak diizinkan.");
   const imageAlt = text(input.imageAlt ?? "", "Deskripsi gambar", 300);
   if (image && !imageAlt) throw new CmsError("Deskripsi alternatif gambar wajib diisi.");
-  const bodyText = text(input.bodyText ?? "", "Isi konten", 180000);
+  const bodyText = text(input.bodyText ?? blocksToText(previous?.blocks || []), "Isi konten", 180000);
   const payload: CmsPayload = { title, summary, image, imageAlt, seoDescription: text(input.seoDescription ?? "", "Deskripsi SEO", 180), sourceUrl: previous?.sourceUrl || "", displayDate: previous?.displayDate || "", blocks: previous && bodyText === blocksToText(previous.blocks).trim() ? previous.blocks : textToBlocks(bodyText) };
   if (kind === "campaign") {
     const item = input.campaign as Record<string, unknown> | undefined;
@@ -160,7 +176,7 @@ function validatePayload(input: Record<string, unknown>, previous?: CmsPayload, 
     if (!Number.isInteger(position) || position < 0 || position > 20) throw new CmsError("Urutan kampanye harus 0–20.");
     payload.campaign = { label: text(item.label, "Label", 70, true), title: lines, description: summary, cta: text(item.cta, "Teks CTA", 32, true), href, tag: text(item.tag, "Tag", 40, true), caption: text(item.caption, "Caption", 70), captionBold: text(item.captionBold, "Caption utama", 70), image, alt: imageAlt, position };
   }
-  return payload;
+  return validateModeContent(path, kind, input, payload, previous);
 }
 export function createDocument(user: CmsUser, input: Record<string, unknown>) {
   if (!canEdit(user.role)) throw new CmsError("Akses editor diperlukan.", 403);
@@ -171,7 +187,7 @@ export function createDocument(user: CmsUser, input: Record<string, unknown>) {
   if (!/^\/[a-z0-9][a-z0-9/-]*$/.test(path) || path.includes("//") || /^\/(cms|api|home|_next)(\/|$)/.test(path) || path.endsWith("/")) throw new CmsError("Gunakan URL lokal seperti /article/nama-produk, tanpa spasi atau garis miring di akhir.");
   if (kind === "campaign" && !path.startsWith("/campaign/")) throw new CmsError("URL internal kampanye harus dimulai dengan /campaign/.");
   if (kind === "news" && !path.startsWith("/news/detail/")) throw new CmsError("URL berita harus dimulai dengan /news/detail/.");
-  const payload = validatePayload(input, undefined, kind);
+  const payload = validatePayload(input, undefined, kind, path);
   return transaction(() => {
     if (database().prepare("SELECT id FROM cms_documents WHERE path=?").get(path)) throw new CmsError("URL ini sudah digunakan.", 409);
     const id = randomUUID(), timestamp = now();
@@ -189,7 +205,7 @@ export function saveDocument(user: CmsUser, id: string, input: Record<string, un
     if (!document) throw new CmsError("Konten tidak ditemukan.", 404);
     if (document.version !== input.version) throw new CmsError("Konten berubah di sesi lain. Muat ulang sebelum menyimpan agar perubahan tidak tertimpa.", 409);
     if (["in_review", "archived"].includes(document.status)) throw new CmsError("Konten sedang direview atau diarsipkan. Kembalikan ke draft terlebih dahulu.", 409);
-    const payload = validatePayload(input, document.payload, document.kind);
+    const payload = validatePayload(input, document.payload, document.kind, document.path);
     const note = text(input.note ?? "", "Catatan perubahan", 700, true);
     database().prepare("UPDATE cms_documents SET payload=?,status='draft',version=version+1,editor_id=?,editor_name=?,approved_by=NULL,updated_at=? WHERE id=?").run(JSON.stringify(payload), user.id, user.name, now(), id);
     const saved = getDocument(id)!;
@@ -207,7 +223,8 @@ export function transitionDocument(user: CmsUser, id: string, input: Record<stri
     let status: CmsStatus = document.status;
     const note = text(input.note ?? "", "Catatan", 700);
     if (action === "submit" && canEdit(user.role) && document.status === "draft") {
-      if (document.payload.summary.length < 20 || document.kind !== "campaign" && !document.payload.blocks.length) throw new CmsError("Lengkapi ringkasan (minimal 20 karakter) dan isi konten sebelum mengajukan review.");
+      const model = contentModelFor(document.path, document.kind);
+      if (document.payload.summary.length < 20 || model.mode === "collection" && !document.payload.entries?.length || bodyPolicy(model) !== "locked" && !document.payload.blocks.length && !document.payload.image) throw new CmsError("Lengkapi ringkasan (minimal 20 karakter) dan konten atau entri sebelum mengajukan review.");
       status = "in_review";
     } else if (action === "approve" && canReview(user.role) && document.status === "in_review") {
       if (document.editorId === user.id) throw new CmsError("Prinsip maker–checker: Anda tidak dapat menyetujui konten yang terakhir Anda edit.", 403);

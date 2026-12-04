@@ -1,4 +1,5 @@
 import Image from "./skeleton-image";
+import { DirectionIcon } from "./direction-icon";
 
 const themes: Record<string, { image: string; eyebrow: string; note: string }> = {
   "/product": { image: "/campaign-business.jpg", eyebrow: "SOLUSI UNTUK SETIAP AMBISI", note: "Tumbuh bersama, selangkah lebih jauh." },
@@ -15,7 +16,7 @@ export function CategoryHero({ path, title, description }: { path: string; title
       <span className="category-eyebrow"><span />{theme.eyebrow}</span>
       <h1>{title}</h1>
       {description?.map((part) => <p key={part}>{part}</p>)}
-      <div className="category-hero-signature"><span aria-hidden="true">↗</span><span>{theme.note}</span></div>
+      <div className="category-hero-signature"><span aria-hidden="true"><DirectionIcon /></span><span>{theme.note}</span></div>
     </div>
     <span className="category-hero-index" aria-hidden="true">BANK SAHABAT SAMPOERNA / {path === "/product" ? "01" : path === "/sampoerna-digital" ? "02" : "03"}</span>
   </header>;

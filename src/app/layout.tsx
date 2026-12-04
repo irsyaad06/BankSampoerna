@@ -11,6 +11,8 @@ import "./exchange.css";
 import "./image-loading.css";
 import "./category.css";
 import "./editorial-pages.css";
+import "./corporate-pages.css";
+import "./article-blocks.css";
 
 export const metadata: Metadata = {
   title: { default: "Bank Sahabat Sampoerna", template: "%s | Bank Sahabat Sampoerna" },

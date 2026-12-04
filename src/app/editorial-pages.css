@@ -77,7 +77,7 @@
 .ob-partnership-grid h3{font-size:28px;font-weight:400;letter-spacing:-.04em;margin:12px 0 25px;padding-right:45px}
 .ob-partnership-grid ul{list-style:none;margin:0;padding:0}
 .ob-partnership-grid li{position:relative;padding:14px 0 14px 22px;border-top:1px solid #e5d9cb;font-size:12px;line-height:1.8;color:#7c6959}
-.ob-partnership-grid li::before{content:"↗";position:absolute;left:0;color:#a07b59}
+.ob-partnership-grid li>.direction-icon{position:absolute;left:0;top:19px;width:13px;height:13px;color:#a07b59}
 .ob-contact{display:grid;grid-template-columns:1.15fr 1fr;gap:55px;align-items:center;padding-top:40px;border-top:1px solid var(--editorial-line)}
 .ob-contact h2{margin:17px 0 22px}
 .ob-contact>div>p{font-size:13px;line-height:1.9;color:var(--editorial-muted);max-width:420px;margin-bottom:28px}

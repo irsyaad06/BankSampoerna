@@ -1,6 +1,7 @@
 "use client";
 import { useRef, useState } from "react";
 import Link from "next/link";
+import { DirectionIcon } from "./direction-icon";
 import { CustomSelect } from "./custom-select";
 
 export function BankSearch({ pages }: { pages: { path: string; title: string; headings: string[] }[] }) {
@@ -32,9 +33,9 @@ export function BankSearch({ pages }: { pages: { path: string; title: string; he
         <form className="search-input-wrap" onSubmit={(event) => { event.preventDefault(); results.current?.querySelector<HTMLAnchorElement>("a")?.click(); }}>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 4 4" /></svg>
           <input ref={input} aria-label="Kata kunci" aria-controls="bank-search-results" value={query} onChange={(event) => setQuery(event.target.value)} onKeyDown={(event) => { if (event.key === "ArrowDown") { event.preventDefault(); results.current?.querySelector<HTMLAnchorElement>("a")?.focus(); } }} placeholder="Tabungan, QRIS, atau apa pun…" autoComplete="off" spellCheck={false} />
-          {query ? <button type="button" className="search-clear" aria-label="Hapus pencarian" onClick={() => { setQuery(""); input.current?.focus(); }}>×</button> : <kbd>↵</kbd>}
+          {query ? <button type="button" className="search-clear" aria-label="Hapus pencarian" onClick={() => { setQuery(""); input.current?.focus(); }}>×</button> : <kbd aria-label="Enter"><DirectionIcon direction="enter" /></kbd>}
         </form>
-        <div className="search-topic-chips"><span>COBA CARI</span>{["Tabungan", "QRIS", "Pembiayaan"].map((topic) => <button type="button" key={topic} onClick={() => { setQuery(topic); input.current?.focus(); }}>{topic}<span aria-hidden="true">↗</span></button>)}</div>
+        <div className="search-topic-chips"><span>COBA CARI</span>{["Tabungan", "QRIS", "Pembiayaan"].map((topic) => <button type="button" key={topic} onClick={() => { setQuery(topic); input.current?.focus(); }}>{topic}<span aria-hidden="true"><DirectionIcon /></span></button>)}</div>
       </div>
       <div className="search-result-heading" role="status"><span>{words.length ? "HASIL PENCARIAN" : "MUNGKIN KAMU BUTUHKAN"}</span><span>{words.length ? `${matching.length} hasil${matching.length > 12 ? " · 12 ditampilkan" : ""}` : "PILIHAN SAHABAT"}</span></div>
       <div ref={results} id="bank-search-results" className="results search-result-list" onKeyDown={(event) => {
@@ -45,8 +46,8 @@ export function BankSearch({ pages }: { pages: { path: string; title: string; he
         event.preventDefault();
         if (event.key === "ArrowUp" && index === 0) input.current?.focus();
         else links[(index + (event.key === "ArrowDown" ? 1 : -1) + links.length) % links.length]?.focus();
-      }}>{items.length ? items.map((item) => <Link key={item.path} href={item.path} onClick={close}><span className="search-result-icon" aria-hidden="true">{/office|contact/.test(item.path) ? "⌖" : /digital|qris|API/.test(item.path) ? "⊞" : "◫"}</span><div className="search-result-copy"><span>{category(item.path)}</span><strong>{item.title}</strong></div><span className="search-result-arrow" aria-hidden="true">↗</span></Link>) : <div className="search-empty"><span aria-hidden="true">⌕</span><h3>Belum ketemu, Sahabat.</h3><p>Coba kata kunci yang lebih singkat, seperti “tabungan” atau “QRIS”. Kami bantu cari jalan lainnya.</p><button type="button" onClick={() => { setQuery(""); input.current?.focus(); }}>Lihat rekomendasi <span aria-hidden="true">↗</span></button></div>}</div>
-      <div className="search-modal-footer"><span><kbd>↑</kbd><kbd>↓</kbd> untuk jelajahi <span className="search-footer-escape"><kbd>esc</kbd> untuk tutup</span></span><Link href="/contact" onClick={close}>Butuh bantuan? <span aria-hidden="true">↗</span></Link></div>
+      }}>{items.length ? items.map((item) => <Link key={item.path} href={item.path} onClick={close}><span className="search-result-icon" aria-hidden="true">{/office|contact/.test(item.path) ? "⌖" : /digital|qris|API/.test(item.path) ? "⊞" : "◫"}</span><div className="search-result-copy"><span>{category(item.path)}</span><strong>{item.title}</strong></div><span className="search-result-arrow" aria-hidden="true"><DirectionIcon /></span></Link>) : <div className="search-empty"><span aria-hidden="true">⌕</span><h3>Belum ketemu, Sahabat.</h3><p>Coba kata kunci yang lebih singkat, seperti “tabungan” atau “QRIS”. Kami bantu cari jalan lainnya.</p><button type="button" onClick={() => { setQuery(""); input.current?.focus(); }}>Lihat rekomendasi <span aria-hidden="true"><DirectionIcon /></span></button></div>}</div>
+      <div className="search-modal-footer"><span><kbd aria-label="Panah atas"><DirectionIcon direction="up" /></kbd><kbd aria-label="Panah bawah"><DirectionIcon direction="down" /></kbd> untuk jelajahi <span className="search-footer-escape"><kbd>esc</kbd> untuk tutup</span></span><Link href="/contact" onClick={close}>Butuh bantuan? <span aria-hidden="true"><DirectionIcon /></span></Link></div>
     </dialog>
   </>;
 }
